@@ -14,6 +14,9 @@
 #include <QFontDatabase>
 #include <QLocale>
 #include <QRandomGenerator>
+
+#include <algorithm>
+#include <iterator>
 using namespace EventViews;
 
 static QSet<EventViews::EventView::ItemIcon> iconArrayToSet(const QByteArray &array)
@@ -921,6 +924,103 @@ QColor Prefs::workingHoursColor() const
 void Prefs::setWorkingHoursColor(const QColor &color)
 {
     d->mBaseConfig.mWorkingHoursColor = color;
+}
+
+// The grid line style enums in eventviews.kcfg all list their choices in this order.
+static constexpr Qt::PenStyle gridLineStyles[] = {Qt::SolidLine, Qt::DashLine, Qt::DotLine, Qt::DashDotLine, Qt::NoPen};
+
+static Qt::PenStyle gridLineStyleFromIndex(int index)
+{
+    if (index < 0 || index >= int(std::size(gridLineStyles))) {
+        return Qt::SolidLine;
+    }
+    return gridLineStyles[index];
+}
+
+static int gridLineStyleToIndex(Qt::PenStyle style)
+{
+    const auto it = std::find(std::begin(gridLineStyles), std::end(gridLineStyles), style);
+    return it == std::end(gridLineStyles) ? 0 : int(std::distance(std::begin(gridLineStyles), it));
+}
+
+bool Prefs::agendaGridCustomLines() const
+{
+    return d->getBool(d->mBaseConfig.agendaGridCustomLinesItem());
+}
+
+void Prefs::setAgendaGridCustomLines(bool enable)
+{
+    d->setBool(d->mBaseConfig.agendaGridCustomLinesItem(), enable);
+}
+
+QColor Prefs::agendaGridHourLineColor() const
+{
+    return d->getColor(d->mBaseConfig.agendaGridHourLineColorItem());
+}
+
+void Prefs::setAgendaGridHourLineColor(const QColor &color)
+{
+    d->setColor(d->mBaseConfig.agendaGridHourLineColorItem(), color);
+}
+
+Qt::PenStyle Prefs::agendaGridHourLineStyle() const
+{
+    return gridLineStyleFromIndex(d->getInt(d->mBaseConfig.agendaGridHourLineStyleItem()));
+}
+
+void Prefs::setAgendaGridHourLineStyle(Qt::PenStyle style)
+{
+    d->setInt(d->mBaseConfig.agendaGridHourLineStyleItem(), gridLineStyleToIndex(style));
+}
+
+QColor Prefs::agendaGridHalfHourLineColor() const
+{
+    return d->getColor(d->mBaseConfig.agendaGridHalfHourLineColorItem());
+}
+
+void Prefs::setAgendaGridHalfHourLineColor(const QColor &color)
+{
+    d->setColor(d->mBaseConfig.agendaGridHalfHourLineColorItem(), color);
+}
+
+Qt::PenStyle Prefs::agendaGridHalfHourLineStyle() const
+{
+    return gridLineStyleFromIndex(d->getInt(d->mBaseConfig.agendaGridHalfHourLineStyleItem()));
+}
+
+void Prefs::setAgendaGridHalfHourLineStyle(Qt::PenStyle style)
+{
+    d->setInt(d->mBaseConfig.agendaGridHalfHourLineStyleItem(), gridLineStyleToIndex(style));
+}
+
+QColor Prefs::agendaGridDayLineColor() const
+{
+    return d->getColor(d->mBaseConfig.agendaGridDayLineColorItem());
+}
+
+void Prefs::setAgendaGridDayLineColor(const QColor &color)
+{
+    d->setColor(d->mBaseConfig.agendaGridDayLineColorItem(), color);
+}
+
+Qt::PenStyle Prefs::agendaGridDayLineStyle() const
+{
+    return gridLineStyleFromIndex(d->getInt(d->mBaseConfig.agendaGridDayLineStyleItem()));
+}
+
+void Prefs::setAgendaGridDayLineStyle(Qt::PenStyle style)
+{
+    d->setInt(d->mBaseConfig.agendaGridDayLineStyleItem(), gridLineStyleToIndex(style));
+}
+
+QColor Prefs::agendaGridWorkingHoursLineColor() const
+{
+    return d->getColor(d->mBaseConfig.agendaGridWorkingHoursLineColorItem());
+}
+
+void Prefs::setAgendaGridWorkingHoursLineColor(const QColor &color)
+{
+    d->setColor(d->mBaseConfig.agendaGridWorkingHoursLineColorItem(), color);
 }
 
 QColor Prefs::todoDueTodayColor() const

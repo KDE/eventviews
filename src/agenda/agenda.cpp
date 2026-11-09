@@ -1471,7 +1471,9 @@ void Agenda::drawContents(QPainter *p, int cx, int cy, int cw, int ch)
 
     const QList<bool> busyDayMask = d->mAgendaView->busyDayMask();
 
-    // Highlight working hours
+    // Highlight working hours. The highlighted area is remembered so that grid lines
+    // inside it can be drawn with their own color.
+    QRegion workingHoursRegion;
     if (d->mWorkingHoursEnable && d->mHolidayMask) {
         QColor workColor;
         if (!d->preferences()->useSystemColor()) {
@@ -1482,6 +1484,10 @@ void Agenda::drawContents(QPainter *p, int cx, int cy, int cw, int ch)
 
         QPoint const pt1(cx, d->mWorkingHoursYTop);
         QPoint const pt2(cx + cw, d->mWorkingHoursYBottom);
+        const auto fillWorkingHours = [&](const QRect &rect) {
+            dbp.fillRect(rect, workColor);
+            workingHoursRegion += rect;
+        };
         if (pt2.x() >= pt1.x() /*&& pt2.y() >= pt1.y()*/) {
             int gxStart = contentsToGrid(pt1).x();
             int gxEnd = contentsToGrid(pt2).x();
@@ -1501,19 +1507,19 @@ void Agenda::drawContents(QPainter *p, int cx, int cy, int cw, int ch)
                     if (((gxStart == 0) && !d->mHolidayMask->at(d->mHolidayMask->count() - 1))
                         || ((gxStart > 0) && (gxStart < int(d->mHolidayMask->count())) && (!d->mHolidayMask->at(gxStart - 1)))) {
                         if (pt2.y() > cy) {
-                            dbp.fillRect(xStart, cy, xWidth, pt2.y() - cy + 1, workColor);
+                            fillWorkingHours(QRect(xStart, cy, xWidth, pt2.y() - cy + 1));
                         }
                     }
                     if ((gxStart < int(d->mHolidayMask->count() - 1)) && (!d->mHolidayMask->at(gxStart))) {
                         if (pt1.y() < cy + ch - 1) {
-                            dbp.fillRect(xStart, pt1.y(), xWidth, cy + ch - pt1.y() + 1, workColor);
+                            fillWorkingHours(QRect(xStart, pt1.y(), xWidth, cy + ch - pt1.y() + 1));
                         }
                     }
                 } else {
                     // last entry in holiday mask denotes the previous day not visible
                     // (needed for overnight shifts)
                     if (gxStart < int(d->mHolidayMask->count() - 1) && !d->mHolidayMask->at(gxStart)) {
-                        dbp.fillRect(xStart, pt1.y(), xWidth, pt2.y() - pt1.y() + 1, workColor);
+                        fillWorkingHours(QRect(xStart, pt1.y(), xWidth, pt2.y() - pt1.y() + 1));
                     }
                 }
                 ++gxStart;
@@ -1579,33 +1585,48 @@ void Agenda::drawContents(QPainter *p, int cx, int cy, int cw, int ch)
         }
     }
 
-    // Compute the grid line color for both the hour and half-hour
-    // The grid colors are always computed as a function of the palette's windowText color.
+    // Compute the grid line pens. Unless the user configured custom grid lines, the
+    // colors are computed as a function of the palette's windowText color.
+    const auto prefs = d->preferences();
+    const bool customLines = prefs->agendaGridCustomLines();
     QPen hourPen;
-    QPen hourPen2;
     QPen halfHourPen;
+    QPen dayPen;
 
-    const QColor windowTextColor = palette().color(QPalette::WindowText);
-    if (windowTextColor.red() + windowTextColor.green() + windowTextColor.blue() < (256 / 2 * 3)) {
-        // dark grey line
-        hourPen = windowTextColor.lighter(200);
-        halfHourPen = windowTextColor.lighter(500);
+    if (customLines) {
+        hourPen = QPen(prefs->agendaGridHourLineColor(), 1, prefs->agendaGridHourLineStyle());
+        halfHourPen = QPen(prefs->agendaGridHalfHourLineColor(), 1, prefs->agendaGridHalfHourLineStyle());
+        dayPen = QPen(prefs->agendaGridDayLineColor(), 1, prefs->agendaGridDayLineStyle());
     } else {
-        // light grey line
-        hourPen = windowTextColor.darker(150);
-        halfHourPen = windowTextColor.darker(200);
+        const QColor windowTextColor = palette().color(QPalette::WindowText);
+        if (windowTextColor.red() + windowTextColor.green() + windowTextColor.blue() < (256 / 2 * 3)) {
+            // dark grey line
+            hourPen = windowTextColor.lighter(200);
+            halfHourPen = windowTextColor.lighter(500);
+        } else {
+            // light grey line
+            hourPen = windowTextColor.darker(150);
+            halfHourPen = windowTextColor.darker(200);
+        }
+        hourPen.setWidth(1);
+        dayPen = hourPen;
     }
-    hourPen.setWidth(1);
-    hourPen2 = hourPen;
+    QPen hourPen2 = hourPen;
     int y_offset = 0;
-    if (d->preferences()->enableAgendaBoldEvenHours()) {
+    if (prefs->enableAgendaBoldEvenHours()) {
         hourPen2.setWidth(3); // must be an odd number
         y_offset = (hourPen2.width() - 1) / 2;
     }
 
-    dbp.setPen(hourPen);
+    // Dash patterns start at the beginning of each line. Anchor them to the contents,
+    // not to the exposed area, so that dashed lines do not shift while scrolling.
+    const auto anchored = [](QPen pen, int lineStart) {
+        pen.setDashOffset(double(lineStart) / qMax(1, pen.width()));
+        return pen;
+    };
 
     // Draw vertical lines of grid, start with the last line not yet visible
+    dbp.setPen(anchored(dayPen, cy));
     double x = (int(cx / d->mGridSpacingX)) * d->mGridSpacingX;
     while (x < cx + cw) {
         dbp.drawLine(int(x), cy, int(x), cy + ch);
@@ -1613,23 +1634,42 @@ void Agenda::drawContents(QPainter *p, int cx, int cy, int cw, int ch)
     }
 
     // Draw horizontal lines of grid
-    double y = (int(cy / (2 * lGridSpacingY))) * 2 * lGridSpacingY;
-    int hourCnt = 0;
-    while (y < cy + ch) {
-        if (hourCnt++ % 2 == 0) {
-            dbp.setPen(hourPen2); // even hours have fatter lines
-            dbp.drawLine(cx, int(y) - y_offset, cx + cw, int(y) - y_offset);
-        } else {
-            dbp.setPen(hourPen);
-            dbp.drawLine(cx, int(y), cx + cw, int(y));
+    const auto drawHorizontalLines = [&](const QPen &hour, const QPen &evenHour, const QPen &halfHour) {
+        const QPen hourLine = anchored(hour, cx);
+        const QPen evenHourLine = anchored(evenHour, cx);
+        double y = (int(cy / (2 * lGridSpacingY))) * 2 * lGridSpacingY;
+        int hourCnt = 0;
+        while (y < cy + ch) {
+            if (hourCnt++ % 2 == 0) {
+                dbp.setPen(evenHourLine); // even hours may have fatter lines
+                dbp.drawLine(cx, int(y) - y_offset, cx + cw, int(y) - y_offset);
+            } else {
+                dbp.setPen(hourLine);
+                dbp.drawLine(cx, int(y), cx + cw, int(y));
+            }
+            y += 2 * lGridSpacingY;
         }
-        y += 2 * lGridSpacingY;
-    }
-    y = (2 * int(cy / (2 * lGridSpacingY)) + 1) * lGridSpacingY;
-    dbp.setPen(halfHourPen);
-    while (y < cy + ch) {
-        dbp.drawLine(cx, int(y), cx + cw, int(y));
-        y += 2 * lGridSpacingY;
+        y = (2 * int(cy / (2 * lGridSpacingY)) + 1) * lGridSpacingY;
+        dbp.setPen(anchored(halfHour, cx));
+        while (y < cy + ch) {
+            dbp.drawLine(cx, int(y), cx + cw, int(y));
+            y += 2 * lGridSpacingY;
+        }
+    };
+
+    if (customLines && !workingHoursRegion.isEmpty()) {
+        const QColor workLineColor = prefs->agendaGridWorkingHoursLineColor();
+        const auto withWorkColor = [&workLineColor](QPen pen) {
+            pen.setColor(workLineColor);
+            return pen;
+        };
+        dbp.setClipRegion(QRegion(cx, cy, cw, ch) - workingHoursRegion);
+        drawHorizontalLines(hourPen, hourPen2, halfHourPen);
+        dbp.setClipRegion(workingHoursRegion);
+        drawHorizontalLines(withWorkColor(hourPen), withWorkColor(hourPen2), withWorkColor(halfHourPen));
+        dbp.setClipping(false);
+    } else {
+        drawHorizontalLines(hourPen, hourPen2, halfHourPen);
     }
     p->drawPixmap(cx, cy, db);
 }

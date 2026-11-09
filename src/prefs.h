@@ -411,6 +411,65 @@ public:
     void setWorkingHoursColor(const QColor &color);
 
     /*!
+     * Returns whether the Agenda View grid lines use the custom colors and
+     * styles below instead of colors derived from the palette.
+     */
+    [[nodiscard]] bool agendaGridCustomLines() const;
+    /*!
+     */
+    void setAgendaGridCustomLines(bool enable);
+
+    /*!
+     */
+    [[nodiscard]] QColor agendaGridHourLineColor() const;
+    /*!
+     */
+    void setAgendaGridHourLineColor(const QColor &color);
+    /*!
+     * Returns the pen style of the hour lines; Qt::NoPen hides them.
+     */
+    [[nodiscard]] Qt::PenStyle agendaGridHourLineStyle() const;
+    /*!
+     */
+    void setAgendaGridHourLineStyle(Qt::PenStyle style);
+
+    /*!
+     */
+    [[nodiscard]] QColor agendaGridHalfHourLineColor() const;
+    /*!
+     */
+    void setAgendaGridHalfHourLineColor(const QColor &color);
+    /*!
+     * Returns the pen style of the half-hour lines; Qt::NoPen hides them.
+     */
+    [[nodiscard]] Qt::PenStyle agendaGridHalfHourLineStyle() const;
+    /*!
+     */
+    void setAgendaGridHalfHourLineStyle(Qt::PenStyle style);
+
+    /*!
+     */
+    [[nodiscard]] QColor agendaGridDayLineColor() const;
+    /*!
+     */
+    void setAgendaGridDayLineColor(const QColor &color);
+    /*!
+     * Returns the pen style of the vertical lines between days; Qt::NoPen hides them.
+     */
+    [[nodiscard]] Qt::PenStyle agendaGridDayLineStyle() const;
+    /*!
+     */
+    void setAgendaGridDayLineStyle(Qt::PenStyle style);
+
+    /*!
+     * Returns the color of the hour and half-hour lines inside working hours.
+     */
+    [[nodiscard]] QColor agendaGridWorkingHoursLineColor() const;
+    /*!
+     */
+    void setAgendaGridWorkingHoursLineColor(const QColor &color);
+
+    /*!
      */
     [[nodiscard]] QColor todoDueTodayColor() const;
     /*!
