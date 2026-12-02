@@ -277,7 +277,11 @@ ecm_qt_install_logging_categories(EXPORT EVENTVIEWS FILE eventviews.categories D
 if(BUILD_TESTING)
     add_subdirectory(month/autotests)
 endif()
-ecm_generate_qdoc(KPim6EventViews eventviews.qdocconf)
+ecm_generate_qdoc(KPim6EventViews eventviews.qdocconf
+    HEADERS
+        ${EVENTVIEWS_FILES}
+        eventviews_qdocmoduleheader.h
+)
 
 ecm_add_installed_library_check(KPim6EventViews
     PACKAGE_NAME "KPim6EventViews"
