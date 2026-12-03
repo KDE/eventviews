@@ -321,13 +321,11 @@ msgid "<emphasis>Comment:</emphasis> %1"
 msgstr "<i>Commentaire : </i> %1"
 
 #: agenda/timelabels.cpp:474
-#, fuzzy, kde-kuit-format
-#| msgctxt "[hour of the day][am/pm/00] [timezone id (timezone-offset)]"
-#| msgid "%1%2<br/>%3 (%4)"
+#, kde-kuit-format
 msgctxt ""
 "@info:tooltip [hour of the day][am/pm/00] [timezone id (timezone-offset)]"
 msgid "%1%2<nl/>%3 (%4)"
-msgstr "%1%2<br/>%3 (%4)"
+msgstr "%1%2<nl/>%3 (%4)"
 
 #: agenda/timescaleconfigdialog.cpp:50
 #, kde-format
@@ -2344,11 +2342,11 @@ msgid ""
 "or recurrence. Edit the newly created if you want to add more properties.</"
 "note></para>"
 msgstr ""
-"Saisissez le résumé d'une nouvelle tâche à faire. <p><note>La nouvelle tâche "
-"à faire sera sans contrainte de date, c'est-à-dire qu'elle n'aura aucune "
-"heure de début ou de fin, aucun rappel ou aucune récurrence. Veuillez "
+"Saisissez le résumé d'une nouvelle tâche à faire. <para><note>La nouvelle "
+"tâche à faire sera sans contrainte de date, c'est-à-dire qu'elle n'aura "
+"aucune heure de début ou de fin, aucun rappel ou aucune récurrence. Veuillez "
 "modifier la tâche nouvellement créée si vous voulez y ajouter d'autres "
-"propriétés. </note></p>"
+"propriétés. </note></para>"
 
 #: todo/todoview.cpp:346
 #, kde-format
