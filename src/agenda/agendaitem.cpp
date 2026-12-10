@@ -190,8 +190,7 @@ bool AgendaItem::dissociateFromMultiItem()
     if (nextItem) {
         nextItem->setMultiItem(firstItem, prevItem, nextItem->prevMultiItem(), lastItem);
     }
-    delete mMultiItemInfo;
-    mMultiItemInfo = nullptr;
+    mMultiItemInfo.reset();
     return true;
 }
 
@@ -259,7 +258,7 @@ void AgendaItem::setCellY(int YTop, int YBottom)
 void AgendaItem::setMultiItem(const AgendaItem::QPtr &first, const AgendaItem::QPtr &prev, const AgendaItem::QPtr &next, const AgendaItem::QPtr &last)
 {
     if (!mMultiItemInfo) {
-        mMultiItemInfo = new MultiItemInfo;
+        mMultiItemInfo.reset(new MultiItemInfo);
     }
     mMultiItemInfo->mFirstMultiItem = first;
     mMultiItemInfo->mPrevMultiItem = prev;
@@ -269,7 +268,7 @@ void AgendaItem::setMultiItem(const AgendaItem::QPtr &first, const AgendaItem::Q
 
 bool AgendaItem::isMultiItem() const
 {
-    return mMultiItemInfo;
+    return mMultiItemInfo.get();
 }
 
 AgendaItem::QPtr AgendaItem::prependMoveItem(const AgendaItem::QPtr &e)
@@ -301,7 +300,7 @@ AgendaItem::QPtr AgendaItem::prependMoveItem(const AgendaItem::QPtr &e)
     }
 
     if (mStartMoveInfo && !e->moveInfo()) {
-        e->mStartMoveInfo = new MultiItemInfo(*mStartMoveInfo);
+        e->mStartMoveInfo.reset(new MultiItemInfo(*mStartMoveInfo));
         //    e->moveInfo()->mFirstMultiItem = moveInfo()->mFirstMultiItem;
         //    e->moveInfo()->mLastMultiItem = moveInfo()->mLastMultiItem;
         e->moveInfo()->mPrevMultiItem = nullptr;
@@ -343,7 +342,7 @@ AgendaItem::QPtr AgendaItem::appendMoveItem(const AgendaItem::QPtr &e)
     last->setMultiItem(last->firstMultiItem(), last->prevMultiItem(), e, e);
 
     if (mStartMoveInfo && !e->moveInfo()) {
-        e->mStartMoveInfo = new MultiItemInfo(*mStartMoveInfo);
+        e->mStartMoveInfo.reset(new MultiItemInfo(*mStartMoveInfo));
         //    e->moveInfo()->mFirstMultiItem = moveInfo()->mFirstMultiItem;
         //    e->moveInfo()->mLastMultiItem = moveInfo()->mLastMultiItem;
         e->moveInfo()->mPrevMultiItem = last;
@@ -379,9 +378,8 @@ AgendaItem::QPtr AgendaItem::removeMoveItem(const AgendaItem::QPtr &e)
 
         AgendaItem::QPtr tmp = first;
         if (first == last) {
-            delete mMultiItemInfo;
+            mMultiItemInfo.reset();
             tmp = nullptr;
-            mMultiItemInfo = nullptr;
         }
         while (tmp) {
             next = tmp->nextMultiItem();
@@ -411,7 +409,7 @@ void AgendaItem::startMove()
 
 void AgendaItem::startMovePrivate()
 {
-    mStartMoveInfo = new MultiItemInfo;
+    mStartMoveInfo.reset(new MultiItemInfo);
     mStartMoveInfo->mStartCellXLeft = mCellXLeft;
     mStartMoveInfo->mStartCellXRight = mCellXRight;
     mStartMoveInfo->mStartCellYTop = mCellYTop;
@@ -492,12 +490,10 @@ void AgendaItem::resetMovePrivate()
 
             if (mStartMoveInfo->mFirstMultiItem == nullptr && mStartMoveInfo->mLastMultiItem == nullptr) {
                 // it was a single-day event before we started the move.
-                delete mMultiItemInfo;
-                mMultiItemInfo = nullptr;
+                mMultiItemInfo.reset();
             }
         }
-        delete mStartMoveInfo;
-        mStartMoveInfo = nullptr;
+        mStartMoveInfo.reset();
     }
     Q_EMIT showAgendaItem(this);
     if (nextMultiItem()) {
@@ -542,8 +538,7 @@ void AgendaItem::endMovePrivate()
             }
         }
         // also delete the moving info
-        delete mStartMoveInfo;
-        mStartMoveInfo = nullptr;
+        mStartMoveInfo.reset();
         if (nextMultiItem()) {
             nextMultiItem()->endMovePrivate();
         }

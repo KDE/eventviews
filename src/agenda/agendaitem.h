@@ -14,6 +14,8 @@
 #include <QPointer>
 #include <QWidget>
 
+#include <memory>
+
 namespace EventViews
 {
 class AgendaItem;
@@ -153,7 +155,7 @@ public:
 
     MultiItemInfo *moveInfo() const
     {
-        return mStartMoveInfo;
+        return mStartMoveInfo.get();
     }
 
     void setMultiItem(const AgendaItem::QPtr &first, const AgendaItem::QPtr &prev, const AgendaItem::QPtr &next, const AgendaItem::QPtr &last);
@@ -256,7 +258,7 @@ protected:
     void endMovePrivate();
 
     // Variables to remember start position
-    MultiItemInfo *mStartMoveInfo = nullptr;
+    std::unique_ptr<MultiItemInfo> mStartMoveInfo;
     // Color of the resource
     QColor mResourceColor;
 
@@ -306,7 +308,7 @@ private:
     int mItemCount;
 
     // Multi item pointers
-    MultiItemInfo *mMultiItemInfo = nullptr;
+    std::unique_ptr<MultiItemInfo> mMultiItemInfo;
 
     QList<AgendaItem::QPtr> mConflictItems;
 
