@@ -165,7 +165,7 @@ JournalFrame::JournalFrame(const Akonadi::Item &j, const Akonadi::CollectionCale
     mDeleteButton->setToolTip(i18nc("@info:tooltip", "Delete this journal entry"));
     mDeleteButton->setWhatsThis(i18nc("@info:whatsthis", "Delete this journal entry"));
     buttonsLayout->addWidget(mDeleteButton);
-    connect(mDeleteButton, &QPushButton::pressed, this, &JournalFrame::deleteItem);
+    connect(mDeleteButton, &QPushButton::clicked, this, &JournalFrame::deleteItem);
 
     mPrintButton = new QPushButton(this);
     mPrintButton->setText(i18nc("@action: button", "&Print"));
