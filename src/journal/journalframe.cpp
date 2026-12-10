@@ -179,7 +179,7 @@ JournalFrame::JournalFrame(const Akonadi::Item &j, const Akonadi::CollectionCale
 
     mPrintPreviewButton = new QPushButton(this);
     mPrintPreviewButton->setText(i18nc("@action: button", "Print preview"));
-    mPrintPreviewButton->setObjectName("printButton"_L1);
+    mPrintPreviewButton->setObjectName("mPrintPreviewButton"_L1);
     mPrintPreviewButton->setIcon(QIcon::fromTheme(QStringLiteral("document-print-preview")));
     mPrintPreviewButton->setSizePolicy(QSizePolicy::Fixed, QSizePolicy::Fixed);
     mPrintPreviewButton->setToolTip(i18nc("@info:tooltip", "Print preview this journal entry"));
