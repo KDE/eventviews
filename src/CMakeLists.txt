@@ -130,7 +130,6 @@ target_link_libraries(
         KF6::IconThemes
     PRIVATE
         KF6::Completion
-        KF6::Service
         KF6::GuiAddons
         KF6::I18n
         KF6::ColorScheme
