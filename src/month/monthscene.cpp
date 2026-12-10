@@ -309,6 +309,7 @@ void MonthGraphicsView::drawBackground(QPainter *p, const QRectF &rect)
     // The Pen for drawing the date labels on days not in the current month
     const QPen nonMonthPen = mMonthView->preferences()->monthGridBackgroundColor().darker(200);
 
+    const auto brush = KColorScheme(QPalette::Normal, KColorScheme::ColorSet::Header).background(KColorScheme::BackgroundRole::NormalBackground);
     for (QDate d = mMonthView->actualStartDateTime().date(); d <= mMonthView->actualEndDateTime().date(); d = d.addDays(1)) {
         MonthCell *const cell = mScene->mMonthCellMap.value(d);
 
@@ -317,7 +318,6 @@ void MonthGraphicsView::drawBackground(QPainter *p, const QRectF &rect)
         int const cellHeaderY = mScene->cellVerticalPos(cell) + 1;
         int const cellHeaderWidth = columnWidth - 2;
         int const cellHeaderHeight = cell->topMargin() - 2;
-        const auto brush = KColorScheme(QPalette::Normal, KColorScheme::ColorSet::Header).background(KColorScheme::BackgroundRole::NormalBackground);
         p->setBrush(brush);
         p->setPen(Qt::NoPen);
         p->drawRect(QRect(cellHeaderX, cellHeaderY, cellHeaderWidth, cellHeaderHeight));
