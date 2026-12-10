@@ -19,6 +19,7 @@ class ColoredTodoProxyModelPrivate;
  */
 class ColoredTodoProxyModel : public QIdentityProxyModel
 {
+    Q_OBJECT
 public:
     explicit ColoredTodoProxyModel(const EventViews::PrefsPtr &preferences, QObject *parent = nullptr);
     ~ColoredTodoProxyModel() override;
