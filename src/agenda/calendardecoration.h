@@ -41,7 +41,7 @@ class EVENTVIEWS_EXPORT Element : public QObject
 
 public:
     /*!
-     * \typealias EventViews::CalendarDecoration::List
+     * \typealias EventViews::CalendarDecoration::Element::List
      *
      * Describes a list of Element.
      */
@@ -203,7 +203,7 @@ protected:
 };
 
 /*!
-  \class EventViews::Decoration
+  \class EventViews::CalendarDecoration::Decoration
   \inmodule EventViews
   \inheaderfile EventViews/CalendarDecoration
 
@@ -217,6 +217,9 @@ class EVENTVIEWS_EXPORT Decoration : public QObject
     Q_OBJECT
 
 public:
+    /*!
+     * \typealias EventViews::CalendarDecoration::Decoration::List
+     */
     using List = QList<Decoration *>;
 
     /*!

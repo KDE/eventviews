@@ -16,6 +16,10 @@ class QWidget;
 namespace EventViews
 {
 /*!
+  \namespace EventViews::RecurrenceActions
+  \inmodule EventViews
+  \inheaderfile recurrenceactions.h
+
   \brief Utility functions for dealing with recurrences
 
   Incidences with recurrencies need to be treated differently than single independent ones.
@@ -31,31 +35,18 @@ namespace RecurrenceActions
   \brief Flags for indicating on which occurrences to work on
 
   Flags can be OR'ed together to get a combined scope.
+
+  \value NoOccurrence Scope does not apply to any occurrence
+  \value SelectedOccurrence Scope does include the given/selected occurrence
+  \value PastOccurrences Scope does include occurrences before the given/selected occurrence
+  \value FutureOccurrences Scope does include occurrences after the given/selected occurrence
+  \value AllOccurrences Scope does include all occurrences (past, present and future)
 */
 enum Scope {
-    /*!
-     Scope does not apply to any occurrence
-    */
     NoOccurrence = 0,
-
-    /*!
-     Scope does include the given/selected occurrence
-    */
     SelectedOccurrence = 1,
-
-    /*!
-     Scope does include occurrences before the given/selected occurrence
-    */
     PastOccurrences = 2,
-
-    /*!
-     Scope does include occurrences after the given/selected occurrence
-    */
     FutureOccurrences = 4,
-
-    /*!
-     Scope does include all occurrences (past, present and future)
-    */
     AllOccurrences = PastOccurrences | SelectedOccurrence | FutureOccurrences
 };
 

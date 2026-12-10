@@ -20,7 +20,7 @@ class QPixmap;
 class QDate;
 
 // This include file declares static methods that are useful to all views.
-/*!
+/*
  * Namespace EventViews provides facilities for displaying incidences,
  * including events, to-dos, and journal entries.
  */

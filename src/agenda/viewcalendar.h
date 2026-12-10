@@ -28,6 +28,9 @@ class AgendaView;
 class EVENTVIEWS_EXPORT ViewCalendar
 {
 public:
+    /*!
+     * \typealias EventViews::ViewCalendar::Ptr
+     */
     using Ptr = QSharedPointer<ViewCalendar>;
 
     /*!

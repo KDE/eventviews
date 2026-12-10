@@ -25,6 +25,10 @@ class MonthGraphicsItem;
 class MonthScene;
 
 /*!
+ * \class EventViews::MonthItem
+ * \inmodule EventViews
+ * \inheaderfile monthitem.h
+ *
  * A month item manages different MonthGraphicsItems.
  */
 class EVENTVIEWS_EXPORT MonthItem : public QObject
@@ -39,6 +43,8 @@ public:
      */
     ~MonthItem() override;
 
+    /*!
+     */
     [[nodiscard]] QWidget *parentWidget() const;
 
     /*!
@@ -247,6 +253,8 @@ public:
     */
     virtual QList<QPixmap> icons() const = 0;
 
+    /*!
+     */
     QList<MonthGraphicsItem *> &monthGraphicsItems();
 
 protected:
@@ -279,6 +287,11 @@ private:
     int mPosition = 0;
 };
 
+/*!
+ * \class EventViews::IncidenceMonthItem
+ * \inmodule EventViews
+ * \inheaderfile monthitem.h
+ */
 class EVENTVIEWS_EXPORT IncidenceMonthItem : public MonthItem
 {
     Q_OBJECT
@@ -381,6 +394,11 @@ private:
     bool mIsEvent, mIsTodo, mIsJournal;
 };
 
+/*!
+ * \class EventViews::HolidayMonthItem
+ * \inmodule EventViews
+ * \inheaderfile monthitem.h
+ */
 class EVENTVIEWS_EXPORT HolidayMonthItem : public MonthItem
 {
     Q_OBJECT
