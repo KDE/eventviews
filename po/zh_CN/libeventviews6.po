@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-14 01:04+0000\n"
+"POT-Creation-Date: 2026-12-11 01:06+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -66,48 +66,48 @@ msgid "%2 (1 year)"
 msgid_plural "%2 (%1 years)"
 msgstr[0] "%2(%1 年)"
 
-#: agenda/agendaitem.cpp:630
+#: agenda/agendaitem.cpp:625
 #, kde-format
 msgid "Attendee \"%1\" added to the calendar item \"%2\""
 msgstr "参与者“%1”已被添加到日历项目“%2”"
 
-#: agenda/agendaitem.cpp:631
+#: agenda/agendaitem.cpp:626
 #, kde-format
 msgctxt "@title:window"
 msgid "Attendee added"
 msgstr "参与者已添加"
 
-#: agenda/agendaitem.cpp:855 agenda/agendaitem.cpp:955
+#: agenda/agendaitem.cpp:850 agenda/agendaitem.cpp:950
 #, kde-format
 msgid "%1 - %2"
 msgstr "%1 - %2"
 
-#: agenda/agendaitem.cpp:864
+#: agenda/agendaitem.cpp:859
 #, kde-format
 msgid "- %1"
 msgstr "- %1"
 
-#: agenda/agendaitem.cpp:908 agenda/agendaitem.cpp:931
+#: agenda/agendaitem.cpp:903 agenda/agendaitem.cpp:926
 #, kde-format
 msgid "%1: %2 - %3"
 msgstr "%1：%2 - %3"
 
-#: agenda/agendaitem.cpp:1042
+#: agenda/agendaitem.cpp:1037
 #, kde-format
 msgid "Google Calendar Settings"
 msgstr "Google 日历设置"
 
-#: agenda/agendaitem.cpp:1042
+#: agenda/agendaitem.cpp:1037
 #, kde-format
 msgid "Public Holiday"
 msgstr "公共节假日"
 
-#: agenda/agendaitem.cpp:1055
+#: agenda/agendaitem.cpp:1050
 #, kde-format
 msgid "%1: %2"
 msgstr "%1：%2"
 
-#: agenda/agendaitem.cpp:1064
+#: agenda/agendaitem.cpp:1059
 #, kde-format
 msgid "%1 (%2)"
 msgstr "%1 (%2)"

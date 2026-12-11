@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libeventviews\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-14 01:04+0000\n"
+"POT-Creation-Date: 2026-12-11 01:06+0000\n"
 "PO-Revision-Date: 2014-04-06 20:54+0200\n"
 "Last-Translator: Sönke Dibbern <s_dibbern@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -74,53 +74,53 @@ msgid_plural "%2 (%1 years)"
 msgstr[0] "%2 (1 Johr)"
 msgstr[1] "%2 (%1 Johren)"
 
-#: agenda/agendaitem.cpp:630
+#: agenda/agendaitem.cpp:625
 #, kde-format
 msgid "Attendee \"%1\" added to the calendar item \"%2\""
 msgstr "Deelnehmer \"%1\" na Kalennerindrag \"%2\" toföögt"
 
-#: agenda/agendaitem.cpp:631
+#: agenda/agendaitem.cpp:626
 #, fuzzy, kde-format
 #| msgid "Attendee added"
 msgctxt "@title:window"
 msgid "Attendee added"
 msgstr "Deelnehmer toföögt"
 
-#: agenda/agendaitem.cpp:855 agenda/agendaitem.cpp:955
+#: agenda/agendaitem.cpp:850 agenda/agendaitem.cpp:950
 #, kde-format
 msgid "%1 - %2"
 msgstr "%1 - %2"
 
-#: agenda/agendaitem.cpp:864
+#: agenda/agendaitem.cpp:859
 #, kde-format
 msgid "- %1"
 msgstr "- %1"
 
-#: agenda/agendaitem.cpp:908 agenda/agendaitem.cpp:931
+#: agenda/agendaitem.cpp:903 agenda/agendaitem.cpp:926
 #, fuzzy, kde-format
 #| msgctxt "date, from - to"
 #| msgid "%1, %2 - %3"
 msgid "%1: %2 - %3"
 msgstr "%1, %2 - %3"
 
-#: agenda/agendaitem.cpp:1042
+#: agenda/agendaitem.cpp:1037
 #, kde-format
 msgid "Google Calendar Settings"
 msgstr ""
 
-#: agenda/agendaitem.cpp:1042
+#: agenda/agendaitem.cpp:1037
 #, kde-format
 msgid "Public Holiday"
 msgstr ""
 
-#: agenda/agendaitem.cpp:1055
+#: agenda/agendaitem.cpp:1050
 #, fuzzy, kde-format
 #| msgctxt "date, from - to"
 #| msgid "%1, %2 - %3"
 msgid "%1: %2"
 msgstr "%1, %2 - %3"
 
-#: agenda/agendaitem.cpp:1064
+#: agenda/agendaitem.cpp:1059
 #, fuzzy, kde-format
 #| msgctxt "%1 is an item summary. %2 is the date when this item reoccurs"
 #| msgid "%1 (next: %2)"
