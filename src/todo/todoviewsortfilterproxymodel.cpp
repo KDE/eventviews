@@ -151,9 +151,7 @@ bool TodoViewSortFilterProxyModel::lessThan(const QModelIndex &left, const QMode
 
 void TodoViewSortFilterProxyModel::setPriorityFilter(const QStringList &priorities)
 {
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
     beginFilterChange();
-#endif
     mPriorities.clear();
     for (const QString &eachPriority : priorities) {
         if (eachPriority == i18nc("priority is unspecified", "unspecified")) {
@@ -168,11 +166,7 @@ void TodoViewSortFilterProxyModel::setPriorityFilter(const QStringList &prioriti
             mPriorities.append(eachPriority);
         }
     }
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
     endFilterChange(QSortFilterProxyModel::Direction::Rows);
-#else
-    invalidateFilter();
-#endif
 }
 
 int TodoViewSortFilterProxyModel::compareStartDates(const QModelIndex &left, const QModelIndex &right) const
@@ -244,30 +238,18 @@ int TodoViewSortFilterProxyModel::compareCompletedDates(const QModelIndex &left,
 void TodoViewSortFilterProxyModel::setCategoryFilter(const QStringList &categories)
 {
     if (mCategories != categories) {
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
         beginFilterChange();
-#endif
         mCategories = categories;
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
         endFilterChange(QSortFilterProxyModel::Direction::Rows);
-#else
-        invalidateFilter();
-#endif
     }
 }
 
 void TodoViewSortFilterProxyModel::setCalFilter(KCalendarCore::CalFilter *filter)
 {
     if (mCalFilter != filter) {
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
         beginFilterChange();
-#endif
         mCalFilter = filter;
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
         endFilterChange(QSortFilterProxyModel::Direction::Rows);
-#else
-        invalidateFilter();
-#endif
     }
 }
 
