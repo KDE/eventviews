@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:06+0000\n"
+"POT-Creation-Date: 2026-12-12 01:04+0000\n"
 "PO-Revision-Date: 2026-07-22 14:39+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -2259,7 +2259,7 @@ msgctxt "@action:inmenu Unspecified priority"
 msgid "unspecified"
 msgstr "non spécifié"
 
-#: todo/tododelegates.cpp:149 todo/todoview.cpp:490
+#: todo/tododelegates.cpp:149 todo/todoview.cpp:478
 #, kde-format
 msgctxt "@action:inmenu highest priority"
 msgid "1 (highest)"
@@ -2283,7 +2283,7 @@ msgctxt "@action:inmenu"
 msgid "4"
 msgstr "4"
 
-#: todo/tododelegates.cpp:153 todo/todoview.cpp:494
+#: todo/tododelegates.cpp:153 todo/todoview.cpp:482
 #, kde-format
 msgctxt "@action:inmenu medium priority"
 msgid "5 (medium)"
@@ -2307,13 +2307,13 @@ msgctxt "@action:inmenu"
 msgid "8"
 msgstr "8"
 
-#: todo/tododelegates.cpp:157 todo/todoview.cpp:498
+#: todo/tododelegates.cpp:157 todo/todoview.cpp:486
 #, kde-format
 msgctxt "@action:inmenu lowest priority"
 msgid "9 (lowest)"
 msgstr "9 (la plus basse)"
 
-#: todo/todoview.cpp:261
+#: todo/todoview.cpp:249
 #, kde-format
 msgctxt "@info"
 msgid "Cannot move to-do to itself or a child of itself."
@@ -2321,19 +2321,19 @@ msgstr ""
 "Impossible de déplacer la tâche à l'intérieur d'elle-même ou d'une de ses "
 "descendances."
 
-#: todo/todoview.cpp:262
+#: todo/todoview.cpp:250
 #, kde-format
 msgctxt "@title:window"
 msgid "Drop To-do"
 msgstr "Déposer une tâche à faire"
 
-#: todo/todoview.cpp:333
+#: todo/todoview.cpp:321
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create an open-ended to-do"
 msgstr "Créer une tâche à faire sans date de fin"
 
-#: todo/todoview.cpp:336
+#: todo/todoview.cpp:324
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -2348,7 +2348,7 @@ msgstr ""
 "modifier la tâche nouvellement créée si vous voulez y ajouter d'autres "
 "propriétés. </note></para>"
 
-#: todo/todoview.cpp:346
+#: todo/todoview.cpp:334
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Display to-dos in a full window without the sidebar"
@@ -2356,7 +2356,7 @@ msgstr ""
 "Afficher les tâches à faire sur la totalité de la fenêtre sans la barre "
 "latérale"
 
-#: todo/todoview.cpp:348
+#: todo/todoview.cpp:336
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -2366,13 +2366,13 @@ msgstr ""
 "La sélection de ce bouton permettra l'affichage des tâches à faire dans une "
 "fenêtre plus importante grâce au masquage de la barre latérale."
 
-#: todo/todoview.cpp:354
+#: todo/todoview.cpp:342
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Display to-dos in a flat list or a tree"
 msgstr "Afficher les tâches dans une vue à plat plutôt qu'en arborescence"
 
-#: todo/todoview.cpp:356
+#: todo/todoview.cpp:344
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -2383,169 +2383,169 @@ msgstr ""
 "liste à plat, soit dans une arborescence hiérarchique. Les liens de parenté "
 "seront supprimés."
 
-#: todo/todoview.cpp:395
+#: todo/todoview.cpp:383
 #, kde-format
 msgctxt "@action:inmenu show the to-do"
 msgid "&Show"
 msgstr "&Afficher"
 
-#: todo/todoview.cpp:400
+#: todo/todoview.cpp:388
 #, kde-format
 msgctxt "@action:inmenu edit the to-do"
 msgid "&Edit…"
 msgstr "&Édition..."
 
-#: todo/todoview.cpp:407
+#: todo/todoview.cpp:395
 #, kde-format
 msgctxt "@action:inmenu delete the to-do"
 msgid "&Delete"
 msgstr "&Supprimer"
 
-#: todo/todoview.cpp:416
+#: todo/todoview.cpp:404
 #, kde-format
 msgctxt "@action:inmenu print the to-do"
 msgid "&Print…"
 msgstr "Im&primer..."
 
-#: todo/todoview.cpp:421
+#: todo/todoview.cpp:409
 #, kde-format
 msgctxt "@action:inmenu print preview the to-do"
 msgid "Print Previe&w…"
 msgstr "Aperçu a&vant impression..."
 
-#: todo/todoview.cpp:428
+#: todo/todoview.cpp:416
 #, kde-format
 msgctxt "@action:inmenu create a new to-do"
 msgid "New &To-do…"
 msgstr "Nouvelle &tâche..."
 
-#: todo/todoview.cpp:432
+#: todo/todoview.cpp:420
 #, kde-format
 msgctxt "@action:inmenu create a new sub-to-do"
 msgid "New Su&b-to-do…"
 msgstr "Nouvelle s&ous-tâche..."
 
-#: todo/todoview.cpp:436
+#: todo/todoview.cpp:424
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Make this To-do Independent"
 msgstr "&Rendre cette tâche indépendante"
 
-#: todo/todoview.cpp:438
+#: todo/todoview.cpp:426
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Make all Sub-to-dos &Independent"
 msgstr "Rendre toutes les sous-tâches &indépendantes"
 
-#: todo/todoview.cpp:449
+#: todo/todoview.cpp:437
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Create Event from To-do"
 msgstr "Créer un évènement à partir des choses à faire"
 
-#: todo/todoview.cpp:457
+#: todo/todoview.cpp:445
 #, kde-format
 msgctxt "@action:inmenu set or unset to-do is completed"
 msgid "Togg&le To-do Completed"
 msgstr "Afficher / Masquer les tâches terminées"
 
-#: todo/todoview.cpp:461
+#: todo/todoview.cpp:449
 #, kde-format
 msgctxt "@action:inmenu enable or disable reminder"
 msgid "&Toggle Reminder"
 msgstr "Activer / Désactiver le rappel"
 
-#: todo/todoview.cpp:468
+#: todo/todoview.cpp:456
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Copy To"
 msgstr "&Copier dans"
 
-#: todo/todoview.cpp:475
+#: todo/todoview.cpp:463
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Move To"
 msgstr "&Déplacer vers"
 
-#: todo/todoview.cpp:486
+#: todo/todoview.cpp:474
 #, kde-format
 msgctxt "@action:inmenu delete completed to-dos"
 msgid "Pur&ge Completed"
 msgstr "Pur&ger les tâches achevés"
 
-#: todo/todoview.cpp:489
+#: todo/todoview.cpp:477
 #, kde-format
 msgctxt "@action:inmenu unspecified priority"
 msgid "unspecified"
 msgstr "non spécifié"
 
-#: todo/todoview.cpp:491
+#: todo/todoview.cpp:479
 #, kde-format
 msgctxt "@action:inmenu priority value=2"
 msgid "2"
 msgstr "2"
 
-#: todo/todoview.cpp:492
+#: todo/todoview.cpp:480
 #, kde-format
 msgctxt "@action:inmenu priority value=3"
 msgid "3"
 msgstr "3"
 
-#: todo/todoview.cpp:493
+#: todo/todoview.cpp:481
 #, kde-format
 msgctxt "@action:inmenu priority value=4"
 msgid "4"
 msgstr "4"
 
-#: todo/todoview.cpp:495
+#: todo/todoview.cpp:483
 #, kde-format
 msgctxt "@action:inmenu priority value=6"
 msgid "6"
 msgstr "6"
 
-#: todo/todoview.cpp:496
+#: todo/todoview.cpp:484
 #, kde-format
 msgctxt "@action:inmenu priority value=7"
 msgid "7"
 msgstr "7"
 
-#: todo/todoview.cpp:497
+#: todo/todoview.cpp:485
 #, kde-format
 msgctxt "@action:inmenu priority value=8"
 msgid "8"
 msgstr "8"
 
-#: todo/todoview.cpp:856
+#: todo/todoview.cpp:844
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Toggle Reminder Off"
 msgstr "Ac&tiver / Désactiver la suppression de rappel"
 
-#: todo/todoview.cpp:857
+#: todo/todoview.cpp:845
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Toggle Reminder On"
 msgstr "Ac&tiver / Désactiver l'activation du rappel"
 
-#: todo/todoview.cpp:1195
+#: todo/todoview.cpp:1183
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Display the sidebar"
 msgstr "Afficher la barre latérale"
 
-#: todo/todoview.cpp:1198
+#: todo/todoview.cpp:1186
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide the sidebar"
 msgstr "Masquer la barre latérale"
 
-#: todo/todoview.cpp:1217
+#: todo/todoview.cpp:1205
 #, kde-format
 msgctxt "@info::tooltip"
 msgid "Switch to the tree list display"
 msgstr "Basculer vers l'affichage en liste arborescente"
 
-#: todo/todoview.cpp:1220
+#: todo/todoview.cpp:1208
 #, kde-format
 msgctxt "@info::tooltip"
 msgid "Switch to the flat list display"
@@ -2651,33 +2651,33 @@ msgctxt "@action:inmenu"
 msgid "%1"
 msgstr "%1"
 
-#: todo/todoviewsortfilterproxymodel.cpp:159
+#: todo/todoviewsortfilterproxymodel.cpp:157
 #, kde-format
 msgctxt "priority is unspecified"
 msgid "unspecified"
 msgstr "non spécifié"
 
+#: todo/todoviewsortfilterproxymodel.cpp:158
 #: todo/todoviewsortfilterproxymodel.cpp:160
 #: todo/todoviewsortfilterproxymodel.cpp:162
 #: todo/todoviewsortfilterproxymodel.cpp:164
-#: todo/todoviewsortfilterproxymodel.cpp:166
 #, kde-format
 msgid "%1"
 msgstr "%1"
 
-#: todo/todoviewsortfilterproxymodel.cpp:161
+#: todo/todoviewsortfilterproxymodel.cpp:159
 #, kde-format
 msgctxt "highest priority"
 msgid "%1 (highest)"
 msgstr "%1 (la plus haute)"
 
-#: todo/todoviewsortfilterproxymodel.cpp:163
+#: todo/todoviewsortfilterproxymodel.cpp:161
 #, kde-format
 msgctxt "medium priority"
 msgid "%1 (medium)"
 msgstr "%1 (moyenne)"
 
-#: todo/todoviewsortfilterproxymodel.cpp:165
+#: todo/todoviewsortfilterproxymodel.cpp:163
 #, kde-format
 msgctxt "lowest priority"
 msgid "%1 (lowest)"
