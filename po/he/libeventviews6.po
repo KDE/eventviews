@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: eventviews\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:04+0000\n"
+"POT-Creation-Date: 2026-12-14 01:08+0000\n"
 "PO-Revision-Date: 2026-08-30 22:07+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -1452,7 +1452,7 @@ msgstr ""
 
 #. i18n: ectx: label, entry, group (Colors)
 #. i18n: ectx: label, entry (AgendaBgColor), group (Colors)
-#: eventviews.kcfg:355 eventviews.kcfg:403
+#: eventviews.kcfg:355 eventviews.kcfg:502
 #, kde-format
 msgid "Agenda View background color"
 msgstr "צבע רקע לתצוגת סדר יום"
@@ -1466,7 +1466,7 @@ msgstr "כשלא נעשה שימוש בצבעי המערכת, אפשר להגד�
 
 #. i18n: ectx: whatsthis, entry, group (Colors)
 #. i18n: ectx: whatsthis, entry (AgendaBgColor), group (Colors)
-#: eventviews.kcfg:357 eventviews.kcfg:404
+#: eventviews.kcfg:357 eventviews.kcfg:503
 #, kde-format
 msgid "Select the Agenda View background color here."
 msgstr "כאן אפשר לבחור את צבע רקע תצוגת סדר היום."
@@ -1511,92 +1511,313 @@ msgstr ""
 msgid "Select the working hours color for the Agenda View here."
 msgstr "ניתן לבחור כאן בצבע לסימון שעות העבודה בתצוגת סדר היום."
 
-#. i18n: ectx: label, entry, group (Colors)
+#. i18n: ectx: label, entry (AgendaGridCustomLines), group (Colors)
 #: eventviews.kcfg:373
+#, kde-format
+msgid "Use custom grid lines"
+msgstr ""
+
+#. i18n: ectx: tooltip, entry (AgendaGridCustomLines), group (Colors)
+#: eventviews.kcfg:374
+#, kde-format
+msgid "Use your own colors and styles for the Agenda View grid lines"
+msgstr ""
+
+#. i18n: ectx: whatsthis, entry (AgendaGridCustomLines), group (Colors)
+#: eventviews.kcfg:375
+#, kde-format
+msgid ""
+"Check this box to choose the color and style of the hour, half-hour, day "
+"separator and working hours lines of the Agenda View. When unchecked, the "
+"grid lines are derived from the system text color."
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridHourLineColor), group (Colors)
+#: eventviews.kcfg:379
+#, fuzzy, kde-format
+#| msgid "Holiday color"
+msgid "Hour line color"
+msgstr "צבע חגים"
+
+#. i18n: ectx: tooltip, entry (AgendaGridHourLineColor), group (Colors)
+#: eventviews.kcfg:380
+#, fuzzy, kde-format
+#| msgid ""
+#| "When not using system colors, set the color for the Agenda View working "
+#| "hours grid"
+msgid "When using custom grid lines, set the color of the hour lines"
+msgstr ""
+"כשלא נעשה שימוש בצבעי המערכת, אפשר להגדיר את צבע הרקע של רשת שעות העבודה"
+
+#. i18n: ectx: whatsthis, entry (AgendaGridHourLineColor), group (Colors)
+#: eventviews.kcfg:381
+#, fuzzy, kde-format
+#| msgid "Select the working hours color for the Agenda View here."
+msgid "Select the color of the hour lines in the Agenda View."
+msgstr "ניתן לבחור כאן בצבע לסימון שעות העבודה בתצוגת סדר היום."
+
+#. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
+#: eventviews.kcfg:385
+#, kde-format
+msgid "Hour line style"
+msgstr ""
+
+#. i18n: ectx: tooltip, entry (AgendaGridHourLineStyle), group (Colors)
+#: eventviews.kcfg:386
+#, kde-format
+msgid "When using custom grid lines, set the style of the hour lines"
+msgstr ""
+
+#. i18n: ectx: whatsthis, entry (AgendaGridHourLineStyle), group (Colors)
+#: eventviews.kcfg:387
+#, kde-format
+msgid ""
+"Select how the hour lines in the Agenda View are drawn: solid, dashed, "
+"dotted, dash-dotted, or not at all."
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: eventviews.kcfg:390 eventviews.kcfg:419 eventviews.kcfg:448
+#, kde-format
+msgid "Solid"
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: eventviews.kcfg:393 eventviews.kcfg:422 eventviews.kcfg:451
+#, kde-format
+msgid "Dashed"
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: eventviews.kcfg:396 eventviews.kcfg:425 eventviews.kcfg:454
+#, kde-format
+msgid "Dotted"
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: eventviews.kcfg:399 eventviews.kcfg:428 eventviews.kcfg:457
+#, kde-format
+msgid "Dash-dotted"
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: eventviews.kcfg:402 eventviews.kcfg:431 eventviews.kcfg:460
+#, kde-format
+msgid "Hidden"
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineColor), group (Colors)
+#: eventviews.kcfg:408
+#, fuzzy, kde-format
+#| msgid "Holiday color"
+msgid "Half-hour line color"
+msgstr "צבע חגים"
+
+#. i18n: ectx: tooltip, entry (AgendaGridHalfHourLineColor), group (Colors)
+#: eventviews.kcfg:409
+#, fuzzy, kde-format
+#| msgid ""
+#| "When not using system colors, set the color for the Agenda View working "
+#| "hours grid"
+msgid "When using custom grid lines, set the color of the half-hour lines"
+msgstr ""
+"כשלא נעשה שימוש בצבעי המערכת, אפשר להגדיר את צבע הרקע של רשת שעות העבודה"
+
+#. i18n: ectx: whatsthis, entry (AgendaGridHalfHourLineColor), group (Colors)
+#: eventviews.kcfg:410
+#, fuzzy, kde-format
+#| msgid "Select the working hours color for the Agenda View here."
+msgid "Select the color of the half-hour lines in the Agenda View."
+msgstr "ניתן לבחור כאן בצבע לסימון שעות העבודה בתצוגת סדר היום."
+
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#: eventviews.kcfg:414
+#, kde-format
+msgid "Half-hour line style"
+msgstr ""
+
+#. i18n: ectx: tooltip, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#: eventviews.kcfg:415
+#, kde-format
+msgid "When using custom grid lines, set the style of the half-hour lines"
+msgstr ""
+
+#. i18n: ectx: whatsthis, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#: eventviews.kcfg:416
+#, kde-format
+msgid ""
+"Select how the half-hour lines in the Agenda View are drawn: solid, dashed, "
+"dotted, dash-dotted, or not at all."
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridDayLineColor), group (Colors)
+#: eventviews.kcfg:437
+#, kde-format
+msgid "Day separator line color"
+msgstr ""
+
+#. i18n: ectx: tooltip, entry (AgendaGridDayLineColor), group (Colors)
+#: eventviews.kcfg:438
+#, fuzzy, kde-format
+#| msgid ""
+#| "When not using system colors, set the color for the Agenda View background"
+msgid ""
+"When using custom grid lines, set the color of the vertical lines between "
+"days"
+msgstr "כשלא נעשה שימוש בצבעי המערכת, אפשר להגדיר את צבע הרקע של סדר היום"
+
+#. i18n: ectx: whatsthis, entry (AgendaGridDayLineColor), group (Colors)
+#: eventviews.kcfg:439
+#, fuzzy, kde-format
+#| msgid "Set the color for holidays in Month View"
+msgid "Select the color of the vertical lines between days in the Agenda View."
+msgstr "הגדרת צבע החגים לחגים בתצוגת חודש"
+
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: eventviews.kcfg:443
+#, kde-format
+msgid "Day separator line style"
+msgstr ""
+
+#. i18n: ectx: tooltip, entry (AgendaGridDayLineStyle), group (Colors)
+#: eventviews.kcfg:444
+#, kde-format
+msgid ""
+"When using custom grid lines, set the style of the vertical lines between "
+"days"
+msgstr ""
+
+#. i18n: ectx: whatsthis, entry (AgendaGridDayLineStyle), group (Colors)
+#: eventviews.kcfg:445
+#, kde-format
+msgid ""
+"Select how the vertical lines between days in the Agenda View are drawn: "
+"solid, dashed, dotted, dash-dotted, or not at all."
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridWorkingHoursLineColor), group (Colors)
+#: eventviews.kcfg:466
+#, fuzzy, kde-format
+#| msgid "Working hours color"
+msgid "Working hours line color"
+msgstr "צבע שעות עבודה"
+
+#. i18n: ectx: tooltip, entry (AgendaGridWorkingHoursLineColor), group (Colors)
+#: eventviews.kcfg:467
+#, fuzzy, kde-format
+#| msgid ""
+#| "When not using system colors, set the color for the Agenda View working "
+#| "hours grid"
+msgid ""
+"When using custom grid lines, set the color of the hour and half-hour lines "
+"inside working hours"
+msgstr ""
+"כשלא נעשה שימוש בצבעי המערכת, אפשר להגדיר את צבע הרקע של רשת שעות העבודה"
+
+#. i18n: ectx: whatsthis, entry (AgendaGridWorkingHoursLineColor), group (Colors)
+#: eventviews.kcfg:468
+#, kde-format
+msgid ""
+"Select the color of the hour and half-hour lines inside the working hours of "
+"the Agenda View. They keep the hour and half-hour line styles."
+msgstr ""
+
+#. i18n: ectx: label, entry, group (Colors)
+#: eventviews.kcfg:472
 #, kde-format
 msgid "Agenda View current-time (Marcus Bains) line color"
 msgstr "צבע קו הזמן (מרקוס ביינס) הנוכחי בתצוגת סדר היום"
 
 #. i18n: ectx: tooltip, entry, group (Colors)
-#: eventviews.kcfg:374
+#: eventviews.kcfg:473
 #, kde-format
 msgid "Set the color for the Agenda View current-time (Marcus Bains) line"
 msgstr "הגדרת הצבע לקו הזמן הנוכחי (מרקוס ביינס) בתצוגת סדר היום"
 
 #. i18n: ectx: whatsthis, entry, group (Colors)
-#: eventviews.kcfg:375 viewerapp/settings.kcfg:191
+#: eventviews.kcfg:474 viewerapp/settings.kcfg:191
 #, kde-format
 msgid "Select a color to use for the current-time (Marcus Bains) line."
 msgstr "נא לבחור את הצבע של שורת הזמן הנוכחי (מרקוס ביינס)."
 
 #. i18n: ectx: label, entry (TodoDueTodayColor), group (Colors)
-#: eventviews.kcfg:379 viewerapp/settings.kcfg:202
+#: eventviews.kcfg:478 viewerapp/settings.kcfg:202
 #, kde-format
 msgid "To-do due today color"
 msgstr "צבע למשימות שתאריך היעד שלהן הוא היום"
 
 #. i18n: ectx: tooltip, entry (TodoDueTodayColor), group (Colors)
-#: eventviews.kcfg:380
+#: eventviews.kcfg:479
 #, kde-format
 msgid "Set the color for to-dos that are due today"
 msgstr "הגדרת הצבע למטלות שאמורות להסתיים היום"
 
 #. i18n: ectx: whatsthis, entry (TodoDueTodayColor), group (Colors)
-#: eventviews.kcfg:381 viewerapp/settings.kcfg:203
+#: eventviews.kcfg:480 viewerapp/settings.kcfg:203
 #, kde-format
 msgid "Select the to-do due today color here."
 msgstr "כאן אפשר לבחור צבע למטלות שתאריך היעד שלהן הוא היום."
 
 #. i18n: ectx: label, entry (TodoOverdueColor), group (Colors)
-#: eventviews.kcfg:385 viewerapp/settings.kcfg:207
+#: eventviews.kcfg:484 viewerapp/settings.kcfg:207
 #, kde-format
 msgid "To-do overdue color"
 msgstr "צבע מטלה שתאריך היעד שלה עבר"
 
 #. i18n: ectx: tooltip, entry (TodoOverdueColor), group (Colors)
-#: eventviews.kcfg:386
+#: eventviews.kcfg:485
 #, kde-format
 msgid "Set the color for overdue to-dos"
 msgstr "הגדרת צבע של מטלות שמועד הסיום שלהן חלף."
 
 #. i18n: ectx: whatsthis, entry (TodoOverdueColor), group (Colors)
-#: eventviews.kcfg:387 viewerapp/settings.kcfg:208
+#: eventviews.kcfg:486 viewerapp/settings.kcfg:208
 #, kde-format
 msgid "Select the to-do overdue color here."
 msgstr "כאן אפשר לבחור צבע מטלה שתאריך היעד שלה עבר."
 
 #. i18n: ectx: label, entry (MonthTodayColor), group (Colors)
-#: eventviews.kcfg:391
+#: eventviews.kcfg:490
 #, kde-format
 msgid "Month View today background color"
 msgstr "צבע רקע לתצוגת היום בחודש"
 
 #. i18n: ectx: tooltip, entry (MonthTodayColor), group (Colors)
-#: eventviews.kcfg:392
+#: eventviews.kcfg:491
 #, kde-format
 msgid "Set the background color for today's date in Month View"
 msgstr "הגדרת צבע הרקע לתאריך של היום בתצוגת חודש"
 
 #. i18n: ectx: whatsthis, entry (MonthTodayColor), group (Colors)
-#: eventviews.kcfg:393
+#: eventviews.kcfg:492
 #, kde-format
 msgid "In Month View, select the background color for today's date."
 msgstr "בתצוגת חודש, לבחור את צבע הרקע לתאריך של היום."
 
 #. i18n: ectx: label, entry, group (Colors)
-#: eventviews.kcfg:397
+#: eventviews.kcfg:496
 #, kde-format
 msgid "Month View holiday color"
 msgstr "צבע חגים לתצוגת החודש"
 
 #. i18n: ectx: tooltip, entry, group (Colors)
-#: eventviews.kcfg:398
+#: eventviews.kcfg:497
 #, kde-format
 msgid "Set the color for holidays in Month View"
 msgstr "הגדרת צבע החגים לחגים בתצוגת חודש"
 
 #. i18n: ectx: whatsthis, entry, group (Colors)
-#: eventviews.kcfg:399
+#: eventviews.kcfg:498
 #, kde-format
 msgid ""
 "In Month View, select the color for holidays. This color will be used for "
@@ -1607,19 +1828,19 @@ msgstr ""
 "ותאריכים החגים בתאריכון."
 
 #. i18n: ectx: label, entry, group (Fonts)
-#: eventviews.kcfg:411 viewerapp/settings.kcfg:221
+#: eventviews.kcfg:510 viewerapp/settings.kcfg:221
 #, kde-format
 msgid "Time bar"
 msgstr "סרגל זמן"
 
 #. i18n: ectx: tooltip, entry, group (Fonts)
-#: eventviews.kcfg:412
+#: eventviews.kcfg:511
 #, kde-format
 msgid "Set the Agenda View time bar labels font"
 msgstr "הגדרת גופן תוויות פסי הזמן בתצוגת סדר היום"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
-#: eventviews.kcfg:413
+#: eventviews.kcfg:512
 #, kde-format
 msgid ""
 "Press this button to configure the time bar font. The time bar is the widget "
@@ -1631,19 +1852,19 @@ msgstr ""
 "שמאפשר לך לבחור את גופן השעה לסרגל השעות."
 
 #. i18n: ectx: label, entry, group (Fonts)
-#: eventviews.kcfg:416
+#: eventviews.kcfg:515
 #, kde-format
 msgid "Month View"
 msgstr "תצוגת חודש"
 
 #. i18n: ectx: tooltip, entry, group (Fonts)
-#: eventviews.kcfg:417
+#: eventviews.kcfg:516
 #, kde-format
 msgid "Set the font for Month View items"
 msgstr "הגדרת הגופן לפריטי תצוגת חודש"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
-#: eventviews.kcfg:418
+#: eventviews.kcfg:517
 #, kde-format
 msgid ""
 "Press this button to configure the Month View font. This button will open "
@@ -1654,19 +1875,19 @@ msgstr ""
 "חלונית „בחירת גופן” שבה ניתן לבחור את הגופן לפריטים בתצוגת החודש."
 
 #. i18n: ectx: label, entry, group (Fonts)
-#: eventviews.kcfg:421
+#: eventviews.kcfg:520
 #, kde-format
 msgid "Agenda View"
 msgstr "תצוגת סדר יום"
 
 #. i18n: ectx: tooltip, entry, group (Fonts)
-#: eventviews.kcfg:422
+#: eventviews.kcfg:521
 #, kde-format
 msgid "Set the font for Agenda View items"
 msgstr "הגדרת הגופן לפריטי תצוגת סדר היום"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
-#: eventviews.kcfg:423
+#: eventviews.kcfg:522
 #, kde-format
 msgid ""
 "Press this button to configure the Agenda View font. This button will open "
@@ -1677,19 +1898,19 @@ msgstr ""
 "חלונית „בחירת גופן” שבה ניתן לבחור את הגופן לאירועים בתצוגת סדר היום."
 
 #. i18n: ectx: label, entry, group (Fonts)
-#: eventviews.kcfg:426
+#: eventviews.kcfg:525
 #, kde-format
 msgid "Current-time (Marcus Bains) line"
 msgstr "קו הזמן הנוכחי (מרקוס ביינס)"
 
 #. i18n: ectx: tooltip, entry, group (Fonts)
-#: eventviews.kcfg:427
+#: eventviews.kcfg:526
 #, kde-format
 msgid "Set the font for the current-time (Marcus Bains) line in Agenda View"
 msgstr "הגדרת גופן קו הזמן הנוכחי (מרקוס ביינס) בתצוגת סדר היום."
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
-#: eventviews.kcfg:428
+#: eventviews.kcfg:527
 #, kde-format
 msgid ""
 "Press this button to configure the current-time (Marcus Bains) line font. "
@@ -1701,31 +1922,31 @@ msgstr ""
 "הנוכחי בתצוגת סדר היום."
 
 #. i18n: ectx: label, entry (DefaultTodoAttachMethod), group (Hidden Options)
-#: eventviews.kcfg:447
+#: eventviews.kcfg:546
 #, kde-format
 msgid "Default todo attachment method"
 msgstr "שיטת הצמדת קבצים למטלות כברירת מחדל"
 
 #. i18n: ectx: whatsthis, entry (DefaultTodoAttachMethod), group (Hidden Options)
-#: eventviews.kcfg:448
+#: eventviews.kcfg:547
 #, kde-format
 msgid "The default way of attaching dropped emails to a task"
 msgstr "דרך ברירת המחדל לצירוף הודעות למשימה"
 
 #. i18n: ectx: label, entry (DefaultTodoAttachMethod), group (Hidden Options)
-#: eventviews.kcfg:451
+#: eventviews.kcfg:550
 #, kde-format
 msgid "Always ask"
 msgstr "תמיד לשאול"
 
 #. i18n: ectx: label, entry (DefaultTodoAttachMethod), group (Hidden Options)
-#: eventviews.kcfg:454
+#: eventviews.kcfg:553
 #, kde-format
 msgid "Only attach link to message"
 msgstr "רק לצרף קישור להודעה"
 
 #. i18n: ectx: label, entry (DefaultTodoAttachMethod), group (Hidden Options)
-#: eventviews.kcfg:457
+#: eventviews.kcfg:556
 #, kde-format
 msgid "Attach complete message"
 msgstr "צירוף ההודעה בשלמותה"
