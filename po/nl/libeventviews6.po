@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:08+0000\n"
-"PO-Revision-Date: 2026-08-28 10:21+0200\n"
-"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
+"PO-Revision-Date: 2026-12-14 15:00+0100\n"
+"Last-Translator: Freek de Kruijf <f.de.kruijf@gmail.com>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -1593,13 +1593,15 @@ msgstr "Selecteer hier de kleur voor de werkuren in de agendaweergave."
 #: eventviews.kcfg:373
 #, kde-format
 msgid "Use custom grid lines"
-msgstr ""
+msgstr "Aangepast roosterlijnen gebruiken"
 
 #. i18n: ectx: tooltip, entry (AgendaGridCustomLines), group (Colors)
 #: eventviews.kcfg:374
 #, kde-format
 msgid "Use your own colors and styles for the Agenda View grid lines"
 msgstr ""
+"Gebruik uw eigen kleuren en stijlen voor de roosterlijnen in de "
+"agendeweergave"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridCustomLines), group (Colors)
 #: eventviews.kcfg:375
@@ -1609,43 +1611,42 @@ msgid ""
 "separator and working hours lines of the Agenda View. When unchecked, the "
 "grid lines are derived from the system text color."
 msgstr ""
+"Activeer dit selectievakje om de kleur en stijl te kiezen voor de lijnen die "
+"in de agendeweergave de uren, halve uren, dagafscheidingen en werkuren "
+"markeren. Indien uitgeschakeld, worden de rasterlijnen afgeleid van de "
+"tekstkleur van het systeem."
 
 #. i18n: ectx: label, entry (AgendaGridHourLineColor), group (Colors)
 #: eventviews.kcfg:379
-#, fuzzy, kde-format
-#| msgid "Holiday color"
+#, kde-format
 msgid "Hour line color"
-msgstr "Feestdagkleur"
+msgstr "Kleur van uurlijn"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHourLineColor), group (Colors)
 #: eventviews.kcfg:380
-#, fuzzy, kde-format
-#| msgid ""
-#| "When not using system colors, set the color for the Agenda View working "
-#| "hours grid"
+#, kde-format
 msgid "When using custom grid lines, set the color of the hour lines"
 msgstr ""
-"Bij geen gebruik van systeemkleuren stel de kleur in voor het werkurenraster "
-"van de agendaweergave"
+"Stel bij gebruik van aangepaste rasterlijnen de kleur van de uurlijnen in"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHourLineColor), group (Colors)
 #: eventviews.kcfg:381
-#, fuzzy, kde-format
-#| msgid "Select the working hours color for the Agenda View here."
+#, kde-format
 msgid "Select the color of the hour lines in the Agenda View."
-msgstr "Selecteer hier de kleur voor de werkuren in de agendaweergave."
+msgstr "Selecteer de kleur van de uurlijnen in de agendaweergave."
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:385
 #, kde-format
 msgid "Hour line style"
-msgstr ""
+msgstr "Stijl van uurlijn"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:386
 #, kde-format
 msgid "When using custom grid lines, set the style of the hour lines"
 msgstr ""
+"Stel bij gebruik van aangepaste rasterlijnen de stijl van de uurlijnen in"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:387
@@ -1654,6 +1655,8 @@ msgid ""
 "Select how the hour lines in the Agenda View are drawn: solid, dashed, "
 "dotted, dash-dotted, or not at all."
 msgstr ""
+"Selecteer hoe de uurlijnen in de agendeweergave worden getekend: "
+"doorgetrokken, gestreept, gestippeld, streep-gestippeld of helemaal niet."
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
@@ -1661,7 +1664,7 @@ msgstr ""
 #: eventviews.kcfg:390 eventviews.kcfg:419 eventviews.kcfg:448
 #, kde-format
 msgid "Solid"
-msgstr ""
+msgstr "Aaneengesloten"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
@@ -1669,7 +1672,7 @@ msgstr ""
 #: eventviews.kcfg:393 eventviews.kcfg:422 eventviews.kcfg:451
 #, kde-format
 msgid "Dashed"
-msgstr ""
+msgstr "Streepjes"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
@@ -1677,7 +1680,7 @@ msgstr ""
 #: eventviews.kcfg:396 eventviews.kcfg:425 eventviews.kcfg:454
 #, kde-format
 msgid "Dotted"
-msgstr ""
+msgstr "Gestippeld"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
@@ -1685,7 +1688,7 @@ msgstr ""
 #: eventviews.kcfg:399 eventviews.kcfg:428 eventviews.kcfg:457
 #, kde-format
 msgid "Dash-dotted"
-msgstr ""
+msgstr "Streep-gestippeld"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
@@ -1693,44 +1696,41 @@ msgstr ""
 #: eventviews.kcfg:402 eventviews.kcfg:431 eventviews.kcfg:460
 #, kde-format
 msgid "Hidden"
-msgstr ""
+msgstr "Verborgen"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: eventviews.kcfg:408
-#, fuzzy, kde-format
-#| msgid "Holiday color"
+#, kde-format
 msgid "Half-hour line color"
-msgstr "Feestdagkleur"
+msgstr "Kleur van half-uurlijn"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: eventviews.kcfg:409
-#, fuzzy, kde-format
-#| msgid ""
-#| "When not using system colors, set the color for the Agenda View working "
-#| "hours grid"
+#, kde-format
 msgid "When using custom grid lines, set the color of the half-hour lines"
 msgstr ""
-"Bij geen gebruik van systeemkleuren stel de kleur in voor het werkurenraster "
-"van de agendaweergave"
+"Stel bij gebruik van aangepaste rasterlijnen de kleur van de half-uurlijnen "
+"in"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: eventviews.kcfg:410
-#, fuzzy, kde-format
-#| msgid "Select the working hours color for the Agenda View here."
+#, kde-format
 msgid "Select the color of the half-hour lines in the Agenda View."
-msgstr "Selecteer hier de kleur voor de werkuren in de agendaweergave."
+msgstr "Selecteer de kleur van de half-uurlijnen in de agendaweergave."
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:414
 #, kde-format
 msgid "Half-hour line style"
-msgstr ""
+msgstr "Stijl van half-uurlijn"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:415
 #, kde-format
 msgid "When using custom grid lines, set the style of the half-hour lines"
 msgstr ""
+"Stel bij gebruik van aangepaste rasterlijnen de stijl van de half-uurlijnen "
+"in"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:416
@@ -1739,37 +1739,37 @@ msgid ""
 "Select how the half-hour lines in the Agenda View are drawn: solid, dashed, "
 "dotted, dash-dotted, or not at all."
 msgstr ""
+"Selecteer hoe de half-uurlijnen in de agendeweergave worden getekend: "
+"doorgetrokken, gestreept, gestippeld, streep-gestippeld of helemaal niet."
 
 #. i18n: ectx: label, entry (AgendaGridDayLineColor), group (Colors)
 #: eventviews.kcfg:437
 #, kde-format
 msgid "Day separator line color"
-msgstr ""
+msgstr "Lijnkleur van dagscheiding"
 
 #. i18n: ectx: tooltip, entry (AgendaGridDayLineColor), group (Colors)
 #: eventviews.kcfg:438
-#, fuzzy, kde-format
-#| msgid ""
-#| "When not using system colors, set the color for the Agenda View background"
+#, kde-format
 msgid ""
 "When using custom grid lines, set the color of the vertical lines between "
 "days"
 msgstr ""
-"Bij geen gebruik van systeemkleuren stel de kleur in voor de "
-"achtergrondkleurvan de agendaweergave"
+"Bij gebruik van aangepaste roosterlijnen, stel de kleur in voor de verticale "
+"lijnen tussen dagen"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridDayLineColor), group (Colors)
 #: eventviews.kcfg:439
-#, fuzzy, kde-format
-#| msgid "Set the color for holidays in Month View"
+#, kde-format
 msgid "Select the color of the vertical lines between days in the Agenda View."
-msgstr "Stel de kleur in feestdagen in de maandweergave"
+msgstr ""
+"Selecteer de kleur van de verticale lijnen tussen dagen in de agendaweergave."
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:443
 #, kde-format
 msgid "Day separator line style"
-msgstr ""
+msgstr "Lijnstijl van dagscheiding"
 
 #. i18n: ectx: tooltip, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:444
@@ -1778,6 +1778,8 @@ msgid ""
 "When using custom grid lines, set the style of the vertical lines between "
 "days"
 msgstr ""
+"Bij gebruik van aangepaste roosterlijnen, stel de stijl in voor de verticale "
+"lijnen tussen dagen"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:445
@@ -1786,26 +1788,25 @@ msgid ""
 "Select how the vertical lines between days in the Agenda View are drawn: "
 "solid, dashed, dotted, dash-dotted, or not at all."
 msgstr ""
+"Selecteer hoe de verticale lijnen tussen dagen in de agendeweergave worden "
+"getekend: doorgetrokken, gestreept, gestippeld, streep-gestippeld of "
+"helemaal niet."
 
 #. i18n: ectx: label, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: eventviews.kcfg:466
-#, fuzzy, kde-format
-#| msgid "Working hours color"
+#, kde-format
 msgid "Working hours line color"
-msgstr "Kleur voor werkuren"
+msgstr "Lijnkleur voor werkuren"
 
 #. i18n: ectx: tooltip, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: eventviews.kcfg:467
-#, fuzzy, kde-format
-#| msgid ""
-#| "When not using system colors, set the color for the Agenda View working "
-#| "hours grid"
+#, kde-format
 msgid ""
 "When using custom grid lines, set the color of the hour and half-hour lines "
 "inside working hours"
 msgstr ""
-"Bij geen gebruik van systeemkleuren stel de kleur in voor het werkurenraster "
-"van de agendaweergave"
+"Stel bij gebruik van aangepaste roosterlijnen de kleur in voor de lijnen die "
+"de uren en halve uren binnen de werktijden markeren."
 
 #. i18n: ectx: whatsthis, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: eventviews.kcfg:468
@@ -1814,6 +1815,9 @@ msgid ""
 "Select the color of the hour and half-hour lines inside the working hours of "
 "the Agenda View. They keep the hour and half-hour line styles."
 msgstr ""
+"Selecteer de kleur van de uur- en half-uurlijnen binnen de werkuren in de "
+"agendeweergave. De lijnstijlen voor de uren en halve uren blijven hierbij "
+"behouden."
 
 #. i18n: ectx: label, entry, group (Colors)
 #: eventviews.kcfg:472

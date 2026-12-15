@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: libeventviews\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:08+0000\n"
-"PO-Revision-Date: 2026-08-28 13:28+0300\n"
+"PO-Revision-Date: 2026-12-14 10:24+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -1602,13 +1602,14 @@ msgstr "Виберіть тут колір для робочих годин в �
 #: eventviews.kcfg:373
 #, kde-format
 msgid "Use custom grid lines"
-msgstr ""
+msgstr "Використовувати нетипові лінії ґратки"
 
 #. i18n: ectx: tooltip, entry (AgendaGridCustomLines), group (Colors)
 #: eventviews.kcfg:374
 #, kde-format
 msgid "Use your own colors and styles for the Agenda View grid lines"
 msgstr ""
+"Використовувати власні кольори і стилі для ліній ґратки порядку денного"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridCustomLines), group (Colors)
 #: eventviews.kcfg:375
@@ -1618,43 +1619,41 @@ msgid ""
 "separator and working hours lines of the Agenda View. When unchecked, the "
 "grid lines are derived from the system text color."
 msgstr ""
+"Позначте цей пункт, щоб вибрати колір і стиль ліній, які позначають години, "
+"півгодини, межі днів та робочі години у режимі перегляду порядку денного. "
+"Якщо пункт не позначено, лінії ґратки буде показано кольором, який у системі "
+"використовують для тексту."
 
 #. i18n: ectx: label, entry (AgendaGridHourLineColor), group (Colors)
 #: eventviews.kcfg:379
-#, fuzzy, kde-format
-#| msgid "Holiday color"
+#, kde-format
 msgid "Hour line color"
-msgstr "Колір вихідних"
+msgstr "Колір ліній годин"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHourLineColor), group (Colors)
 #: eventviews.kcfg:380
-#, fuzzy, kde-format
-#| msgid ""
-#| "When not using system colors, set the color for the Agenda View working "
-#| "hours grid"
+#, kde-format
 msgid "When using custom grid lines, set the color of the hour lines"
 msgstr ""
-"Якщо не використовуються загальносистемні кольори, встановити колір для "
-"таблиці робочих годин перегляду порядку денного"
+"При використанні нетипових кольорів ґратки встановити колір ліній годин"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHourLineColor), group (Colors)
 #: eventviews.kcfg:381
-#, fuzzy, kde-format
-#| msgid "Select the working hours color for the Agenda View here."
+#, kde-format
 msgid "Select the color of the hour lines in the Agenda View."
-msgstr "Виберіть тут колір для робочих годин в перегляді порядку денного."
+msgstr "Виберіть колір ліній годин у перегляді порядку денного."
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:385
 #, kde-format
 msgid "Hour line style"
-msgstr ""
+msgstr "Стиль ліній годин"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:386
 #, kde-format
 msgid "When using custom grid lines, set the style of the hour lines"
-msgstr ""
+msgstr "При використанні нетипових ліній ґратки встановити стиль ліній годин"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:387
@@ -1663,6 +1662,9 @@ msgid ""
 "Select how the hour lines in the Agenda View are drawn: solid, dashed, "
 "dotted, dash-dotted, or not at all."
 msgstr ""
+"Виберіть, як буде показано лінії годин у режимі перегляду порядку денного: "
+"суцільні, штрихові, пунктирні, штрих-пунктирні або їх взагалі не буде "
+"показано."
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
@@ -1670,7 +1672,7 @@ msgstr ""
 #: eventviews.kcfg:390 eventviews.kcfg:419 eventviews.kcfg:448
 #, kde-format
 msgid "Solid"
-msgstr ""
+msgstr "Суцільна"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
@@ -1678,7 +1680,7 @@ msgstr ""
 #: eventviews.kcfg:393 eventviews.kcfg:422 eventviews.kcfg:451
 #, kde-format
 msgid "Dashed"
-msgstr ""
+msgstr "Штрихова"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
@@ -1686,7 +1688,7 @@ msgstr ""
 #: eventviews.kcfg:396 eventviews.kcfg:425 eventviews.kcfg:454
 #, kde-format
 msgid "Dotted"
-msgstr ""
+msgstr "Пунктирна"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
@@ -1694,7 +1696,7 @@ msgstr ""
 #: eventviews.kcfg:399 eventviews.kcfg:428 eventviews.kcfg:457
 #, kde-format
 msgid "Dash-dotted"
-msgstr ""
+msgstr "Штрих-пунктирна"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
@@ -1702,44 +1704,39 @@ msgstr ""
 #: eventviews.kcfg:402 eventviews.kcfg:431 eventviews.kcfg:460
 #, kde-format
 msgid "Hidden"
-msgstr ""
+msgstr "Прихована"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: eventviews.kcfg:408
-#, fuzzy, kde-format
-#| msgid "Holiday color"
+#, kde-format
 msgid "Half-hour line color"
-msgstr "Колір вихідних"
+msgstr "Колір ліній півгодин"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: eventviews.kcfg:409
-#, fuzzy, kde-format
-#| msgid ""
-#| "When not using system colors, set the color for the Agenda View working "
-#| "hours grid"
+#, kde-format
 msgid "When using custom grid lines, set the color of the half-hour lines"
 msgstr ""
-"Якщо не використовуються загальносистемні кольори, встановити колір для "
-"таблиці робочих годин перегляду порядку денного"
+"При використанні нетипових кольорів ґратки встановити колір ліній півгодин"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: eventviews.kcfg:410
-#, fuzzy, kde-format
-#| msgid "Select the working hours color for the Agenda View here."
+#, kde-format
 msgid "Select the color of the half-hour lines in the Agenda View."
-msgstr "Виберіть тут колір для робочих годин в перегляді порядку денного."
+msgstr "Виберіть колір ліній півгодин у перегляді порядку денного."
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:414
 #, kde-format
 msgid "Half-hour line style"
-msgstr ""
+msgstr "Стиль ліній півгодин"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:415
 #, kde-format
 msgid "When using custom grid lines, set the style of the half-hour lines"
 msgstr ""
+"При використанні нетипових ліній ґратки встановити стиль ліній півгодин"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:416
@@ -1748,37 +1745,38 @@ msgid ""
 "Select how the half-hour lines in the Agenda View are drawn: solid, dashed, "
 "dotted, dash-dotted, or not at all."
 msgstr ""
+"Виберіть, як буде показано лінії півгодин у режимі перегляду порядку "
+"денного: суцільні, штрихові, пунктирні, штрих-пунктирні або їх взагалі не "
+"буде показано."
 
 #. i18n: ectx: label, entry (AgendaGridDayLineColor), group (Colors)
 #: eventviews.kcfg:437
 #, kde-format
 msgid "Day separator line color"
-msgstr ""
+msgstr "Колір лінії роздільника днів"
 
 #. i18n: ectx: tooltip, entry (AgendaGridDayLineColor), group (Colors)
 #: eventviews.kcfg:438
-#, fuzzy, kde-format
-#| msgid ""
-#| "When not using system colors, set the color for the Agenda View background"
+#, kde-format
 msgid ""
 "When using custom grid lines, set the color of the vertical lines between "
 "days"
 msgstr ""
-"Якщо не використовуються загальносистемні кольори, встановити колір для тла "
-"перегляду порядку денного"
+"При використанні нетипових ліній ґратки встановити колір вертикальних ліній "
+"між днями"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridDayLineColor), group (Colors)
 #: eventviews.kcfg:439
-#, fuzzy, kde-format
-#| msgid "Set the color for holidays in Month View"
+#, kde-format
 msgid "Select the color of the vertical lines between days in the Agenda View."
-msgstr "Встановити колір для свят на панелі перегляду місяця"
+msgstr ""
+"Виберіть колір вертикальних ліній між днями у перегляді порядку денного."
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:443
 #, kde-format
 msgid "Day separator line style"
-msgstr ""
+msgstr "Стиль лінії роздільника днів"
 
 #. i18n: ectx: tooltip, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:444
@@ -1787,6 +1785,8 @@ msgid ""
 "When using custom grid lines, set the style of the vertical lines between "
 "days"
 msgstr ""
+"При використанні нетипових ліній ґратки встановити стиль вертикальних ліній "
+"між днями"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:445
@@ -1795,26 +1795,25 @@ msgid ""
 "Select how the vertical lines between days in the Agenda View are drawn: "
 "solid, dashed, dotted, dash-dotted, or not at all."
 msgstr ""
+"Виберіть, як буде показано вертикальні лінії між днями у режимі перегляду "
+"порядку денного: суцільні, штрихові, пунктирні, штрих-пунктирні або їх "
+"взагалі не буде показано."
 
 #. i18n: ectx: label, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: eventviews.kcfg:466
-#, fuzzy, kde-format
-#| msgid "Working hours color"
+#, kde-format
 msgid "Working hours line color"
-msgstr "Колір робочих годин"
+msgstr "Колір ліній робочих годин"
 
 #. i18n: ectx: tooltip, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: eventviews.kcfg:467
-#, fuzzy, kde-format
-#| msgid ""
-#| "When not using system colors, set the color for the Agenda View working "
-#| "hours grid"
+#, kde-format
 msgid ""
 "When using custom grid lines, set the color of the hour and half-hour lines "
 "inside working hours"
 msgstr ""
-"Якщо не використовуються загальносистемні кольори, встановити колір для "
-"таблиці робочих годин перегляду порядку денного"
+"При використанні нетипових кольорів ґратки встановити колір ліній годин і "
+"пів годин у межах робочого часу"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: eventviews.kcfg:468
@@ -1823,6 +1822,9 @@ msgid ""
 "Select the color of the hour and half-hour lines inside the working hours of "
 "the Agenda View. They keep the hour and half-hour line styles."
 msgstr ""
+"Виберіть колір ліній годин і півгодин у межах робочого часу в режимі "
+"перегляду порядку денного. При цьому зберігаються стилі ліній для годин і "
+"півгодин."
 
 #. i18n: ectx: label, entry, group (Colors)
 #: eventviews.kcfg:472
