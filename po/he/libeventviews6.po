@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: eventviews\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:08+0000\n"
+"POT-Creation-Date: 2026-12-16 01:04+0000\n"
 "PO-Revision-Date: 2026-08-30 22:07+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -1577,42 +1577,37 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
-#: eventviews.kcfg:390 eventviews.kcfg:419 eventviews.kcfg:448
+#: eventviews.kcfg:390
 #, kde-format
+msgctxt "@option draw a solid line at the hour"
 msgid "Solid"
 msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
-#: eventviews.kcfg:393 eventviews.kcfg:422 eventviews.kcfg:451
+#: eventviews.kcfg:393
 #, kde-format
+msgctxt "@option draw a dashed line at the hour"
 msgid "Dashed"
 msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
-#: eventviews.kcfg:396 eventviews.kcfg:425 eventviews.kcfg:454
+#: eventviews.kcfg:396
 #, kde-format
+msgctxt "@option draw a dotted line at the hour"
 msgid "Dotted"
 msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
-#: eventviews.kcfg:399 eventviews.kcfg:428 eventviews.kcfg:457
+#: eventviews.kcfg:399
 #, kde-format
+msgctxt "@option draw a dash-dotted line at the hour"
 msgid "Dash-dotted"
 msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
-#: eventviews.kcfg:402 eventviews.kcfg:431 eventviews.kcfg:460
+#: eventviews.kcfg:402
 #, kde-format
+msgctxt "@option do not draw a line at the hour"
 msgid "Hidden"
 msgstr ""
 
@@ -1660,6 +1655,41 @@ msgid ""
 "dotted, dash-dotted, or not at all."
 msgstr ""
 
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#: eventviews.kcfg:419
+#, kde-format
+msgctxt "@option draw a solid line at the half-hour"
+msgid "Solid"
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#: eventviews.kcfg:422
+#, kde-format
+msgctxt "@option draw a dashed line at the half-hour"
+msgid "Dashed"
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#: eventviews.kcfg:425
+#, kde-format
+msgctxt "@option draw a dotted line at the half-hour"
+msgid "Dotted"
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#: eventviews.kcfg:428
+#, kde-format
+msgctxt "@option draw a dash-dotted line at the half-hour"
+msgid "Dash-dotted"
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#: eventviews.kcfg:431
+#, kde-format
+msgctxt "@option do not draw a line at the half-hour"
+msgid "Hidden"
+msgstr ""
+
 #. i18n: ectx: label, entry (AgendaGridDayLineColor), group (Colors)
 #: eventviews.kcfg:437
 #, kde-format
@@ -1703,6 +1733,41 @@ msgstr ""
 msgid ""
 "Select how the vertical lines between days in the Agenda View are drawn: "
 "solid, dashed, dotted, dash-dotted, or not at all."
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: eventviews.kcfg:448
+#, kde-format
+msgctxt "@option draw a solid vertical day line"
+msgid "Solid"
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: eventviews.kcfg:451
+#, kde-format
+msgctxt "@option draw a dashed vertical day line"
+msgid "Dashed"
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: eventviews.kcfg:454
+#, kde-format
+msgctxt "@option draw a dotted vertical day line"
+msgid "Dotted"
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: eventviews.kcfg:457
+#, kde-format
+msgctxt "@option draw a dash-dotted vertical day line"
+msgid "Dash-dotted"
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: eventviews.kcfg:460
+#, kde-format
+msgctxt "@option do not draw a solid vertical day line"
+msgid "Hidden"
 msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridWorkingHoursLineColor), group (Colors)

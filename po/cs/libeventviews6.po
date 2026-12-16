@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:08+0000\n"
+"POT-Creation-Date: 2026-12-16 01:04+0000\n"
 "PO-Revision-Date: 2026-12-14 13:23+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -1642,42 +1642,42 @@ msgstr ""
 "přerušované, tečkované, čárkované nebo vůbec žádné."
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
-#: eventviews.kcfg:390 eventviews.kcfg:419 eventviews.kcfg:448
-#, kde-format
+#: eventviews.kcfg:390
+#, fuzzy, kde-format
+#| msgid "Solid"
+msgctxt "@option draw a solid line at the hour"
 msgid "Solid"
 msgstr "Plné"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
-#: eventviews.kcfg:393 eventviews.kcfg:422 eventviews.kcfg:451
-#, kde-format
+#: eventviews.kcfg:393
+#, fuzzy, kde-format
+#| msgid "Dashed"
+msgctxt "@option draw a dashed line at the hour"
 msgid "Dashed"
 msgstr "Čárkované"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
-#: eventviews.kcfg:396 eventviews.kcfg:425 eventviews.kcfg:454
-#, kde-format
+#: eventviews.kcfg:396
+#, fuzzy, kde-format
+#| msgid "Dotted"
+msgctxt "@option draw a dotted line at the hour"
 msgid "Dotted"
 msgstr "Tečkované"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
-#: eventviews.kcfg:399 eventviews.kcfg:428 eventviews.kcfg:457
-#, kde-format
+#: eventviews.kcfg:399
+#, fuzzy, kde-format
+#| msgid "Dash-dotted"
+msgctxt "@option draw a dash-dotted line at the hour"
 msgid "Dash-dotted"
 msgstr "Čárkované a tečkované"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
-#: eventviews.kcfg:402 eventviews.kcfg:431 eventviews.kcfg:460
-#, kde-format
+#: eventviews.kcfg:402
+#, fuzzy, kde-format
+#| msgid "Hidden"
+msgctxt "@option do not draw a line at the hour"
 msgid "Hidden"
 msgstr "Skryté"
 
@@ -1720,6 +1720,46 @@ msgid ""
 msgstr ""
 "Vyberte, jak se mají v zobrazení agendy vykreslovat čáry půlhodiny: plné, "
 "přerušované, tečkované, čárkované nebo vůbec žádné."
+
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#: eventviews.kcfg:419
+#, fuzzy, kde-format
+#| msgid "Solid"
+msgctxt "@option draw a solid line at the half-hour"
+msgid "Solid"
+msgstr "Plné"
+
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#: eventviews.kcfg:422
+#, fuzzy, kde-format
+#| msgid "Dashed"
+msgctxt "@option draw a dashed line at the half-hour"
+msgid "Dashed"
+msgstr "Čárkované"
+
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#: eventviews.kcfg:425
+#, fuzzy, kde-format
+#| msgid "Dotted"
+msgctxt "@option draw a dotted line at the half-hour"
+msgid "Dotted"
+msgstr "Tečkované"
+
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#: eventviews.kcfg:428
+#, fuzzy, kde-format
+#| msgid "Dash-dotted"
+msgctxt "@option draw a dash-dotted line at the half-hour"
+msgid "Dash-dotted"
+msgstr "Čárkované a tečkované"
+
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#: eventviews.kcfg:431
+#, fuzzy, kde-format
+#| msgid "Hidden"
+msgctxt "@option do not draw a line at the half-hour"
+msgid "Hidden"
+msgstr "Skryté"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineColor), group (Colors)
 #: eventviews.kcfg:437
@@ -1769,6 +1809,46 @@ msgstr ""
 "Vybrat, jak se mají vykreslovat svislé čáry mezi jednotlivými dny v "
 "zobrazení agendy: plné, přerušované, tečkované, přerušovaně tečkované nebo "
 "vůbec žádné."
+
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: eventviews.kcfg:448
+#, fuzzy, kde-format
+#| msgid "Solid"
+msgctxt "@option draw a solid vertical day line"
+msgid "Solid"
+msgstr "Plné"
+
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: eventviews.kcfg:451
+#, fuzzy, kde-format
+#| msgid "Dashed"
+msgctxt "@option draw a dashed vertical day line"
+msgid "Dashed"
+msgstr "Čárkované"
+
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: eventviews.kcfg:454
+#, fuzzy, kde-format
+#| msgid "Dotted"
+msgctxt "@option draw a dotted vertical day line"
+msgid "Dotted"
+msgstr "Tečkované"
+
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: eventviews.kcfg:457
+#, fuzzy, kde-format
+#| msgid "Dash-dotted"
+msgctxt "@option draw a dash-dotted vertical day line"
+msgid "Dash-dotted"
+msgstr "Čárkované a tečkované"
+
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: eventviews.kcfg:460
+#, fuzzy, kde-format
+#| msgid "Hidden"
+msgctxt "@option do not draw a solid vertical day line"
+msgid "Hidden"
+msgstr "Skryté"
 
 #. i18n: ectx: label, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: eventviews.kcfg:466
