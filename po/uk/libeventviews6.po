@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: libeventviews\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:04+0000\n"
-"PO-Revision-Date: 2026-12-14 10:24+0200\n"
+"PO-Revision-Date: 2026-12-16 11:22+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -1668,40 +1668,35 @@ msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:390
-#, fuzzy, kde-format
-#| msgid "Solid"
+#, kde-format
 msgctxt "@option draw a solid line at the hour"
 msgid "Solid"
 msgstr "Суцільна"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:393
-#, fuzzy, kde-format
-#| msgid "Dashed"
+#, kde-format
 msgctxt "@option draw a dashed line at the hour"
 msgid "Dashed"
 msgstr "Штрихова"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:396
-#, fuzzy, kde-format
-#| msgid "Dotted"
+#, kde-format
 msgctxt "@option draw a dotted line at the hour"
 msgid "Dotted"
 msgstr "Пунктирна"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:399
-#, fuzzy, kde-format
-#| msgid "Dash-dotted"
+#, kde-format
 msgctxt "@option draw a dash-dotted line at the hour"
 msgid "Dash-dotted"
 msgstr "Штрих-пунктирна"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:402
-#, fuzzy, kde-format
-#| msgid "Hidden"
+#, kde-format
 msgctxt "@option do not draw a line at the hour"
 msgid "Hidden"
 msgstr "Прихована"
@@ -1751,40 +1746,35 @@ msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:419
-#, fuzzy, kde-format
-#| msgid "Solid"
+#, kde-format
 msgctxt "@option draw a solid line at the half-hour"
 msgid "Solid"
 msgstr "Суцільна"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:422
-#, fuzzy, kde-format
-#| msgid "Dashed"
+#, kde-format
 msgctxt "@option draw a dashed line at the half-hour"
 msgid "Dashed"
 msgstr "Штрихова"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:425
-#, fuzzy, kde-format
-#| msgid "Dotted"
+#, kde-format
 msgctxt "@option draw a dotted line at the half-hour"
 msgid "Dotted"
 msgstr "Пунктирна"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:428
-#, fuzzy, kde-format
-#| msgid "Dash-dotted"
+#, kde-format
 msgctxt "@option draw a dash-dotted line at the half-hour"
 msgid "Dash-dotted"
 msgstr "Штрих-пунктирна"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:431
-#, fuzzy, kde-format
-#| msgid "Hidden"
+#, kde-format
 msgctxt "@option do not draw a line at the half-hour"
 msgid "Hidden"
 msgstr "Прихована"
@@ -1841,40 +1831,35 @@ msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:448
-#, fuzzy, kde-format
-#| msgid "Solid"
+#, kde-format
 msgctxt "@option draw a solid vertical day line"
 msgid "Solid"
 msgstr "Суцільна"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:451
-#, fuzzy, kde-format
-#| msgid "Dashed"
+#, kde-format
 msgctxt "@option draw a dashed vertical day line"
 msgid "Dashed"
 msgstr "Штрихова"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:454
-#, fuzzy, kde-format
-#| msgid "Dotted"
+#, kde-format
 msgctxt "@option draw a dotted vertical day line"
 msgid "Dotted"
 msgstr "Пунктирна"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:457
-#, fuzzy, kde-format
-#| msgid "Dash-dotted"
+#, kde-format
 msgctxt "@option draw a dash-dotted vertical day line"
 msgid "Dash-dotted"
 msgstr "Штрих-пунктирна"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:460
-#, fuzzy, kde-format
-#| msgid "Hidden"
+#, kde-format
 msgctxt "@option do not draw a solid vertical day line"
 msgid "Hidden"
 msgstr "Прихована"
