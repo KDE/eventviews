@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: eventviews\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-04 01:03+0000\n"
-"PO-Revision-Date: 2026-09-09 20:36+0200\n"
+"PO-Revision-Date: 2026-12-15 17:05+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -650,7 +650,7 @@ msgid ""
 "Date Navigator when in Journal View."
 msgstr ""
 "Поставете отметка тук, за да виждате дните със записи в дневника с удебелен "
-"шрифт в навигатора на дати в изглед „Дневник“."
+"шрифт в навигатора на дати в изглед „Дневен ред“."
 
 #. i18n: ectx: label, entry (WeekNumbersShowWork), group (General View)
 #: eventviews.kcfg:97
@@ -894,7 +894,7 @@ msgstr ""
 #, kde-format
 msgid "Time range selection in Agenda View starts event editor"
 msgstr ""
-"Избирането на времеви интервал в изглед „Дневник“ стартира редактора на "
+"Избирането на времеви интервал в изглед „Дневен ред“ стартира редактора на "
 "събития"
 
 #. i18n: ectx: whatsthis, entry (SelectionStartsEditor), group (Agenda View)
@@ -1548,7 +1548,7 @@ msgstr "Цвят на фона на изглед „Дневен ред“"
 msgid ""
 "When not using system colors, set the color for the Agenda View background"
 msgstr ""
-"Цвят на фона на изгледа „Дневник“, когато не се използват системни цветове"
+"Цвят на фона на изгледа „Дневен ред“, когато не се използват системни цветове"
 
 #. i18n: ectx: whatsthis, entry, group (Colors)
 #. i18n: ectx: whatsthis, entry (AgendaBgColor), group (Colors)
@@ -1756,7 +1756,7 @@ msgstr "Изглед „Дневен ред“"
 #: eventviews.kcfg:422
 #, kde-format
 msgid "Set the font for Agenda View items"
-msgstr "Задаване на шрифта за елементите в Изглед „Дневник“"
+msgstr "Задаване на шрифта за елементите в Изглед „Дневен ред“"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
 #: eventviews.kcfg:423
@@ -1794,7 +1794,7 @@ msgid ""
 msgstr ""
 "Бутон за конфигуриране на шрифта за текущия час (Marcus Bains). Отваря "
 "диалоговия прозорец „Избор на шрифт“, който позволява избора на шрифт за "
-"реда с текущия час в изгледа „Дневник“."
+"реда с текущия час в изгледа „Дневен ред“."
 
 #. i18n: ectx: label, entry (DefaultTodoAttachMethod), group (Hidden Options)
 #: eventviews.kcfg:447
