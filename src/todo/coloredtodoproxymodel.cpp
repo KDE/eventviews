@@ -72,3 +72,5 @@ QVariant ColoredTodoProxyModel::data(const QModelIndex &index, int role) const
 
     return QIdentityProxyModel::data(index, role);
 }
+
+#include "moc_coloredtodoproxymodel.cpp"
