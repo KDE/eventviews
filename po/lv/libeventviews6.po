@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the eventviews package.
 #
 # SPDX-FileCopyrightText: 2024, 2025, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: eventviews\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:04+0000\n"
-"PO-Revision-Date: 2026-03-04 17:08+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -44,7 +45,7 @@ msgstr "Slēgšana neizdevās"
 #, kde-format
 msgctxt "@info/plain"
 msgid "Dissociate event from recurrence"
-msgstr "Noņemt notikuma no atkārtošanās"
+msgstr "Atsaistīt notikumu no atkārtošanās"
 
 #: agenda/agenda.cpp:1197 month/monthitem.cpp:448
 #, kde-format
@@ -71,7 +72,7 @@ msgstr[2] "%2 (%1 gadu)"
 #: agenda/agendaitem.cpp:625
 #, kde-format
 msgid "Attendee \"%1\" added to the calendar item \"%2\""
-msgstr "Apmeklētājs „%1“ kalendāram pievienoja vienumu „%2“"
+msgstr "Apmeklētājs „%1“ pievienots kalendāra vienumam „%2“"
 
 #: agenda/agendaitem.cpp:626
 #, kde-format
@@ -110,11 +111,9 @@ msgid "%1: %2"
 msgstr "%1: %2"
 
 #: agenda/agendaitem.cpp:1059
-#, fuzzy, kde-format
-#| msgctxt "%1 is an item summary. %2 is the date when this item reoccurs"
-#| msgid "%1 (next: %2)"
+#, kde-format
 msgid "%1 (%2)"
-msgstr "%1 (nākamais: %2)"
+msgstr "%1 (%2)"
 
 #: agenda/agendaview.cpp:430
 #, kde-format
@@ -130,11 +129,10 @@ msgstr "Neizdodas rediģēt uzdevumu, jo to nevar slēgt."
 #: agenda/agendaview.cpp:2360
 #, kde-format
 msgid "Unable to save %1 \"%2\"."
-msgstr "Neizdevās saglabāt „%1“ „%2“."
+msgstr "Neizdevās saglabāt %1 „%2“."
 
 #: agenda/timelabels.cpp:330
-#, fuzzy, kde-format
-#| msgid "&Add Timezones…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Add Timezones…"
 msgstr "&Pievienot laika joslas…"
@@ -154,14 +152,13 @@ msgid ""
 "This feature is very useful when showing calendar events for people in "
 "timezones other than your own."
 msgstr ""
-"Šī izvēlne parādīs laika josla atlases lodziņu, ļaujot atlasīt laika joslu, "
-"kurai parādīt stundas etiķetes līdz ar sistēmas laika joslas etiķetēm. Šī "
-"iespēja ir noderīga, lai parādītu kalendāra notikumus cilvēkiem citās laika "
-"joslās."
+"Šī izvēlne parādīs laika joslas atlases dialoglodziņu, kurā varēsiet "
+"izvēlēties laika joslu, kuras stundu etiķetes rādīt līdzās sistēmas laika "
+"joslas stundu etiķetēm. Šī iespēja ir ļoti noderīga, rādot kalendāra "
+"notikumus cilvēkiem, kuri atrodas citās laika joslās."
 
 #: agenda/timelabels.cpp:338
-#, fuzzy, kde-format
-#| msgid "&Remove Timezone %1"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Remove Timezone %1"
 msgstr "&Noņemt laika joslu „%1“"
@@ -173,8 +170,8 @@ msgid ""
 "Remove the hour label column for the currently selected timezone, for non-"
 "system timezones only."
 msgstr ""
-"Noņemt stundas etiķetes kolonnas pašreiz atlasītajai laika joslai, tikai "
-"laika joslām, kas nav sistēmas laika josla."
+"Noņemt stundu etiķešu kolonnu pašlaik atlasītajai laika joslai (tikai laika "
+"joslām, kas nav sistēmas laika josla)."
 
 #: agenda/timelabels.cpp:345
 #, kde-format
@@ -183,8 +180,8 @@ msgid ""
 "For non-system timezones, this menu selection removes the time hour labels "
 "display column for the currently selected timezone."
 msgstr ""
-"Ne sistēmas laika joslām šī izvēlne noņem laika marķējumu kolonnu "
-"atlasītajai laika joslai."
+"Laika joslām, kas nav sistēmas laika josla, šī izvēlnes izvēle noņem stundu "
+"etiķešu kolonnu pašlaik atlasītajai laika joslai."
 
 #: agenda/timelabels.cpp:349
 #, kde-format
@@ -245,7 +242,7 @@ msgstr "Rādīt kreisās puses laika etiķetes"
 #, kde-format
 msgctxt "@info::tooltip"
 msgid "Show or hide time labels on both sides of the agenda view"
-msgstr "Slēpt vai rādīt etiķetes dienaskārtības skata abās pusēs"
+msgstr "Rādīt vai slēpt laika etiķetes dienaskārtības skata abās pusēs"
 
 #: agenda/timelabels.cpp:373
 #, kde-format
@@ -256,60 +253,48 @@ msgid ""
 "shown on the second side to save screen space. Similarly, the vertical "
 "scrollbar is removed when the time labels are shown on both sides."
 msgstr ""
-"Šī izvēlnes atlase parāda vai paslēpj laika etiķetes dienaskārtības skata "
+"Šī izvēlnes izvēle parāda vai paslēpj laika etiķetes dienaskārtības skata "
 "abās pusēs. Lai taupītu vietu ekrānā, otrā pusē tiek parādīta tikai sistēmas "
-"laika josla (bez jebkādām papildu laika joslām). Tāpat arī, rādot laiku abās "
-"pusēs, tiek noņemta ritjosla."
+"laika josla (bez papildus pievienotām laika joslām). Tāpat, rādot laika "
+"etiķetes abās pusēs, tiek noņemta vertikālā ritjosla."
 
 #: agenda/timelabels.cpp:428
-#, fuzzy, kde-kuit-format
-#| msgctxt "title for timezone info, the timezone id and utc offset"
-#| msgid "<b>%1 (%2)</b>"
+#, kde-kuit-format
 msgctxt "@info:tooltip title for timezone info, the timezone id and utc offset"
 msgid "<b>%1 (%2)</b>"
 msgstr "<b>%1 (%2)</b>"
 
 #: agenda/timelabels.cpp:432
-#, fuzzy, kde-kuit-format
-#| msgctxt "heading for timezone display name"
-#| msgid "<i>Name:</i> %1"
+#, kde-kuit-format
 msgctxt "@info:tooltip heading for timezone display name"
 msgid "<emphasis>Name:</emphasis> %1"
-msgstr "<i>Nosaukums:</i> %1"
+msgstr "<emphasis>Nosaukums:</emphasis> %1"
 
 #: agenda/timelabels.cpp:436
-#, fuzzy, kde-kuit-format
-#| msgctxt "heading for timezone country"
-#| msgid "<i>Country:</i> %1"
+#, kde-kuit-format
 msgctxt "@info:tooltip heading for timezone country"
 msgid "<emphasis>Country:</emphasis> %1"
-msgstr "<i>Valsts:</i> %1"
+msgstr "<emphasis>Valsts:</emphasis> %1"
 
 #: agenda/timelabels.cpp:448
-#, fuzzy, kde-kuit-format
-#| msgctxt "heading for comma-separated list of timezone abbreviations"
-#| msgid "<i>Abbreviations:</i>"
+#, kde-kuit-format
 msgctxt ""
 "@info:tooltip heading for comma-separated list of timezone abbreviations"
 msgid "<emphasis>Abbreviations:</emphasis>"
-msgstr "<i>Abreviatūras:</i>"
+msgstr "<emphasis>Saīsinājumi:</emphasis>"
 
 #: agenda/timelabels.cpp:454
-#, fuzzy, kde-kuit-format
-#| msgctxt "heading for the timezone comment"
-#| msgid "<i>Comment:</i> %1"
+#, kde-kuit-format
 msgctxt "@info:tooltip heading for the timezone comment"
 msgid "<emphasis>Comment:</emphasis> %1"
-msgstr "<i>Komentārs:</i> %1"
+msgstr "<emphasis>Komentārs:</emphasis> %1"
 
 #: agenda/timelabels.cpp:476
-#, fuzzy, kde-kuit-format
-#| msgctxt "[hour of the day][am/pm/00] [timezone id (timezone-offset)]"
-#| msgid "%1%2<br/>%3 (%4)"
+#, kde-kuit-format
 msgctxt ""
 "@info:tooltip [hour of the day][am/pm/00] [timezone id (timezone-offset)]"
 msgid "%1%2<nl/>%3 (%4)"
-msgstr "%1%2<br/>%3 (%4)"
+msgstr "%1%2<nl/>%3 (%4)"
 
 #: agenda/timescaleconfigdialog.cpp:52
 #, kde-format
@@ -321,7 +306,7 @@ msgstr "Laika josla"
 #, kde-format
 msgctxt "@title:window"
 msgid "Changing Recurring Item"
-msgstr "Vienuma, kas atkārtojas, maiņa"
+msgstr "Atkārtota vienuma maiņa"
 
 #: eventview.cpp:120
 #, kde-format
@@ -336,7 +321,7 @@ msgstr "&Tikai šis vienums"
 #: eventview.cpp:122
 #, kde-format
 msgid "&All Occurrences"
-msgstr "&Visas atkārtojošās reizes"
+msgstr "&Visas reizes"
 
 #: eventview.cpp:139
 #, kde-format
@@ -345,8 +330,8 @@ msgid ""
 "applied only to this single occurrence, also to future items, or to all "
 "items in the recurrence?"
 msgstr ""
-"Vienums, kuru mēģināt mainīt ir atkārtojošs vienums. Vai izmaiņas pielietot "
-"tikai šai reizei, vai arī visām nākotnes reizēm, kad tas atkārtojas?"
+"Vienums, kuru mēģināt mainīt, ir atkārtots vienums. Vai izmaiņas lietot "
+"tikai šai reizei, arī nākotnes vienumiem vai visiem atkārtojuma vienumiem?"
 
 #: eventview.cpp:150
 #, kde-format
@@ -354,8 +339,8 @@ msgid ""
 "The item you are trying to change is a recurring item. Should the changes be "
 "applied only to this single occurrence or to all items in the recurrence?"
 msgstr ""
-"Vienums, kuru mēģināt mainīt ir atkārtojošs vienums. Vai izmaiņas pielietot "
-"tikai šai reizei, vai arī visiem atkārtojošiem vienumiem?"
+"Vienums, kuru mēģināt mainīt, ir atkārtots vienums. Vai izmaiņas lietot "
+"tikai šai reizei vai visiem atkārtojuma vienumiem?"
 
 #. i18n: ectx: label, entry (Confirm), group (Save Settings)
 #: eventviews.kcfg:9
@@ -365,12 +350,9 @@ msgstr "Apstiprināt dzēšanu"
 
 #. i18n: ectx: tooltip, entry (Confirm), group (Save Settings)
 #: eventviews.kcfg:10
-#, fuzzy, kde-format
-#| msgid "Check this box to display a confirmation dialog when deleting items."
+#, kde-format
 msgid "Always confirm when deleting items"
-msgstr ""
-"Atzīmējiet, ja vienumu dzēšanas laikā vēlaties redzēt apstiprināšanas "
-"lodziņu."
+msgstr "Vienmēr apstiprināt vienumu dzēšanu"
 
 #. i18n: ectx: whatsthis, entry (Confirm), group (Save Settings)
 #: eventviews.kcfg:11
@@ -384,46 +366,41 @@ msgstr ""
 #: eventviews.kcfg:15
 #, kde-format
 msgid "New Events, To-dos and Journal Entries Should"
-msgstr "Pievienojot jaunus notikumus, uzdevumus un žurnāla ierakstus,"
+msgstr "Jauni notikumi, uzdevumi un dienasgrāmatas ieraksti"
 
 #. i18n: ectx: label, entry (Destination), group (Save Settings)
 #: eventviews.kcfg:18
-#, fuzzy, kde-format
-#| msgid "Be added to the standard calendar"
+#, kde-format
 msgid "Be added to the default calendar"
-msgstr "Jāpievieno standarta kalendāram"
+msgstr "jāpievieno noklusējuma kalendāram"
 
 #. i18n: ectx: tooltip, entry (Destination), group (Save Settings)
 #: eventviews.kcfg:19
-#, fuzzy, kde-format
-#| msgid "Be added to the standard calendar"
+#, kde-format
 msgid "Always save to the default calendar"
-msgstr "Jāpievieno standarta kalendāram"
+msgstr "Vienmēr saglabāt noklusējuma kalendārā"
 
 #. i18n: ectx: whatsthis, entry (Destination), group (Save Settings)
 #: eventviews.kcfg:20
-#, fuzzy, kde-format
-#| msgid ""
-#| "Select this option to always record new events, to-dos and journal "
-#| "entries using the standard calendar."
+#, kde-format
 msgid ""
 "Select this option to always record new events, to-dos and journal entries "
 "using the current default calendar."
 msgstr ""
-"Atlasiet šo opciju, lai vienmēr reģistrētu jaunus notikumus, uzdevumus un "
-"žurnāla ierakstus, izmantojot standarta kalendāru."
+"Atlasiet šo opciju, lai jaunus notikumus, uzdevumus un dienasgrāmatas "
+"ierakstus vienmēr saglabātu pašreizējā noklusējuma kalendārā."
 
 #. i18n: ectx: label, entry (Destination), group (Save Settings)
 #: eventviews.kcfg:23
 #, kde-format
 msgid "Be asked which calendar to use"
-msgstr "Jājautā, kuru kalendāru izmantot"
+msgstr "jājautā, kuru kalendāru izmantot"
 
 #. i18n: ectx: tooltip, entry (Destination), group (Save Settings)
 #: eventviews.kcfg:24
 #, kde-format
 msgid "Always prompt for the calendar to use"
-msgstr ""
+msgstr "Vienmēr vaicāt, kuru kalendāru izmantot"
 
 #. i18n: ectx: whatsthis, entry (Destination), group (Save Settings)
 #: eventviews.kcfg:25
@@ -432,6 +409,8 @@ msgid ""
 "Select this option to choose the calendar to be used to record the item each "
 "time you create a new event, to-do or journal entry."
 msgstr ""
+"Atlasiet šo opciju, lai katru reizi, kad izveidojat jaunu notikumu, uzdevumu "
+"vai dienasgrāmatas ierakstu, izvēlētos kalendāru, kurā to saglabāt."
 
 #. i18n: ectx: label, entry (WeekStartDay), group (Time &amp; Date)
 #: eventviews.kcfg:34
@@ -459,61 +438,57 @@ msgstr ""
 #: eventviews.kcfg:40
 #, kde-format
 msgid "Daily starting hour"
-msgstr "Darba dienas sākums"
+msgstr "Dienas sākuma stunda"
 
 #. i18n: ectx: tooltip, entry (WorkingHoursStart), group (Time &amp; Date)
 #: eventviews.kcfg:41
 #, kde-format
 msgid "Set the time you typically start your day"
-msgstr ""
+msgstr "Iestatiet laiku, kad parasti sākat dienu"
 
 #. i18n: ectx: whatsthis, entry (WorkingHoursStart), group (Time &amp; Date)
 #: eventviews.kcfg:42
-#, fuzzy, kde-format
-#| msgid ""
-#| "Enter the start time for the working hours here. The working hours will "
-#| "be marked with color by KOrganizer."
+#, kde-format
 msgid ""
 "Enter the start time for your daily schedule here. Your daily schedule hours "
 "will be marked with a separate color."
 msgstr ""
-"Norādiet darba dienas sākuma laiku. „KOrganizer“ ar krāsu izcels darba laiku."
+"Šeit ievadiet dienas plāna sākuma laiku. Dienas plāna stundas tiks iezīmētas "
+"atsevišķā krāsā."
 
 #. i18n: ectx: label, entry (WorkingHoursEnd), group (Time &amp; Date)
 #: eventviews.kcfg:46
 #, kde-format
 msgid "Daily ending hour"
-msgstr "Darba dienas beigas"
+msgstr "Dienas beigu stunda"
 
 #. i18n: ectx: tooltip, entry (WorkingHoursEnd), group (Time &amp; Date)
 #: eventviews.kcfg:47
 #, kde-format
 msgid "Set the time you typically end your day"
-msgstr ""
+msgstr "Iestatiet laiku, kad parasti beidzat dienu"
 
 #. i18n: ectx: whatsthis, entry (WorkingHoursEnd), group (Time &amp; Date)
 #: eventviews.kcfg:48
-#, fuzzy, kde-format
-#| msgid ""
-#| "Enter the ending time for the working hours here. The working hours will "
-#| "be marked with color by KOrganizer."
+#, kde-format
 msgid ""
 "Enter the ending time for your daily schedule here. Your daily schedule "
 "hours will be marked with a separate color."
 msgstr ""
-"Norādiet darba dienas beigu laiku. „KOrganizer“ ar krāsu izcels darba laiku."
+"Šeit ievadiet dienas plāna beigu laiku. Dienas plāna stundas tiks iezīmētas "
+"atsevišķā krāsā."
 
 #. i18n: ectx: label, entry, group (General View)
 #: eventviews.kcfg:55 viewerapp/settings.kcfg:9
 #, kde-format
 msgid "Enable tooltips for displaying summaries"
-msgstr "Kopsavilkumu parādīšanai izmantot paskaidres"
+msgstr "Ieslēgt paskaidres kopsavilkumu parādīšanai"
 
 #. i18n: ectx: tooltip, entry, group (General View)
 #: eventviews.kcfg:56
 #, kde-format
 msgid "Show event or to-do item tooltips"
-msgstr ""
+msgstr "Rādīt notikumu vai uzdevumu paskaidres"
 
 #. i18n: ectx: whatsthis, entry, group (General View)
 #: eventviews.kcfg:57 viewerapp/settings.kcfg:10
@@ -533,10 +508,9 @@ msgstr "Uzdevumi izmanto birku krāsas"
 
 #. i18n: ectx: tooltip, entry, group (General View)
 #: eventviews.kcfg:62
-#, fuzzy, kde-format
-#| msgid "To-dos use tag colors"
+#, kde-format
 msgid "Draw to-do items using tag colors"
-msgstr "Uzdevumi izmanto birku krāsas"
+msgstr "Zīmēt uzdevumus birku krāsās"
 
 #. i18n: ectx: whatsthis, entry, group (General View)
 #: eventviews.kcfg:63
@@ -545,9 +519,9 @@ msgid ""
 "Check this box so that to-dos will use tag colors and not colors specific to "
 "their due, due today or overdue state"
 msgstr ""
-"Atzīmējiet šo lauciņu, ja vēlaties, lai uzdevumi iekrāsotos birkas krāsā, "
-"bet ne atbilstoši to „termiņa“, „šodienas termiņš“ vai „nokavēts“ statusa "
-"krāsai"
+"Atzīmējiet šo lauciņu, ja vēlaties, lai uzdevumi izmantotu birku krāsas, "
+"nevis krāsas, kas atbilst to stāvoklim „termiņš“, „termiņš šodien“ vai "
+"„nokavēts“"
 
 #. i18n: ectx: label, entry, group (General View)
 #: eventviews.kcfg:67
@@ -563,9 +537,8 @@ msgid ""
 "access the next \"x\" days view, choose the \"Next X Days\" menu item from "
 "the \"View\" menu."
 msgstr ""
-"Norādiet „x“ dienu skaitu, kas parādāms nākamo dienu skatā. Lai piekļūtu "
-"nākamajam „x“ dienu skaitam, atlasiet „Nākamās X dienas“ vienumam „Skata“ "
-"izvēlnē."
+"Norādiet „x“ dienu skaitu, kas jārāda nākamo dienu skatā. Lai atvērtu nākamo "
+"„x“ dienu skatu, izvēlnē „Skats“ izvēlieties vienumu „Nākamās X dienas“."
 
 #. i18n: ectx: tooltip, entry, group (General View)
 #: eventviews.kcfg:69
@@ -584,22 +557,19 @@ msgstr "Rādīt vienumus, kas atkārtojas katru dienu"
 #, kde-format
 msgid "Use a bold typeface to more easily identify daily recurring incidences"
 msgstr ""
+"Izmantot treknrakstu, lai vieglāk atpazītu katru dienu atkārtotus notikumus"
 
 #. i18n: ectx: whatsthis, entry (DailyRecur), group (General View)
 #: eventviews.kcfg:75
-#, fuzzy, kde-format
-#| msgid ""
-#| "Check this box to show the days containing daily recurring events in bold "
-#| "typeface in the Date Navigator, or uncheck it to give more prominence to "
-#| "other (non daily recurring) events."
+#, kde-format
 msgid ""
 "Check this box to show the days containing daily recurring incidences in "
 "bold typeface in the Date Navigator, or uncheck it to give more prominence "
 "to other (non daily recurring) incidences."
 msgstr ""
-"Atzīmējiet šo lauciņu, lai Datumu navigatorā dienas, kas satur atkārtojošus "
-"notikumus, rādītu treknrakstā, bet noņemiet atzīmi, lai lielāku uzsvaru "
-"liktu uz citiem notikumiem (kas neatkārtojas katru dienu)."
+"Atzīmējiet šo lauciņu, lai datumu navigatorā dienas, kurās ir katru dienu "
+"atkārtoti notikumi, rādītu treknrakstā, vai noņemiet atzīmi, lai lielāku "
+"uzsvaru liktu uz citiem notikumiem (kas neatkārtojas katru dienu)."
 
 #. i18n: ectx: label, entry (WeeklyRecur), group (General View)
 #: eventviews.kcfg:79
@@ -612,6 +582,7 @@ msgstr "Rādīt vienumus, kas atkārtojas katru nedēļu"
 #, kde-format
 msgid "Use a bold typeface to more easily identify weekly recurring incidences"
 msgstr ""
+"Izmantot treknrakstu, lai vieglāk atpazītu katru nedēļu atkārtotus notikumus"
 
 #. i18n: ectx: whatsthis, entry (WeeklyRecur), group (General View)
 #: eventviews.kcfg:81
@@ -621,9 +592,9 @@ msgid ""
 "typeface in the Date Navigator, or uncheck it to give more prominence to "
 "other (non weekly recurring) events."
 msgstr ""
-"Atzīmējiet šo lauciņu, lai Datumu navigatorā nedēļas, kas satur atkārtojošus "
-"notikumus, rādītu treknrakstā, bet noņemiet atzīmi, lai lielāku uzsvaru "
-"liktu uz citiem notikumiem (kas neatkārtojas katru nedēļu)."
+"Atzīmējiet šo lauciņu, lai datumu navigatorā dienas, kurās ir katru nedēļu "
+"atkārtoti notikumi, rādītu treknrakstā, vai noņemiet atzīmi, lai lielāku "
+"uzsvaru liktu uz citiem notikumiem (kas neatkārtojas katru nedēļu)."
 
 #. i18n: ectx: label, entry (HighlightTodos), group (General View)
 #: eventviews.kcfg:85
@@ -635,73 +606,66 @@ msgstr "Uzdevumu skatā notikumu vietā rādīt uzdevumus"
 #: eventviews.kcfg:86
 #, kde-format
 msgid "In Todo View, use a bold typeface to more easily identify to-dos"
-msgstr ""
+msgstr "Uzdevumu skatā izmantot treknrakstu, lai vieglāk atpazītu uzdevumus"
 
 #. i18n: ectx: whatsthis, entry (HighlightTodos), group (General View)
 #: eventviews.kcfg:87
-#, fuzzy, kde-format
-#| msgid ""
-#| "Check this box to show the days containing to-dos in bold typeface in the "
-#| "Date Navigator when in to-do view."
+#, kde-format
 msgid ""
 "Check this box to show the days containing to-dos in bold typeface in the "
 "Date Navigator when in Todo View."
 msgstr ""
-"Atzīmējiet šo lauciņu, lai Datumu navigatorā uzdevumu skatā dienas, kas "
-"satur uzdevumus, rādītu treknrakstā."
+"Atzīmējiet šo lauciņu, lai uzdevumu skatā datumu navigatorā dienas, kurās ir "
+"uzdevumi, rādītu treknrakstā."
 
 #. i18n: ectx: label, entry (HighlightJournals), group (General View)
 #: eventviews.kcfg:91
 #, kde-format
 msgid "Show journals instead of events when in Journal View"
-msgstr "Žurnālu skatā notikumu vietā rādīt žurnālus"
+msgstr "Dienasgrāmatas skatā notikumu vietā rādīt dienasgrāmatas ierakstus"
 
 #. i18n: ectx: tooltip, entry (HighlightJournals), group (General View)
 #: eventviews.kcfg:92
 #, kde-format
 msgid "In Journal View, use a bold typeface to more easily identify journals"
 msgstr ""
+"Dienasgrāmatas skatā izmantot treknrakstu, lai vieglāk atpazītu "
+"dienasgrāmatas ierakstus"
 
 #. i18n: ectx: whatsthis, entry (HighlightJournals), group (General View)
 #: eventviews.kcfg:93
-#, fuzzy, kde-format
-#| msgid ""
-#| "Check this box to show the days containing journals in bold typeface in "
-#| "the Date Navigator when in journal view."
+#, kde-format
 msgid ""
 "Check this box to show the days containing journals in bold typeface in the "
 "Date Navigator when in Journal View."
 msgstr ""
-"Atzīmējiet šo lauciņu, lai Datumu navigatora žurnālu skatā dienas, kas satur "
-"žurnālus, rādītu treknrakstā."
+"Atzīmējiet šo lauciņu, lai dienasgrāmatas skatā datumu navigatorā dienas, "
+"kurās ir dienasgrāmatas ieraksti, rādītu treknrakstā."
 
 #. i18n: ectx: label, entry (WeekNumbersShowWork), group (General View)
 #: eventviews.kcfg:97
 #, kde-format
 msgid "Week numbers select a work week when in work week mode"
-msgstr "Nedēļas skaitļi atlasa darba nedēļu, strādājot darba nedēļas režīmā"
+msgstr "Darba nedēļas režīmā nedēļu numuri atlasa darba nedēļu"
 
 #. i18n: ectx: tooltip, entry (WeekNumbersShowWork), group (General View)
 #: eventviews.kcfg:98
 #, kde-format
 msgid ""
 "In work week mode, allow selecting a work week rather than the whole week"
-msgstr ""
+msgstr "Darba nedēļas režīmā ļaut atlasīt darba nedēļu, nevis visu nedēļu"
 
 #. i18n: ectx: whatsthis, entry (WeekNumbersShowWork), group (General View)
 #: eventviews.kcfg:99
-#, fuzzy, kde-format
-#| msgid ""
-#| "Check this box to select a working week when clicking on the Date "
-#| "Navigator's week numbers, or uncheck it to choose the whole week."
+#, kde-format
 msgid ""
 "Check this box to select a working week when clicking on the Date "
 "Navigator's week numbers, or uncheck it to choose the whole week.  Ignored "
 "if week numbers are not shown."
 msgstr ""
-"Atzīmējiet šo lauciņu, lai atlasītu darba nedēļu, kad klikšķināt uz datuma "
-"navigatora nedēļas skaitļa, vai noņemiet šo atzīmi, lai šī darbība atlasītu "
-"visu nedēļu."
+"Atzīmējiet šo lauciņu, lai, noklikšķinot uz datumu navigatora nedēļas "
+"numura, atlasītu darba nedēļu, vai noņemiet atzīmi, lai atlasītu visu "
+"nedēļu.  Ja nedēļu numuri netiek rādīti, tiek ignorēts."
 
 #. i18n: ectx: label, entry, group (Agenda View)
 #: eventviews.kcfg:106 viewerapp/settings.kcfg:17
@@ -727,36 +691,31 @@ msgstr "Norādīt augstumu (pikseļos) stundai dienaskārtības režģī"
 
 #. i18n: ectx: label, entry (EnableAgendaItemIcons), group (Agenda View)
 #: eventviews.kcfg:114
-#, fuzzy, kde-format
-#| msgid "Show icons in agenda view items"
+#, kde-format
 msgid "Show icons in Agenda View items"
 msgstr "Rādīt ikonas dienaskārtības skata vienumos"
 
 #. i18n: ectx: whatsthis, entry (EnableAgendaItemIcons), group (Agenda View)
 #: eventviews.kcfg:115
-#, fuzzy, kde-format
-#| msgid ""
-#| "Check this box to display icons (alarm, recursion, etc.) in agenda view "
-#| "items."
+#, kde-format
 msgid ""
 "Check this box to display icons (alarm, recursion, etc.) in Agenda View "
 "items."
 msgstr ""
-"Atzīmējiet šo lauciņu, lai parādītu ikonas (zvans, atkārtošanās u.c.) "
+"Atzīmējiet šo lauciņu, lai parādītu ikonas (signāls, atkārtošanās u.c.) "
 "dienaskārtības skata vienumos."
 
 #. i18n: ectx: tooltip, entry (EnableAgendaItemIcons), group (Agenda View)
 #: eventviews.kcfg:116
-#, fuzzy, kde-format
-#| msgid "Display icons in agenda view items"
+#, kde-format
 msgid "Display icons in Agenda View items"
-msgstr "Parādīt ikonas pie dienaskārtības skata vienumiem"
+msgstr "Rādīt ikonas dienaskārtības skata vienumos"
 
 #. i18n: ectx: label, entry (EnableAgendaBoldEvenHours), group (Agenda View)
 #: eventviews.kcfg:120
 #, kde-format
 msgid "Draw bold horizontal grid lines for the even hours"
-msgstr ""
+msgstr "Pāra stundām zīmēt treknas horizontālas režģa līnijas"
 
 #. i18n: ectx: whatsthis, entry (EnableAgendaBoldEvenHours), group (Agenda View)
 #: eventviews.kcfg:121
@@ -764,61 +723,55 @@ msgstr ""
 msgid ""
 "Draw a bolder horizontal grid line for the even hours (12am, 2am, 4am, etc)."
 msgstr ""
+"Pāra stundām (12:00, 2:00, 4:00 utt.) zīmēt treknāku horizontālu režģa "
+"līniju."
 
 #. i18n: ectx: tooltip, entry (EnableAgendaBoldEvenHours), group (Agenda View)
 #: eventviews.kcfg:122
 #, kde-format
 msgid "Draw bolder even hour grid lines"
-msgstr ""
+msgstr "Zīmēt treknākas pāra stundu režģa līnijas"
 
 #. i18n: ectx: label, entry (EnableAgendaItemDesc), group (Agenda View)
 #: eventviews.kcfg:126
-#, fuzzy, kde-format
-#| msgid "Show incidence descriptions in agenda view items"
+#, kde-format
 msgid "Show incidence descriptions in Agenda View items"
-msgstr "Pie dienaskārtības skata vienumiem rādīt notikumu aprakstus"
+msgstr "Rādīt notikumu aprakstus dienaskārtības skata vienumos"
 
 #. i18n: ectx: whatsthis, entry (EnableAgendaItemDesc), group (Agenda View)
 #: eventviews.kcfg:127
-#, fuzzy, kde-format
-#| msgid ""
-#| "Check this box to display the incidence descriptions in agenda view items."
+#, kde-format
 msgid ""
 "Check this box to display the incidence descriptions in Agenda View items."
 msgstr ""
-"Atzīmējiet šo lauciņu, lai pie dienaskārtības skata vienumiem rādītu "
-"notikumu aprakstus."
+"Atzīmējiet šo lauciņu, lai dienaskārtības skata vienumos rādītu notikumu "
+"aprakstus."
 
 #. i18n: ectx: tooltip, entry (EnableAgendaItemDesc), group (Agenda View)
 #: eventviews.kcfg:128
-#, fuzzy, kde-format
-#| msgid "Display incidence descriptions agenda view items"
+#, kde-format
 msgid "Display incidence descriptions in Agenda View items"
-msgstr "Pie dienaskārtības skata vienumiem parādīt notikumu aprakstus"
+msgstr "Rādīt notikumu aprakstus dienaskārtības skata vienumos"
 
 #. i18n: ectx: label, entry (EnableAgendaItemLocation), group (Agenda View)
 #: eventviews.kcfg:132
-#, fuzzy, kde-format
-#| msgid "Show incidence descriptions in agenda view items"
+#, kde-format
 msgid "Show incidence locations in Agenda View items"
-msgstr "Pie dienaskārtības skata vienumiem rādīt notikumu aprakstus"
+msgstr "Rādīt notikumu vietas dienaskārtības skata vienumos"
 
 #. i18n: ectx: whatsthis, entry (EnableAgendaItemLocation), group (Agenda View)
 #: eventviews.kcfg:133
-#, fuzzy, kde-format
-#| msgid ""
-#| "Check this box to display the incidence descriptions in agenda view items."
+#, kde-format
 msgid "Check this box to display the incidence locations in Agenda View items."
 msgstr ""
-"Atzīmējiet šo lauciņu, lai pie dienaskārtības skata vienumiem rādītu "
-"notikumu aprakstus."
+"Atzīmējiet šo lauciņu, lai dienaskārtības skata vienumos rādītu notikumu "
+"vietas."
 
 #. i18n: ectx: tooltip, entry (EnableAgendaItemLocation), group (Agenda View)
 #: eventviews.kcfg:134
-#, fuzzy, kde-format
-#| msgid "Display incidence descriptions agenda view items"
+#, kde-format
 msgid "Display incidence locations in Agenda View items"
-msgstr "Pie dienaskārtības skata vienumiem parādīt notikumu aprakstus"
+msgstr "Rādīt notikumu vietas dienaskārtības skata vienumos"
 
 #. i18n: ectx: label, entry (ColorBusyDaysEnabled), group (Agenda View)
 #. i18n: ectx: label, entry (ColorMonthBusyDaysEnabled), group (Month View)
@@ -830,10 +783,9 @@ msgstr "Iekrāsot aizņemtās dienas atšķirīgā fona krāsā"
 #. i18n: ectx: tooltip, entry (ColorBusyDaysEnabled), group (Agenda View)
 #. i18n: ectx: tooltip, entry (ColorMonthBusyDaysEnabled), group (Month View)
 #: eventviews.kcfg:139 eventviews.kcfg:247
-#, fuzzy, kde-format
-#| msgid "Set the background color for today's date in month view"
+#, kde-format
 msgid "Use the busy days background color setting for busy days"
-msgstr "Norādiet šodienas fona krāsu mēneša skatā"
+msgstr "Aizņemtajām dienām izmantot aizņemto dienu fona krāsas iestatījumu"
 
 #. i18n: ectx: whatsthis, entry (ColorBusyDaysEnabled), group (Agenda View)
 #: eventviews.kcfg:140
@@ -846,8 +798,8 @@ msgid ""
 msgstr ""
 "Atzīmējiet lauciņu, ja vēlaties, lai dienaskārtības fons būtu iekrāsots "
 "atšķirīgā krāsā dienās, kurās vismaz viens pilnas dienas notikums ir "
-"atzīmēts kā aizņemts. Tāpat varat mainīt šīs opcijas izmantoto fona krāsu "
-"tās konfigurācijas lapā. Meklējiet iestatījumi „Aizņemto dienu fona krāsa“."
+"atzīmēts kā aizņemts. Šīs opcijas fona krāsu varat mainīt arī krāsu "
+"konfigurācijas lapā. Meklējiet iestatījumu „Aizņemto dienu fona krāsa“."
 
 #. i18n: ectx: label, entry (ShowTodosAgendaView), group (Agenda View)
 #. i18n: ectx: label, entry (ShowTodosMonthView), group (Month View)
@@ -859,23 +811,21 @@ msgstr "Rādīt uzdevumus"
 
 #. i18n: ectx: whatsthis, entry (ShowTodosAgendaView), group (Agenda View)
 #: eventviews.kcfg:145
-#, fuzzy, kde-format
-#| msgid "Check this box to display to-dos in the agenda view."
+#, kde-format
 msgid "Check this box to display to-dos in the Agenda View."
-msgstr "Atzīmējiet šo lauciņu, lai dienaskārtības skatā parādītu uzdevumus."
+msgstr "Atzīmējiet šo lauciņu, lai dienaskārtības skatā rādītu uzdevumus."
 
 #. i18n: ectx: tooltip, entry (ShowTodosAgendaView), group (Agenda View)
 #: eventviews.kcfg:146
-#, fuzzy, kde-format
-#| msgid "Display to-dos in the agenda view"
+#, kde-format
 msgid "Display to-dos in the Agenda View"
-msgstr "Dienaskārtības skatā parāda uzdevumus"
+msgstr "Rādīt uzdevumus dienaskārtības skatā"
 
 #. i18n: ectx: label, entry (MarcusBainsEnabled), group (Agenda View)
 #: eventviews.kcfg:150 viewerapp/settings.kcfg:37
 #, kde-format
 msgid "Show current-time (Marcus Bains) line"
-msgstr "Parādīt pašreizējā laika (Markusa Beinsa) rindiņu"
+msgstr "Rādīt pašreizējā laika (Markusa Beinsa) līniju"
 
 #. i18n: ectx: whatsthis, entry (MarcusBainsEnabled), group (Agenda View)
 #: eventviews.kcfg:151 viewerapp/settings.kcfg:38
@@ -884,8 +834,8 @@ msgid ""
 "Check this box to display a line in the day or week view indicating the "
 "current-time line (Marcus Bains line)."
 msgstr ""
-"Atzīmējiet šo lauciņu, lai parādītu rindiņu dienas vai nedēļas skatā ar "
-"pašreizējo laiku (Markusa Beinsa rindiņa)."
+"Atzīmējiet šo lauciņu, lai dienas vai nedēļas skatā parādītu līniju, kas "
+"norāda pašreizējo laiku (Markusa Beinsa līnija)."
 
 #. i18n: ectx: tooltip, entry (MarcusBainsEnabled), group (Agenda View)
 #: eventviews.kcfg:152 viewerapp/settings.kcfg:39
@@ -895,33 +845,30 @@ msgstr "Parādīt pašreizējā laika indikatoru"
 
 #. i18n: ectx: label, entry (MarcusBainsShowSeconds), group (Agenda View)
 #: eventviews.kcfg:156
-#, fuzzy, kde-format
-#| msgid "Show seconds on the current-time (Marcus Bains) line"
+#, kde-format
 msgid "Show seconds and timezone on the current-time (Marcus Bains) line"
-msgstr "Pašreizējā laika (Markusa Beina) rindiņā rādīt sekundes"
+msgstr "Pašreizējā laika (Markusa Beinsa) līnijā rādīt sekundes un laika joslu"
 
 #. i18n: ectx: whatsthis, entry (MarcusBainsShowSeconds), group (Agenda View)
 #: eventviews.kcfg:157
-#, fuzzy, kde-format
-#| msgid "Check this box if you want to show seconds on the current-time line."
+#, kde-format
 msgid ""
 "Check this box if you want to show seconds on the current-time (Marcus "
 "Bains) line. Depending on your locale, the timezone will also be displayed."
 msgstr ""
-"Atzīmējiet šo lauciņu, ja vēlaties pašreizējā laika rindiņā rādīt sekundes."
+"Atzīmējiet šo lauciņu, ja vēlaties pašreizējā laika (Markusa Beinsa) līnijā "
+"rādīt sekundes. Atkarībā no lokāles tiks parādīta arī laika josla."
 
 #. i18n: ectx: tooltip, entry (MarcusBainsShowSeconds), group (Agenda View)
 #: eventviews.kcfg:158
-#, fuzzy, kde-format
-#| msgid "Display seconds with the current-time indicator"
+#, kde-format
 msgid ""
 "Display seconds (possibly with timezone) with the current-time indicator"
-msgstr "Pašreizējā laika indikatorā rādīt sekundes"
+msgstr "Pašreizējā laika indikatorā rādīt sekundes (iespējams, ar laika joslu)"
 
 #. i18n: ectx: label, entry (SelectionStartsEditor), group (Agenda View)
 #: eventviews.kcfg:162
-#, fuzzy, kde-format
-#| msgid "Time range selection in agenda view starts event editor"
+#, kde-format
 msgid "Time range selection in Agenda View starts event editor"
 msgstr ""
 "Laika diapazona atlasīšana dienaskārtības skatā palaiž notikumu redaktoru"
@@ -935,8 +882,8 @@ msgid ""
 "mouse from the start time to the end time of the event you are about to plan."
 msgstr ""
 "Atzīmējiet šo lauciņu, lai automātiski palaistu notikumu redaktoru, kad "
-"atlasiet laika diapazonu dienas un nedēļas skatā. Lai atlasītu laika "
-"diapazonu, velciet peli no plānojamā notikuma sākuma laika uz beigu laiku."
+"atlasāt laika diapazonu dienas un nedēļas skatā. Lai atlasītu laika "
+"diapazonu, velciet peli no plānojamā notikuma sākuma laika līdz beigu laikam."
 
 #. i18n: ectx: tooltip, entry (SelectionStartsEditor), group (Agenda View)
 #: eventviews.kcfg:164 viewerapp/settings.kcfg:51
@@ -946,10 +893,9 @@ msgstr "Ieslēgt automātisku notikuma redaktoru ar laika diapazona atlasi"
 
 #. i18n: ectx: label, entry, group (Agenda View)
 #: eventviews.kcfg:168
-#, fuzzy, kde-format
-#| msgid "Use system color"
+#, kde-format
 msgid "Agenda Item Colors"
-msgstr "Izmantot sistēmas krāsu"
+msgstr "Dienaskārtības vienumu krāsas"
 
 #. i18n: ectx: label, entry, group (Agenda View)
 #. i18n: ectx: label, entry, group (Month View)
@@ -960,36 +906,28 @@ msgstr "Birka iekšpusē, kalendārs ārpusē"
 
 #. i18n: ectx: tooltip, entry, group (Agenda View)
 #: eventviews.kcfg:172
-#, fuzzy, kde-format
-#| msgid ""
-#| "Draw agenda items in their tag color inside and calendar color for their "
-#| "border"
+#, kde-format
 msgid ""
 "Draw agenda items with their tag color inside and calendar color for their "
 "border"
 msgstr ""
-"Zīmēt dienaskārtības vienumu birkas krāsā, bet kalendāra krāsu izmantot "
-"vienuma apmalei"
+"Zīmēt dienaskārtības vienumu iekšpusi birkas krāsā, bet apmali — kalendāra "
+"krāsā"
 
 #. i18n: ectx: whatsthis, entry, group (Agenda View)
 #. i18n: ectx: whatsthis, entry, group (Month View)
 #: eventviews.kcfg:173 eventviews.kcfg:282
-#, fuzzy, kde-format
-#| msgid ""
-#| "Select the \"Tag inside, calendar outside\" option if you would like to "
-#| "draw calendar items in their associated tag color, with the item's border "
-#| "drawn in the color of its calendar.  Please use the Colors and Fonts "
-#| "configuration page for setting these colors."
+#, kde-format
 msgid ""
 "Select the \"Tag inside, calendar outside\" option if you would like to draw "
 "calendar items using their associated tag color, with the item's border "
 "drawn in the color of its calendar.  Please use the Colors and Fonts "
 "configuration page for setting these colors."
 msgstr ""
-"Atlasiet „Birka iekšpusē, kalendārs ārpusē“ opciju, ja vēlaties kalendāra "
-"vienumus zīmēt ar tiem saistītās birkas krāsā, bet vienuma apmales zīmēt "
-"attiecīgā vienuma kalendāra krāsā. Izmantojiet krāsu un fontu konfigurācijas "
-"lapu, lai iestatītu šīs krāsas."
+"Atlasiet opciju „Birka iekšpusē, kalendārs ārpusē“, ja vēlaties kalendāra "
+"vienumus zīmēt ar tiem saistītās birkas krāsā, bet vienuma apmali — tā "
+"kalendāra krāsā.  Izmantojiet krāsu un fontu konfigurācijas lapu, lai "
+"iestatītu šīs krāsas."
 
 #. i18n: ectx: label, entry, group (Agenda View)
 #. i18n: ectx: label, entry, group (Month View)
@@ -1000,36 +938,28 @@ msgstr "Kalendārs iekšpusē, birka ārpusē"
 
 #. i18n: ectx: tooltip, entry, group (Agenda View)
 #: eventviews.kcfg:177
-#, fuzzy, kde-format
-#| msgid ""
-#| "Draw agenda items in their calendar color inside and tag color for their "
-#| "border"
+#, kde-format
 msgid ""
 "Draw agenda items with their calendar color inside and tag color for their "
 "border"
 msgstr ""
-"Zīmēt dienaskārtības vienumu iekšpuses kalendāra krāsā, bet birkas krāsu "
-"izmantot vienuma apmalei"
+"Zīmēt dienaskārtības vienumu iekšpusi kalendāra krāsā, bet apmali — birkas "
+"krāsā"
 
 #. i18n: ectx: whatsthis, entry, group (Agenda View)
 #. i18n: ectx: whatsthis, entry, group (Month View)
 #: eventviews.kcfg:178 eventviews.kcfg:287
-#, fuzzy, kde-format
-#| msgid ""
-#| "Select the \"Calendar inside, tag outside\" option if you would like to "
-#| "draw calendar items in their associated calendar color, with the item's "
-#| "border drawn in the color of its tag.  Please use the Colors and Fonts "
-#| "configuration page for setting these colors."
+#, kde-format
 msgid ""
 "Select the \"Calendar inside, tag outside\" option if you would like to draw "
 "calendar items using their associated calendar color, with the item's border "
 "drawn in the color of its tag.  Please use the Colors and Fonts "
 "configuration page for setting these colors."
 msgstr ""
-"Atlasiet „Kalendārs iekšpusē, birka ārpusē“ opciju, ja vēlaties kalendāra "
-"vienumus zīmēt ar tiem saistītā kalendāra krāsā, bet vienuma apmales zīmēt "
-"attiecīgā vienuma birkas krāsā. Izmantojiet krāsu un fontu konfigurācijas "
-"lapu, lai iestatītu šīs krāsas."
+"Atlasiet opciju „Kalendārs iekšpusē, birka ārpusē“, ja vēlaties kalendāra "
+"vienumus zīmēt ar tiem saistītā kalendāra krāsā, bet vienuma apmali — tā "
+"birkas krāsā.  Izmantojiet krāsu un fontu konfigurācijas lapu, lai iestatītu "
+"šīs krāsas."
 
 #. i18n: ectx: label, entry, group (Agenda View)
 #. i18n: ectx: label, entry, group (Month View)
@@ -1046,19 +976,15 @@ msgstr "Zīmēt dienaskārtības vienumus to birkas krāsā, ieskaitot apmali"
 
 #. i18n: ectx: whatsthis, entry, group (Agenda View)
 #: eventviews.kcfg:183
-#, fuzzy, kde-format
-#| msgid ""
-#| "Select the \"Only tag\" option if you would like to draw calendar items "
-#| "(both inside and border) in the color of their associated tag.  Please "
-#| "use the Colors and Fonts configuration page for setting these colors."
+#, kde-format
 msgid ""
 "Select the \"Only tag\" option if you would like to draw calendar items "
 "(both inside and border) using the color of their associated tag.  Please "
 "use the Colors and Fonts configuration page for setting these colors."
 msgstr ""
-"Atlasiet „Tikai birka“, ja vēlaties zīmēt kalendāra vienumus (gan iekšpusi, "
-"gan apmali) ar to saistītās birkas krāsā. Izmantojiet krāsu un fontu "
-"konfigurācijas lapu, lai iestatītu šīs krāsas."
+"Atlasiet opciju „Tikai birka“, ja vēlaties kalendāra vienumus (gan iekšpusi, "
+"gan apmali) zīmēt ar tiem saistītās birkas krāsā.  Izmantojiet krāsu un "
+"fontu konfigurācijas lapu, lai iestatītu šīs krāsas."
 
 #. i18n: ectx: label, entry, group (Agenda View)
 #. i18n: ectx: label, entry, group (Month View)
@@ -1072,23 +998,19 @@ msgstr "Tikai kalendārs"
 #: eventviews.kcfg:187 viewerapp/settings.kcfg:75
 #, kde-format
 msgid "Draw agenda items using their calendar color for the inside and border"
-msgstr "Zīmējiet dienaskārtības vienumus to kalendāra krāsā, ieskaitot apmali"
+msgstr "Zīmēt dienaskārtības vienumus to kalendāra krāsā, ieskaitot apmali"
 
 #. i18n: ectx: whatsthis, entry, group (Agenda View)
 #: eventviews.kcfg:188
-#, fuzzy, kde-format
-#| msgid ""
-#| "Select the \"Only calendar\" option if you would like to draw calendar "
-#| "items (both inside and border) in the color of their calendar. Please use "
-#| "the Colors and Fonts configuration page for setting these colors."
+#, kde-format
 msgid ""
 "Select the \"Only calendar\" option if you would like to draw calendar items "
 "(both inside and border) using the color of their calendar. Please use the "
 "Colors and Fonts configuration page for setting these colors."
 msgstr ""
-"Atlasiet „Tikai kalendārs“ opciju, ja vēlaties kalendāra vienumus (gan "
-"iekšpusi, gan to apmali) zīmēt to kalendāra krāsā. Izmantojiet krāsu un "
-"fontu konfigurācijas lapu, lai iestatītu šīs krāsas."
+"Atlasiet opciju „Tikai kalendārs“, ja vēlaties kalendāra vienumus (gan "
+"iekšpusi, gan apmali) zīmēt to kalendāra krāsā. Izmantojiet krāsu un fontu "
+"konfigurācijas lapu, lai iestatītu šīs krāsas."
 
 #. i18n: ectx: label, entry (AgendaViewCalendarDisplay), group (Agenda View)
 #: eventviews.kcfg:194 viewerapp/settings.kcfg:81
@@ -1100,26 +1022,23 @@ msgstr "Vairāku kalendāru parādīšana"
 #: eventviews.kcfg:197 viewerapp/settings.kcfg:84
 #, kde-format
 msgid "Merge all calendars into one view"
-msgstr "Apvienojiet visus kalendārus vienā skatā"
+msgstr "Apvienot visus kalendārus vienā skatā"
 
 #. i18n: ectx: whatsthis, entry (AgendaViewCalendarDisplay), group (Agenda View)
 #: eventviews.kcfg:198
-#, fuzzy, kde-format
-#| msgid ""
-#| "Select the \"Merge all calendars into one view\" option if you would like "
-#| "all your calendars to be shown together in one agenda view."
+#, kde-format
 msgid ""
 "Select the \"Merge all calendars into one view\" option if you would like "
 "all your calendars to be shown together in one Agenda View."
 msgstr ""
 "Atlasiet opciju „Apvienot visus kalendārus vienā skatā“, ja vēlaties, lai "
-"visi jūsu kalendāri būtu redzami vienā dienaskārtības skatā."
+"visi jūsu kalendāri būtu redzami kopā vienā dienaskārtības skatā."
 
 #. i18n: ectx: tooltip, entry (AgendaViewCalendarDisplay), group (Agenda View)
 #: eventviews.kcfg:199 viewerapp/settings.kcfg:86
 #, kde-format
 msgid "Show all calendars merged together"
-msgstr "Rādīt visos kalendārus apvienotus kopā"
+msgstr "Rādīt visus kalendārus apvienotus kopā"
 
 #. i18n: ectx: label, entry (AgendaViewCalendarDisplay), group (Agenda View)
 #: eventviews.kcfg:202 viewerapp/settings.kcfg:89
@@ -1147,7 +1066,7 @@ msgstr "Rādīt divus kalendārus blakus"
 #: eventviews.kcfg:207 viewerapp/settings.kcfg:94
 #, kde-format
 msgid "Switch between views with tabs"
-msgstr "Pārslēgties starp skatiem ar tabulatoru"
+msgstr "Pārslēgties starp skatiem ar cilnēm"
 
 #. i18n: ectx: whatsthis, entry (AgendaViewCalendarDisplay), group (Agenda View)
 #: eventviews.kcfg:208 viewerapp/settings.kcfg:95
@@ -1156,14 +1075,14 @@ msgid ""
 "Select \"Switch between views with tabs\" if you would like to alternate "
 "between calendars using the tab key."
 msgstr ""
-"Atlasiet „Pārslēgties starp skatiem ar tabulatoru“, ja vēlaties starp "
-"kalendāriem pārslēgties ar tabulācijas taustiņu („Tab“)."
+"Atlasiet „Pārslēgties starp skatiem ar cilnēm“, ja vēlaties pārslēgties "
+"starp kalendāriem ar tabulēšanas taustiņu („Tab“)."
 
 #. i18n: ectx: tooltip, entry (AgendaViewCalendarDisplay), group (Agenda View)
 #: eventviews.kcfg:209 viewerapp/settings.kcfg:96
 #, kde-format
 msgid "Tab through calendars"
-msgstr "„Tab“ cauri kalendāriem"
+msgstr "Pārslēgt kalendārus ar „Tab“"
 
 #. i18n: ectx: label, entry, group (Agenda View)
 #: eventviews.kcfg:215
@@ -1192,90 +1111,76 @@ msgstr "Darba stundu krāsa"
 
 #. i18n: ectx: whatsthis, entry, group (Agenda View)
 #: eventviews.kcfg:221
-#, fuzzy, kde-format
-#| msgid "Select the working hours background color for the agenda view here."
+#, kde-format
 msgid "Select the working hours background color for the Agenda View here."
-msgstr "Atlasiet darba laika fona krāsu dienaskārtībai."
+msgstr "Šeit atlasiet darba laika fona krāsu dienaskārtības skatam."
 
 #. i18n: ectx: label, entry (EnableMonthItemIcons), group (Month View)
 #: eventviews.kcfg:228
-#, fuzzy, kde-format
-#| msgid "Show icons in month view items"
+#, kde-format
 msgid "Show icons in Month View items"
 msgstr "Rādīt ikonas mēneša skata vienumos"
 
 #. i18n: ectx: whatsthis, entry (EnableMonthItemIcons), group (Month View)
 #: eventviews.kcfg:229
-#, fuzzy, kde-format
-#| msgid ""
-#| "Check this box to display icons (alarm, recursion, etc.) in month view "
-#| "items."
+#, kde-format
 msgid ""
 "Check this box to display icons (alarm, recursion, etc.) in Month View items."
 msgstr ""
-"Atzīmējiet šo lauciņu, lai parādītu ikonas (zvans, atkārtošanās u.c.) mēneša "
-"skata vienumos."
+"Atzīmējiet šo lauciņu, lai parādītu ikonas (signāls, atkārtošanās u.c.) "
+"mēneša skata vienumos."
 
 #. i18n: ectx: tooltip, entry (EnableMonthItemIcons), group (Month View)
 #: eventviews.kcfg:230
-#, fuzzy, kde-format
-#| msgid "Display icons in month view items"
+#, kde-format
 msgid "Display icons in Month View items"
-msgstr "Rādīt ikonas mēneša skatu vienumos"
+msgstr "Rādīt ikonas mēneša skata vienumos"
 
 #. i18n: ectx: label, entry (ShowTimeInMonthView), group (Month View)
 #: eventviews.kcfg:234
-#, fuzzy, kde-format
-#| msgid "Show time in month view items"
+#, kde-format
 msgid "Show start-times without end-times in Month View items"
-msgstr "Rādīt laiku mēneša skata vienumos"
+msgstr "Mēneša skata vienumos rādīt sākuma laiku bez beigu laika"
 
 #. i18n: ectx: whatsthis, entry (ShowTimeInMonthView), group (Month View)
 #: eventviews.kcfg:235
-#, fuzzy, kde-format
-#| msgid "Check this box to display the time in month view items."
+#, kde-format
 msgid ""
 "Check this box to display the start-time without the end-time in Month View "
 "items."
-msgstr "Atzīmējiet šo lauciņu, lai mēneša skata vienumos rādītu laiku."
+msgstr ""
+"Atzīmējiet šo lauciņu, lai mēneša skata vienumos rādītu sākuma laiku bez "
+"beigu laika."
 
 #. i18n: ectx: tooltip, entry (ShowTimeInMonthView), group (Month View)
 #: eventviews.kcfg:236
-#, fuzzy, kde-format
-#| msgid "Display time in month view items"
+#, kde-format
 msgid "Display start-time without the end-time in Month View items"
-msgstr "Parādīt laiku mēneša skata vienumos"
+msgstr "Mēneša skata vienumos rādīt sākuma laiku bez beigu laika"
 
 #. i18n: ectx: label, entry (ShowEndTimeInMonthView), group (Month View)
 #: eventviews.kcfg:240
-#, fuzzy, kde-format
-#| msgid "Show time in month view items"
+#, kde-format
 msgid "Show the start-time and the end-time in Month View items"
-msgstr "Rādīt laiku mēneša skata vienumos"
+msgstr "Mēneša skata vienumos rādīt sākuma un beigu laiku"
 
 #. i18n: ectx: whatsthis, entry (ShowEndTimeInMonthView), group (Month View)
 #: eventviews.kcfg:241
-#, fuzzy, kde-format
-#| msgid "Check this box to display the time in month view items."
+#, kde-format
 msgid "Check this box to display the start and end times in Month View items."
-msgstr "Atzīmējiet šo lauciņu, lai mēneša skata vienumos rādītu laiku."
+msgstr ""
+"Atzīmējiet šo lauciņu, lai mēneša skata vienumos rādītu sākuma un beigu "
+"laiku."
 
 #. i18n: ectx: tooltip, entry (ShowEndTimeInMonthView), group (Month View)
 #: eventviews.kcfg:242
-#, fuzzy, kde-format
-#| msgid "Display time in month view items"
+#, kde-format
 msgid "Display the start and end times in Month View items"
-msgstr "Parādīt laiku mēneša skata vienumos"
+msgstr "Mēneša skata vienumos rādīt sākuma un beigu laiku"
 
 #. i18n: ectx: whatsthis, entry (ColorMonthBusyDaysEnabled), group (Month View)
 #: eventviews.kcfg:248
-#, fuzzy, kde-format
-#| msgid ""
-#| "Check this box if you want month view's background to be filled with a "
-#| "different color on days which have at least one all day event marked as "
-#| "busy. Also, you can change the background color used for this option on "
-#| "the Colors configuration page. Look for the \"Busy days background color"
-#| "\" setting."
+#, kde-format
 msgid ""
 "Check this box if you want Month View's background to be filled with a "
 "different color on days which have at least one all day event marked as "
@@ -1284,72 +1189,65 @@ msgid ""
 "setting."
 msgstr ""
 "Atzīmējiet šo lauciņu, ja vēlaties, lai mēneša skata fons būtu aizpildīts "
-"citā krāsā dienās, kurās vismaz viens notikums ir norādīts kā aizņemts. Šīs "
-"opcijas izmantoto fona krāsu varat mainīt krāsu konfigurācijas lapā. "
-"Meklējiet „Aizņemto dienu fona krāsa“ opciju."
+"citā krāsā dienās, kurās vismaz viens pilnas dienas notikums ir atzīmēts kā "
+"aizņemts. Šīs opcijas fona krāsu varat mainīt arī krāsu konfigurācijas lapā. "
+"Meklējiet iestatījumu „Aizņemto dienu fona krāsa“."
 
 #. i18n: ectx: whatsthis, entry (ShowTodosMonthView), group (Month View)
 #: eventviews.kcfg:253
-#, fuzzy, kde-format
-#| msgid "Check this box to display to-dos in the month view."
+#, kde-format
 msgid "Check this box to display to-dos in the Month View."
-msgstr "Atzīmējiet šo lauciņu, lai mēneša skatā parādītu uzdevumus."
+msgstr "Atzīmējiet šo lauciņu, lai mēneša skatā rādītu uzdevumus."
 
 #. i18n: ectx: tooltip, entry (ShowTodosMonthView), group (Month View)
 #: eventviews.kcfg:254
-#, fuzzy, kde-format
-#| msgid "Display to-dos in the month view"
+#, kde-format
 msgid "Display to-dos in the Month View"
-msgstr "Mēneša skatā parādīt uzdevumus"
+msgstr "Rādīt uzdevumus mēneša skatā"
 
 #. i18n: ectx: label, entry (ShowJournalsMonthView), group (Month View)
 #: eventviews.kcfg:258 viewerapp/settings.kcfg:122
 #, kde-format
 msgid "Show journals"
-msgstr "Rādīt žurnālus"
+msgstr "Rādīt dienasgrāmatas ierakstus"
 
 #. i18n: ectx: whatsthis, entry (ShowJournalsMonthView), group (Month View)
 #: eventviews.kcfg:259
-#, fuzzy, kde-format
-#| msgid "Check this box to display journals in the month view."
+#, kde-format
 msgid "Check this box to display journals in the Month View."
-msgstr "Atzīmējiet šo lauciņu, lai mēneša skatā parādītu žurnālus."
+msgstr ""
+"Atzīmējiet šo lauciņu, lai mēneša skatā rādītu dienasgrāmatas ierakstus."
 
 #. i18n: ectx: tooltip, entry (ShowJournalsMonthView), group (Month View)
 #: eventviews.kcfg:260
-#, fuzzy, kde-format
-#| msgid "Display journals in the month view"
+#, kde-format
 msgid "Display journals in the Month View"
-msgstr "Mēneša skatā rādīt žurnālus"
+msgstr "Rādīt dienasgrāmatas ierakstus mēneša skatā"
 
 #. i18n: ectx: label, entry (ShowHolidaysMonthView), group (Month View)
 #: eventviews.kcfg:264
-#, fuzzy, kde-format
-#| msgid "Show to-dos"
+#, kde-format
 msgid "Show holidays"
-msgstr "Rādīt uzdevumus"
+msgstr "Rādīt svētku dienas"
 
 #. i18n: ectx: whatsthis, entry (ShowHolidaysMonthView), group (Month View)
 #: eventviews.kcfg:265
-#, fuzzy, kde-format
-#| msgid "Check this box to display to-dos in the month view."
+#, kde-format
 msgid "Check this box to display holidays in the Month View."
-msgstr "Atzīmējiet šo lauciņu, lai mēneša skatā parādītu uzdevumus."
+msgstr "Atzīmējiet šo lauciņu, lai mēneša skatā rādītu svētku dienas."
 
 #. i18n: ectx: tooltip, entry (ShowHolidaysMonthView), group (Month View)
 #. i18n: ectx: tooltip, entry (ShowHolidaysBackgroundMonthView), group (Month View)
 #: eventviews.kcfg:266 eventviews.kcfg:273
-#, fuzzy, kde-format
-#| msgid "Display to-dos in the month view"
+#, kde-format
 msgid "Display holidays in the Month View"
-msgstr "Mēneša skatā parādīt uzdevumus"
+msgstr "Rādīt svētku dienas mēneša skatā"
 
 #. i18n: ectx: label, entry (ShowHolidaysBackgroundMonthView), group (Month View)
 #: eventviews.kcfg:270
-#, fuzzy, kde-format
-#| msgid "Set the background color for today's date in month view"
+#, kde-format
 msgid "Use the Holiday background color when a holiday lands on the date"
-msgstr "Norādiet šodienas fona krāsu mēneša skatā"
+msgstr "Izmantot svētku dienas fona krāsu, ja datumā ir svētku diena"
 
 #. i18n: ectx: tooltip, entry (ShowHolidaysBackgroundMonthView), group (Month View)
 #: eventviews.kcfg:271
@@ -1358,6 +1256,8 @@ msgid ""
 "Use the custom holiday color as the date's background color if a holiday "
 "lands on the date"
 msgstr ""
+"Ja datumā ir svētku diena, izmantot pielāgoto svētku dienas krāsu kā datuma "
+"fona krāsu"
 
 #. i18n: ectx: whatsthis, entry (ShowHolidaysBackgroundMonthView), group (Month View)
 #: eventviews.kcfg:272
@@ -1367,44 +1267,39 @@ msgid ""
 "at least one holiday lands on a date. Configure the holiday color in the "
 "Settings->Colors and Fonts."
 msgstr ""
+"Atzīmējiet šo lauciņu, lai izmantotu pielāgoto svētku dienas krāsu kā datuma "
+"fona krāsu, ja datumā ir vismaz viena svētku diena. Svētku dienas krāsu "
+"konfigurējiet sadaļā „Iestatījumi“ → „Krāsas un fonti“."
 
 #. i18n: ectx: label, entry, group (Month View)
 #: eventviews.kcfg:277
 #, kde-format
 msgid "Month Item Colors"
-msgstr ""
+msgstr "Mēneša vienumu krāsas"
 
 #. i18n: ectx: tooltip, entry, group (Month View)
 #: eventviews.kcfg:281
-#, fuzzy, kde-format
-#| msgid ""
-#| "Draw month items in their tag color inside and calendar color for their "
-#| "border"
+#, kde-format
 msgid ""
 "Draw month items with their tag color inside and calendar color for their "
 "border"
 msgstr ""
-"Zīmēt mēneša vienumus to birkas krāsā no iekšpuses, bet apmali to kalendāra "
-"krāsā"
+"Zīmēt mēneša vienumu iekšpusi birkas krāsā, bet apmali — kalendāra krāsā"
 
 #. i18n: ectx: tooltip, entry, group (Month View)
 #: eventviews.kcfg:286
-#, fuzzy, kde-format
-#| msgid ""
-#| "Draw month items in their calendar color inside and tag color for their "
-#| "border"
+#, kde-format
 msgid ""
 "Draw month items with their calendar color inside and tag color for their "
 "border"
 msgstr ""
-"Zīmēt mēneša vienumus to kalendāra krāsā no iekšpuses, bet to apmali birkas "
-"krāsā"
+"Zīmēt mēneša vienumu iekšpusi kalendāra krāsā, bet apmali — birkas krāsā"
 
 #. i18n: ectx: tooltip, entry, group (Month View)
 #: eventviews.kcfg:291
 #, kde-format
 msgid "Draw month items using their tag color for the inside and border"
-msgstr "Zīmēt mēnešu vienumus to birkas krāsā, ieskaitot apmali"
+msgstr "Zīmēt mēneša vienumus to birkas krāsā, ieskaitot apmali"
 
 #. i18n: ectx: whatsthis, entry, group (Month View)
 #: eventviews.kcfg:292
@@ -1438,58 +1333,48 @@ msgstr ""
 
 #. i18n: ectx: label, entry, group (Month View)
 #: eventviews.kcfg:303
-#, fuzzy, kde-format
-#| msgid "Month view uses full window"
+#, kde-format
 msgid "Month View uses full window"
-msgstr "Mēneša skats izmanto pilnu logu"
+msgstr "Mēneša skats izmanto visu logu"
 
 #. i18n: ectx: tooltip, entry, group (Month View)
 #. i18n: ectx: tooltip, entry, group (Todo View)
 #: eventviews.kcfg:304 eventviews.kcfg:329
-#, fuzzy, kde-format
-#| msgid "Display to-dos in a flat list"
+#, kde-format
 msgid "Display to-do list in a full KOrganizer window"
-msgstr "Uzdevumus parādīt vienkāršā sarakstā"
+msgstr "Rādīt uzdevumu sarakstu visā „KOrganizer“ logā"
 
 #. i18n: ectx: whatsthis, entry, group (Month View)
 #: eventviews.kcfg:305
-#, fuzzy, kde-format
-#| msgid ""
-#| "Check this box to use the full KOrganizer window when displaying the "
-#| "month view. If this box is checked, you will gain some space for the "
-#| "monthly view, but other widgets, such as the date navigator, the item "
-#| "details and the calendars list, will not be displayed."
+#, kde-format
 msgid ""
 "Check this box to use the full KOrganizer window when displaying the Month "
 "View. If this box is checked, you will gain some space for the monthly view, "
 "but other widgets, such as the date navigator, the item details and the "
 "calendars list, will not be displayed."
 msgstr ""
-"Atzīmējiet šo lauciņu, lai izmantotu pilnu „KOrganizer“ logu, rādot mēneša "
-"skatu. Ja šis lauciņš ir atzīmēts, jūs iegūsiet vietu mēneša skatam, tomēr "
-"citas logdaļas, piemēram, datumu navigators, vienuma informācija un "
-"kalendāra saraksts būs paslēptas."
+"Atzīmējiet šo lauciņu, lai, rādot mēneša skatu, izmantotu visu „KOrganizer“ "
+"logu. Ja šis lauciņš ir atzīmēts, mēneša skatam iegūsiet vairāk vietas, taču "
+"citi logrīki, piemēram, datumu navigators, vienuma informācija un kalendāru "
+"saraksts, netiks rādīti."
 
 #. i18n: ectx: label, entry, group (Month View)
 #: eventviews.kcfg:309
-#, fuzzy, kde-format
-#| msgid "Month view background color"
+#, kde-format
 msgid "Month View background color"
 msgstr "Mēneša skata fona krāsa"
 
 #. i18n: ectx: whatsthis, entry, group (Month View)
 #: eventviews.kcfg:310
-#, fuzzy, kde-format
-#| msgid "Select the Month view background color here."
+#, kde-format
 msgid "Select the Month View background color here."
-msgstr "Atlasiet te mēneša skata fona krāsu."
+msgstr "Šeit atlasiet mēneša skata fona krāsu."
 
 #. i18n: ectx: whatsthis, entry, group (Month View)
 #: eventviews.kcfg:315
-#, fuzzy, kde-format
-#| msgid "Select the working hours background color for the Month view here."
+#, kde-format
 msgid "Select the working hours background color for the Month View here."
-msgstr "Atlasiet darba laika fona krāsu mēneša skatam."
+msgstr "Šeit atlasiet darba laika fona krāsu mēneša skatam."
 
 #. i18n: ectx: label, entry, group (Todo View)
 #: eventviews.kcfg:322 viewerapp/settings.kcfg:162
@@ -1504,6 +1389,7 @@ msgid ""
 "Completed to-dos are displayed at the bottom of the list, regardless of "
 "priority"
 msgstr ""
+"Pabeigtie uzdevumi tiek rādīti saraksta apakšā neatkarīgi no prioritātes"
 
 #. i18n: ectx: whatsthis, entry, group (Todo View)
 #: eventviews.kcfg:324 viewerapp/settings.kcfg:163
@@ -1519,26 +1405,21 @@ msgstr ""
 #: eventviews.kcfg:328 viewerapp/settings.kcfg:167
 #, kde-format
 msgid "To-do list view uses full window"
-msgstr "Uzdevumu saraksts aizņem visu logu"
+msgstr "Uzdevumu saraksta skats izmanto visu logu"
 
 #. i18n: ectx: whatsthis, entry, group (Todo View)
 #: eventviews.kcfg:330
-#, fuzzy, kde-format
-#| msgid ""
-#| "Check this box to use the full KOrganizer window when displaying the to-"
-#| "do list view. If this box is checked, you will gain some space for the to-"
-#| "do list view, but other widgets, such as the date navigator, the to-do "
-#| "details and the calendars list, will not be displayed."
+#, kde-format
 msgid ""
 "Check this box to use the full KOrganizer window when displaying the to-do "
 "list view. If this box is checked, you will gain some space for the to-do "
 "list view, but other widgets, such as the Date Navigator, the to-do details "
 "and the calendars list, will not be displayed."
 msgstr ""
-"Atzīmējiet šo lauciņu, lai, rādot uzdevumu saraksta skatu, izmantotu pilnu "
-"„KOrganizer“ logu. Ja ir atzīmēts šis lauciņš, jūs iegūsiet vietu uzdevumu "
-"saraksta skatam, tomēr citas logdaļas, piemēram, datumu navigators, uzdevuma "
-"informācija un kalendāra saraksts, būs paslēptas."
+"Atzīmējiet šo lauciņu, lai, rādot uzdevumu saraksta skatu, izmantotu visu "
+"„KOrganizer“ logu. Ja šis lauciņš ir atzīmēts, uzdevumu saraksta skatam "
+"iegūsiet vairāk vietas, taču citi logrīki, piemēram, datumu navigators, "
+"uzdevuma informācija un kalendāru saraksts, netiks rādīti."
 
 #. i18n: ectx: label, entry, group (Todo View)
 #: eventviews.kcfg:334
@@ -1550,7 +1431,7 @@ msgstr "Uzdevumus parādīt vienkāršā sarakstā"
 #: eventviews.kcfg:335
 #, kde-format
 msgid "Display to-dos as a flat list instead of a hierarchical tree"
-msgstr "Parādīt uzdevumus vienkāršā sarakstā, bet ne hierarhiskā koka skatā"
+msgstr "Rādīt uzdevumus vienkāršā sarakstā, nevis hierarhiskā kokā"
 
 #. i18n: ectx: whatsthis, entry, group (Todo View)
 #: eventviews.kcfg:336
@@ -1559,20 +1440,22 @@ msgid ""
 "Check this box if you want to see all your to-dos in a flat list instead of "
 "being arranged in a hierarchical tree."
 msgstr ""
-"Atzīmējiet šo lauciņu, ja vēlaties redzēt visus uzdevumus vienkāršā skatā, "
-"bet ne izkārtotus hierarhiska koka skatā."
+"Atzīmējiet šo lauciņu, ja vēlaties redzēt visus uzdevumus vienkāršā "
+"sarakstā, nevis sakārtotus hierarhiskā kokā."
 
 #. i18n: ectx: label, entry, group (Todo View)
 #: eventviews.kcfg:340 viewerapp/settings.kcfg:172
 #, kde-format
 msgid "Record completed to-dos in journal entries"
-msgstr "Pabeigtos uzdevumus reģistrēt žurnāla ierakstos"
+msgstr "Pabeigtos uzdevumus reģistrēt dienasgrāmatas ierakstos"
 
 #. i18n: ectx: tooltip, entry, group (Todo View)
 #: eventviews.kcfg:341
 #, kde-format
 msgid "Add a journal entry each time a to-do is marked as completed"
 msgstr ""
+"Katru reizi, kad uzdevums tiek atzīmēts kā pabeigts, pievienot "
+"dienasgrāmatas ierakstu"
 
 #. i18n: ectx: whatsthis, entry, group (Todo View)
 #: eventviews.kcfg:342 viewerapp/settings.kcfg:173
@@ -1581,20 +1464,20 @@ msgid ""
 "Check this box to record the completion of a to-do in a new entry of your "
 "journal automatically."
 msgstr ""
-"Atzīmējiet šo lauciņu, ja vēlaties visus pabeigtos uzdevumus automātiski "
-"reģistrēt jaunā žurnāla ierakstā."
+"Atzīmējiet šo lauciņu, lai uzdevuma pabeigšana tiktu automātiski reģistrēta "
+"jaunā dienasgrāmatas ierakstā."
 
 #. i18n: ectx: label, entry, group (Colors)
 #: eventviews.kcfg:349
 #, kde-format
 msgid "Use system colors for some background colors"
-msgstr ""
+msgstr "Dažām fona krāsām izmantot sistēmas krāsas"
 
 #. i18n: ectx: tooltip, entry, group (Colors)
 #: eventviews.kcfg:350
 #, kde-format
 msgid "Use system colors instead of custom colors for some background colors"
-msgstr ""
+msgstr "Dažām fona krāsām izmantot sistēmas krāsas, nevis pielāgotas krāsas"
 
 #. i18n: ectx: whatsthis, entry, group (Colors)
 #: eventviews.kcfg:351
@@ -1604,12 +1487,14 @@ msgid ""
 "background color\", \"Busy days background color\" and the \"Working hours "
 "color\" (and possibly others)."
 msgstr ""
+"Izmantot sistēmas krāsas, nevis lietotāja definētas krāsas iestatījumiem "
+"„Dienaskārtības skata fona krāsa“, „Aizņemto dienu fona krāsa“ un „Darba "
+"stundu krāsa“ (un, iespējams, citiem)."
 
 #. i18n: ectx: label, entry, group (Colors)
 #. i18n: ectx: label, entry (AgendaBgColor), group (Colors)
 #: eventviews.kcfg:355 eventviews.kcfg:502
-#, fuzzy, kde-format
-#| msgid "Agenda view background color"
+#, kde-format
 msgid "Agenda View background color"
 msgstr "Dienaskārtības skata fona krāsa"
 
@@ -1619,21 +1504,21 @@ msgstr "Dienaskārtības skata fona krāsa"
 msgid ""
 "When not using system colors, set the color for the Agenda View background"
 msgstr ""
+"Ja netiek izmantotas sistēmas krāsas, iestatīt dienaskārtības skata fona "
+"krāsu"
 
 #. i18n: ectx: whatsthis, entry, group (Colors)
 #. i18n: ectx: whatsthis, entry (AgendaBgColor), group (Colors)
 #: eventviews.kcfg:357 eventviews.kcfg:503
-#, fuzzy, kde-format
-#| msgid "Select the agenda view background color here."
+#, kde-format
 msgid "Select the Agenda View background color here."
-msgstr "Te varat atlasīt dienaskārtības skata fona krāsu."
+msgstr "Šeit atlasiet dienaskārtības skata fona krāsu."
 
 #. i18n: ectx: label, entry (ViewBgBusyColor), group (Colors)
 #: eventviews.kcfg:361
-#, fuzzy, kde-format
-#| msgid "Month view today background color"
+#, kde-format
 msgid "Busy days background color"
-msgstr "Šodienas fona krāsa mēneša skatā"
+msgstr "Aizņemto dienu fona krāsa"
 
 #. i18n: ectx: tooltip, entry (ViewBgBusyColor), group (Colors)
 #: eventviews.kcfg:362
@@ -1641,6 +1526,8 @@ msgstr "Šodienas fona krāsa mēneša skatā"
 msgid ""
 "When not using system colors, set the color for all day events marked as busy"
 msgstr ""
+"Ja netiek izmantotas sistēmas krāsas, iestatīt krāsu pilnas dienas "
+"notikumiem, kas atzīmēti kā aizņemti"
 
 #. i18n: ectx: whatsthis, entry (ViewBgBusyColor), group (Colors)
 #: eventviews.kcfg:363
@@ -1649,6 +1536,8 @@ msgid ""
 "In Agenda and Month views, when you have an all day event marked as busy, "
 "draw that item's background using the specified color."
 msgstr ""
+"Dienaskārtības un mēneša skatos pilnas dienas notikumiem, kas atzīmēti kā "
+"aizņemti, zīmēt vienuma fonu norādītajā krāsā."
 
 #. i18n: ectx: tooltip, entry, group (Colors)
 #: eventviews.kcfg:368
@@ -1657,25 +1546,26 @@ msgid ""
 "When not using system colors, set the color for the Agenda View working "
 "hours grid"
 msgstr ""
+"Ja netiek izmantotas sistēmas krāsas, iestatīt dienaskārtības skata darba "
+"stundu režģa krāsu"
 
 #. i18n: ectx: whatsthis, entry, group (Colors)
 #: eventviews.kcfg:369
-#, fuzzy, kde-format
-#| msgid "Select the working hours color for the agenda view here."
+#, kde-format
 msgid "Select the working hours color for the Agenda View here."
-msgstr "Norādiet darba stundu krāsu dienaskārtības skatam."
+msgstr "Šeit atlasiet darba stundu krāsu dienaskārtības skatam."
 
 #. i18n: ectx: label, entry (AgendaGridCustomLines), group (Colors)
 #: eventviews.kcfg:373
 #, kde-format
 msgid "Use custom grid lines"
-msgstr ""
+msgstr "Izmantot pielāgotas režģa līnijas"
 
 #. i18n: ectx: tooltip, entry (AgendaGridCustomLines), group (Colors)
 #: eventviews.kcfg:374
 #, kde-format
 msgid "Use your own colors and styles for the Agenda View grid lines"
-msgstr ""
+msgstr "Izmantot savas krāsas un stilus dienaskārtības skata režģa līnijām"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridCustomLines), group (Colors)
 #: eventviews.kcfg:375
@@ -1685,38 +1575,39 @@ msgid ""
 "separator and working hours lines of the Agenda View. When unchecked, the "
 "grid lines are derived from the system text color."
 msgstr ""
+"Atzīmējiet šo lauciņu, lai izvēlētos dienaskārtības skata stundu, pusstundu, "
+"dienu atdalītāju un darba stundu līniju krāsu un stilu. Ja nav atzīmēts, "
+"režģa līnijas tiek atvasinātas no sistēmas teksta krāsas."
 
 #. i18n: ectx: label, entry (AgendaGridHourLineColor), group (Colors)
 #: eventviews.kcfg:379
-#, fuzzy, kde-format
-#| msgid "Holiday color"
+#, kde-format
 msgid "Hour line color"
-msgstr "Brīvdienu krāsa"
+msgstr "Stundu līniju krāsa"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHourLineColor), group (Colors)
 #: eventviews.kcfg:380
 #, kde-format
 msgid "When using custom grid lines, set the color of the hour lines"
-msgstr ""
+msgstr "Izmantojot pielāgotas režģa līnijas, iestatīt stundu līniju krāsu"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHourLineColor), group (Colors)
 #: eventviews.kcfg:381
-#, fuzzy, kde-format
-#| msgid "Select the working hours color for the agenda view here."
+#, kde-format
 msgid "Select the color of the hour lines in the Agenda View."
-msgstr "Norādiet darba stundu krāsu dienaskārtības skatam."
+msgstr "Atlasiet stundu līniju krāsu dienaskārtības skatā."
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:385
 #, kde-format
 msgid "Hour line style"
-msgstr ""
+msgstr "Stundu līniju stils"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:386
 #, kde-format
 msgid "When using custom grid lines, set the style of the hour lines"
-msgstr ""
+msgstr "Izmantojot pielāgotas režģa līnijas, iestatīt stundu līniju stilu"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:387
@@ -1725,73 +1616,73 @@ msgid ""
 "Select how the hour lines in the Agenda View are drawn: solid, dashed, "
 "dotted, dash-dotted, or not at all."
 msgstr ""
+"Atlasiet, kā dienaskārtības skatā tiek zīmētas stundu līnijas: nepārtraukta, "
+"svītrlīnija, punktlīnija, svītru-punktu līnija vai nemaz."
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:390
 #, kde-format
 msgctxt "@option draw a solid line at the hour"
 msgid "Solid"
-msgstr ""
+msgstr "Nepārtraukta"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:393
 #, kde-format
 msgctxt "@option draw a dashed line at the hour"
 msgid "Dashed"
-msgstr ""
+msgstr "Svītrlīnija"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:396
 #, kde-format
 msgctxt "@option draw a dotted line at the hour"
 msgid "Dotted"
-msgstr ""
+msgstr "Punktlīnija"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:399
 #, kde-format
 msgctxt "@option draw a dash-dotted line at the hour"
 msgid "Dash-dotted"
-msgstr ""
+msgstr "Svītru-punktu līnija"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:402
 #, kde-format
 msgctxt "@option do not draw a line at the hour"
 msgid "Hidden"
-msgstr ""
+msgstr "Paslēpta"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: eventviews.kcfg:408
-#, fuzzy, kde-format
-#| msgid "Holiday color"
+#, kde-format
 msgid "Half-hour line color"
-msgstr "Brīvdienu krāsa"
+msgstr "Pusstundu līniju krāsa"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: eventviews.kcfg:409
 #, kde-format
 msgid "When using custom grid lines, set the color of the half-hour lines"
-msgstr ""
+msgstr "Izmantojot pielāgotas režģa līnijas, iestatīt pusstundu līniju krāsu"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: eventviews.kcfg:410
-#, fuzzy, kde-format
-#| msgid "Select the working hours color for the agenda view here."
+#, kde-format
 msgid "Select the color of the half-hour lines in the Agenda View."
-msgstr "Norādiet darba stundu krāsu dienaskārtības skatam."
+msgstr "Atlasiet pusstundu līniju krāsu dienaskārtības skatā."
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:414
 #, kde-format
 msgid "Half-hour line style"
-msgstr ""
+msgstr "Pusstundu līniju stils"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:415
 #, kde-format
 msgid "When using custom grid lines, set the style of the half-hour lines"
-msgstr ""
+msgstr "Izmantojot pielāgotas režģa līnijas, iestatīt pusstundu līniju stilu"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:416
@@ -1800,47 +1691,49 @@ msgid ""
 "Select how the half-hour lines in the Agenda View are drawn: solid, dashed, "
 "dotted, dash-dotted, or not at all."
 msgstr ""
+"Atlasiet, kā dienaskārtības skatā tiek zīmētas pusstundu līnijas: "
+"nepārtraukta, svītrlīnija, punktlīnija, svītru-punktu līnija vai nemaz."
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:419
 #, kde-format
 msgctxt "@option draw a solid line at the half-hour"
 msgid "Solid"
-msgstr ""
+msgstr "Nepārtraukta"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:422
 #, kde-format
 msgctxt "@option draw a dashed line at the half-hour"
 msgid "Dashed"
-msgstr ""
+msgstr "Svītrlīnija"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:425
 #, kde-format
 msgctxt "@option draw a dotted line at the half-hour"
 msgid "Dotted"
-msgstr ""
+msgstr "Punktlīnija"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:428
 #, kde-format
 msgctxt "@option draw a dash-dotted line at the half-hour"
 msgid "Dash-dotted"
-msgstr ""
+msgstr "Svītru-punktu līnija"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:431
 #, kde-format
 msgctxt "@option do not draw a line at the half-hour"
 msgid "Hidden"
-msgstr ""
+msgstr "Paslēpta"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineColor), group (Colors)
 #: eventviews.kcfg:437
 #, kde-format
 msgid "Day separator line color"
-msgstr ""
+msgstr "Dienu atdalītāja līnijas krāsa"
 
 #. i18n: ectx: tooltip, entry (AgendaGridDayLineColor), group (Colors)
 #: eventviews.kcfg:438
@@ -1849,19 +1742,20 @@ msgid ""
 "When using custom grid lines, set the color of the vertical lines between "
 "days"
 msgstr ""
+"Izmantojot pielāgotas režģa līnijas, iestatīt vertikālo līniju krāsu starp "
+"dienām"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridDayLineColor), group (Colors)
 #: eventviews.kcfg:439
-#, fuzzy, kde-format
-#| msgid "Set the background color for today's date in month view"
+#, kde-format
 msgid "Select the color of the vertical lines between days in the Agenda View."
-msgstr "Norādiet šodienas fona krāsu mēneša skatā"
+msgstr "Atlasiet dienaskārtības skata vertikālo līniju starp dienām krāsu."
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:443
 #, kde-format
 msgid "Day separator line style"
-msgstr ""
+msgstr "Dienu atdalītāja līnijas stils"
 
 #. i18n: ectx: tooltip, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:444
@@ -1870,6 +1764,8 @@ msgid ""
 "When using custom grid lines, set the style of the vertical lines between "
 "days"
 msgstr ""
+"Izmantojot pielāgotas režģa līnijas, iestatīt vertikālo līniju starp dienām "
+"stilu"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:445
@@ -1878,48 +1774,50 @@ msgid ""
 "Select how the vertical lines between days in the Agenda View are drawn: "
 "solid, dashed, dotted, dash-dotted, or not at all."
 msgstr ""
+"Atlasiet, kā dienaskārtības skatā tiek zīmētas vertikālās līnijas starp "
+"dienām: nepārtraukta, svītrlīnija, punktlīnija, svītru-punktu līnija vai "
+"nemaz."
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:448
 #, kde-format
 msgctxt "@option draw a solid vertical day line"
 msgid "Solid"
-msgstr ""
+msgstr "Nepārtraukta"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:451
 #, kde-format
 msgctxt "@option draw a dashed vertical day line"
 msgid "Dashed"
-msgstr ""
+msgstr "Svītrlīnija"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:454
 #, kde-format
 msgctxt "@option draw a dotted vertical day line"
 msgid "Dotted"
-msgstr ""
+msgstr "Punktlīnija"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:457
 #, kde-format
 msgctxt "@option draw a dash-dotted vertical day line"
 msgid "Dash-dotted"
-msgstr ""
+msgstr "Svītru-punktu līnija"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:460
 #, kde-format
 msgctxt "@option do not draw a solid vertical day line"
 msgid "Hidden"
-msgstr ""
+msgstr "Paslēpta"
 
 #. i18n: ectx: label, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: eventviews.kcfg:466
-#, fuzzy, kde-format
-#| msgid "Working hours color"
+#, kde-format
 msgid "Working hours line color"
-msgstr "Darba stundu krāsa"
+msgstr "Darba stundu līniju krāsa"
 
 #. i18n: ectx: tooltip, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: eventviews.kcfg:467
@@ -1928,6 +1826,8 @@ msgid ""
 "When using custom grid lines, set the color of the hour and half-hour lines "
 "inside working hours"
 msgstr ""
+"Izmantojot pielāgotas režģa līnijas, iestatīt stundu un pusstundu līniju "
+"krāsu darba stundās"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: eventviews.kcfg:468
@@ -1936,46 +1836,45 @@ msgid ""
 "Select the color of the hour and half-hour lines inside the working hours of "
 "the Agenda View. They keep the hour and half-hour line styles."
 msgstr ""
+"Atlasiet dienaskārtības skata stundu un pusstundu līniju krāsu darba "
+"stundās. Tām saglabājas stundu un pusstundu līniju stili."
 
 #. i18n: ectx: label, entry, group (Colors)
 #: eventviews.kcfg:472
-#, fuzzy, kde-format
-#| msgid "Agenda view current-time line color"
+#, kde-format
 msgid "Agenda View current-time (Marcus Bains) line color"
-msgstr "Dienaskārtības skata pašreizējā laika līnijas krāsa"
+msgstr "Dienaskārtības skata pašreizējā laika (Markusa Beinsa) līnijas krāsa"
 
 #. i18n: ectx: tooltip, entry, group (Colors)
 #: eventviews.kcfg:473
-#, fuzzy, kde-format
-#| msgid "Use this color for the Agenda View current-time (Marcus Bains) line"
+#, kde-format
 msgid "Set the color for the Agenda View current-time (Marcus Bains) line"
 msgstr ""
-"Lietot šo krāsu dienaskārtības skata pašreizējā laika (Markusa Beinsa) "
-"rindiņai"
+"Iestatīt dienaskārtības skata pašreizējā laika (Markusa Beinsa) līnijas krāsu"
 
 #. i18n: ectx: whatsthis, entry, group (Colors)
 #: eventviews.kcfg:474 viewerapp/settings.kcfg:191
 #, kde-format
 msgid "Select a color to use for the current-time (Marcus Bains) line."
-msgstr "Atlasiet krāsu, ko lietot pašreizējā laika (Markusa Beinsa) rindiņai."
+msgstr "Atlasiet krāsu pašreizējā laika (Markusa Beinsa) līnijai."
 
 #. i18n: ectx: label, entry (TodoDueTodayColor), group (Colors)
 #: eventviews.kcfg:478 viewerapp/settings.kcfg:202
 #, kde-format
 msgid "To-do due today color"
-msgstr "Krāsa uzdevumiem, kuru termiņš ir šodiena"
+msgstr "Krāsa uzdevumiem, kuru termiņš ir šodien"
 
 #. i18n: ectx: tooltip, entry (TodoDueTodayColor), group (Colors)
 #: eventviews.kcfg:479
 #, kde-format
 msgid "Set the color for to-dos that are due today"
-msgstr ""
+msgstr "Iestatīt krāsu uzdevumiem, kuru termiņš ir šodien"
 
 #. i18n: ectx: whatsthis, entry (TodoDueTodayColor), group (Colors)
 #: eventviews.kcfg:480 viewerapp/settings.kcfg:203
 #, kde-format
 msgid "Select the to-do due today color here."
-msgstr "Atlasiet krāsu uzdevumiem, kura termiņš ir šodiena."
+msgstr "Šeit atlasiet krāsu uzdevumiem, kuru termiņš ir šodien."
 
 #. i18n: ectx: label, entry (TodoOverdueColor), group (Colors)
 #: eventviews.kcfg:484 viewerapp/settings.kcfg:207
@@ -1985,10 +1884,9 @@ msgstr "Kavēto uzdevumu krāsa"
 
 #. i18n: ectx: tooltip, entry (TodoOverdueColor), group (Colors)
 #: eventviews.kcfg:485
-#, fuzzy, kde-format
-#| msgid "Select the to-do overdue color here."
+#, kde-format
 msgid "Set the color for overdue to-dos"
-msgstr "Norādiet kavēto uzdevumu krāsu."
+msgstr "Iestatīt kavēto uzdevumu krāsu"
 
 #. i18n: ectx: whatsthis, entry (TodoOverdueColor), group (Colors)
 #: eventviews.kcfg:486 viewerapp/settings.kcfg:208
@@ -1998,17 +1896,15 @@ msgstr "Norādiet kavēto uzdevumu krāsu."
 
 #. i18n: ectx: label, entry (MonthTodayColor), group (Colors)
 #: eventviews.kcfg:490
-#, fuzzy, kde-format
-#| msgid "Month view today background color"
+#, kde-format
 msgid "Month View today background color"
 msgstr "Šodienas fona krāsa mēneša skatā"
 
 #. i18n: ectx: tooltip, entry (MonthTodayColor), group (Colors)
 #: eventviews.kcfg:491
-#, fuzzy, kde-format
-#| msgid "Set the background color for today's date in month view"
+#, kde-format
 msgid "Set the background color for today's date in Month View"
-msgstr "Norādiet šodienas fona krāsu mēneša skatā"
+msgstr "Iestatīt šodienas datuma fona krāsu mēneša skatā"
 
 #. i18n: ectx: whatsthis, entry (MonthTodayColor), group (Colors)
 #: eventviews.kcfg:492
@@ -2018,162 +1914,135 @@ msgstr "Atlasiet krāsu, kādā iekrāsot šodienu mēneša skatā."
 
 #. i18n: ectx: label, entry, group (Colors)
 #: eventviews.kcfg:496
-#, fuzzy, kde-format
-#| msgid "Month view background color"
+#, kde-format
 msgid "Month View holiday color"
-msgstr "Mēneša skata fona krāsa"
+msgstr "Mēneša skata svētku dienu krāsa"
 
 #. i18n: ectx: tooltip, entry, group (Colors)
 #: eventviews.kcfg:497
-#, fuzzy, kde-format
-#| msgid "Set the background color for today's date in month view"
+#, kde-format
 msgid "Set the color for holidays in Month View"
-msgstr "Norādiet šodienas fona krāsu mēneša skatā"
+msgstr "Iestatīt svētku dienu krāsu mēneša skatā"
 
 #. i18n: ectx: whatsthis, entry, group (Colors)
 #: eventviews.kcfg:498
-#, fuzzy, kde-format
-#| msgid ""
-#| "Select the holiday color here. The holiday color will be used for the "
-#| "holiday name in the month view and the holiday number in the date "
-#| "navigator."
+#, kde-format
 msgid ""
 "In Month View, select the color for holidays. This color will be used for "
 "the holiday backgrounds in the Month View and the holiday dates in the Date "
 "Navigator."
 msgstr ""
-"Te varat norādīt brīvdienu krāsu. Brīvdienu krāsu izmantos brīvdienu "
-"nosaukumam mēneša skatā un brīvdienas skaitlim datumu navigatorā."
+"Mēneša skatā atlasiet svētku dienu krāsu. Šo krāsu izmantos svētku dienu "
+"fonam mēneša skatā un svētku dienu datumiem datumu navigatorā."
 
 #. i18n: ectx: label, entry, group (Fonts)
 #: eventviews.kcfg:510 viewerapp/settings.kcfg:221
 #, kde-format
 msgid "Time bar"
-msgstr "Laika josla"
+msgstr "Laika skala"
 
 #. i18n: ectx: tooltip, entry, group (Fonts)
 #: eventviews.kcfg:511
 #, kde-format
 msgid "Set the Agenda View time bar labels font"
-msgstr ""
+msgstr "Iestatīt dienaskārtības skata laika skalas etiķešu fontu"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
 #: eventviews.kcfg:512
-#, fuzzy, kde-format
-#| msgid ""
-#| "Press this button to configure the time bar font. The time bar is the "
-#| "widget that shows the hours in the agenda view. This button will open the "
-#| "\"Select Font\" dialog, allowing you to choose the hour font for the time "
-#| "bar."
+#, kde-format
 msgid ""
 "Press this button to configure the time bar font. The time bar is the widget "
 "that shows the hours in the Agenda View. This button will open the \"Select "
 "Font\" dialog, allowing you to choose the hour font for the time bar."
 msgstr ""
-"Spiediet šo pogu, lai konfigurētu laika joslas priekšu. Laika josla ir "
-"logdaļa, kas dienaskārtības skatā rāda stundas. Šī poga atvērs fonta "
-"atlasīšanas lodziņu un ļaus izvēlēties laika joslas fonta stundu."
+"Spiediet šo pogu, lai konfigurētu laika skalas fontu. Laika skala ir "
+"logrīks, kas dienaskārtības skatā rāda stundas. Šī poga atvērs dialoglodziņu "
+"„Atlasīt fontu“, kurā varēsiet izvēlēties laika skalas stundu fontu."
 
 #. i18n: ectx: label, entry, group (Fonts)
 #: eventviews.kcfg:515
-#, fuzzy, kde-format
-#| msgid "Month view"
+#, kde-format
 msgid "Month View"
 msgstr "Mēneša skats"
 
 #. i18n: ectx: tooltip, entry, group (Fonts)
 #: eventviews.kcfg:516
-#, fuzzy, kde-format
-#| msgid "Show icons in month view items"
+#, kde-format
 msgid "Set the font for Month View items"
-msgstr "Rādīt ikonas mēneša skata vienumos"
+msgstr "Iestatīt mēneša skata vienumu fontu"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
 #: eventviews.kcfg:517
-#, fuzzy, kde-format
-#| msgid ""
-#| "Press this button to configure the month view font. This button will open "
-#| "the \"Select Font\" dialog, allowing you to choose the font for the items "
-#| "in the month view."
+#, kde-format
 msgid ""
 "Press this button to configure the Month View font. This button will open "
 "the \"Select Font\" dialog, allowing you to choose the font for the items in "
 "the Month View."
 msgstr ""
-"Spiediet šo pogu, lai konfigurētu mēneša skata fontu. Šī poga atvērs fontu "
-"atlases lodziņu, kurā varēsiet izvēlēties mēneša skata vienumu fontu."
+"Spiediet šo pogu, lai konfigurētu mēneša skata fontu. Šī poga atvērs "
+"dialoglodziņu „Atlasīt fontu“, kurā varēsiet izvēlēties mēneša skata vienumu "
+"fontu."
 
 #. i18n: ectx: label, entry, group (Fonts)
 #: eventviews.kcfg:520
-#, fuzzy, kde-format
-#| msgid "Agenda view"
+#, kde-format
 msgid "Agenda View"
 msgstr "Dienaskārtības skats"
 
 #. i18n: ectx: tooltip, entry, group (Fonts)
 #: eventviews.kcfg:521
-#, fuzzy, kde-format
-#| msgid "Show icons in agenda view items"
+#, kde-format
 msgid "Set the font for Agenda View items"
-msgstr "Rādīt ikonas dienaskārtības skata vienumos"
+msgstr "Iestatīt dienaskārtības skata vienumu fontu"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
 #: eventviews.kcfg:522
-#, fuzzy, kde-format
-#| msgid ""
-#| "Press this button to configure the agenda view font. This button will "
-#| "open the \"Select Font\" dialog, allowing you to choose the font for the "
-#| "events in the agenda view."
+#, kde-format
 msgid ""
 "Press this button to configure the Agenda View font. This button will open "
 "the \"Select Font\" dialog, allowing you to choose the font for the events "
 "in the Agenda View."
 msgstr ""
 "Spiediet šo pogu, lai konfigurētu dienaskārtības skata fontu. Šī poga atvērs "
-"fontu atlases lodziņu, kurā varēsiet izvēlēties dienaskārtības skata vienumu "
-"fontu."
+"dialoglodziņu „Atlasīt fontu“, kurā varēsiet izvēlēties dienaskārtības skata "
+"notikumu fontu."
 
 #. i18n: ectx: label, entry, group (Fonts)
 #: eventviews.kcfg:525
-#, fuzzy, kde-format
-#| msgid "Show current-time (Marcus Bains) line"
+#, kde-format
 msgid "Current-time (Marcus Bains) line"
-msgstr "Parādīt pašreizējā laika (Markusa Beinsa) rindiņu"
+msgstr "Pašreizējā laika (Markusa Beinsa) līnija"
 
 #. i18n: ectx: tooltip, entry, group (Fonts)
 #: eventviews.kcfg:526
-#, fuzzy, kde-format
-#| msgid "Show seconds on the current-time (Marcus Bains) line"
+#, kde-format
 msgid "Set the font for the current-time (Marcus Bains) line in Agenda View"
-msgstr "Pašreizējā laika (Markusa Beina) rindiņā rādīt sekundes"
+msgstr ""
+"Iestatīt pašreizējā laika (Markusa Beinsa) līnijas fontu dienaskārtības skatā"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
 #: eventviews.kcfg:527
-#, fuzzy, kde-format
-#| msgid ""
-#| "Press this button to configure the current-time line font. This button "
-#| "will open the \"Select Font\" dialog, allowing you to choose the font for "
-#| "the current-time line in the agenda view."
+#, kde-format
 msgid ""
 "Press this button to configure the current-time (Marcus Bains) line font. "
 "This button will open the \"Select Font\" dialog, allowing you to choose the "
 "font for the current-time line in the Agenda View."
 msgstr ""
-"Spiediet šo pogu, lai konfigurētu pašreizējā laika rindiņas fontu. Šī poga "
-"atvērs fontu atlases lodziņu, kurā varēsiet izvēlēties pašreizējā laika "
-"rindiņas vienumu fontu."
+"Spiediet šo pogu, lai konfigurētu pašreizējā laika (Markusa Beinsa) līnijas "
+"fontu. Šī poga atvērs dialoglodziņu „Atlasīt fontu“, kurā varēsiet "
+"izvēlēties pašreizējā laika līnijas fontu dienaskārtības skatā."
 
 #. i18n: ectx: label, entry (DefaultTodoAttachMethod), group (Hidden Options)
 #: eventviews.kcfg:546
 #, kde-format
 msgid "Default todo attachment method"
-msgstr "Noklusējuma uzdevumu pievienošanas metode"
+msgstr "Noklusējuma uzdevumu pielikuma metode"
 
 #. i18n: ectx: whatsthis, entry (DefaultTodoAttachMethod), group (Hidden Options)
 #: eventviews.kcfg:547
 #, kde-format
 msgid "The default way of attaching dropped emails to a task"
-msgstr "Noklusējuma veids nomesto e-pastu pievienošanai uzdevumam"
+msgstr "Noklusējuma veids, kā uzdevumam pievienot nomestas e-pasta vēstules"
 
 #. i18n: ectx: label, entry (DefaultTodoAttachMethod), group (Hidden Options)
 #: eventviews.kcfg:550
@@ -2203,13 +2072,13 @@ msgstr "&Rediģēt"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit this journal entry"
-msgstr "Rediģēt žurnāla ierakstu"
+msgstr "Rediģēt šo dienasgrāmatas ierakstu"
 
 #: journal/journalframe.cpp:156
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Opens an editor dialog for this journal entry"
-msgstr "Atver redaktora lodziņu šim žurnāla ierakstam"
+msgstr "Atver šī dienasgrāmatas ieraksta redaktora dialoglodziņu"
 
 #: journal/journalframe.cpp:162
 #, kde-format
@@ -2221,13 +2090,13 @@ msgstr "&Dzēst"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Delete this journal entry"
-msgstr "Dzēst žurnāla ierakstu"
+msgstr "Dzēst šo dienasgrāmatas ierakstu"
 
 #: journal/journalframe.cpp:166
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Delete this journal entry"
-msgstr "Dzēst šo žurnāla ierakstu"
+msgstr "Dzēst šo dienasgrāmatas ierakstu"
 
 #: journal/journalframe.cpp:171
 #, kde-format
@@ -2239,31 +2108,31 @@ msgstr "D&rukāt"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Print this journal entry"
-msgstr "Drukāt šo žurnāla ierakstu"
+msgstr "Drukāt šo dienasgrāmatas ierakstu"
 
 #: journal/journalframe.cpp:176
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Opens a print dialog for this journal entry"
-msgstr "Atver drukāšanas lodziņu šim žurnāla ierakstam"
+msgstr "Atver šī dienasgrāmatas ieraksta drukāšanas dialoglodziņu"
 
 #: journal/journalframe.cpp:181
 #, kde-format
 msgctxt "@action: button"
 msgid "Print preview"
-msgstr "Drukas priekšiestatījums"
+msgstr "Drukas priekšskatījums"
 
 #: journal/journalframe.cpp:185
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Print preview this journal entry"
-msgstr "Drukas priekšstatījums šim žurnāla ierakstam"
+msgstr "Šī dienasgrāmatas ieraksta drukas priekšskatījums"
 
 #: journal/journalframe.cpp:186
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Opens a print preview of this journal entry"
-msgstr "Atver žurnāla ieraksta drukas priekšskatījumu"
+msgstr "Atver šī dienasgrāmatas ieraksta drukas priekšskatījumu"
 
 #: list/listview.cpp:60
 #, kde-format
@@ -2318,7 +2187,7 @@ msgstr[2] "%1 gadu"
 #, kde-format
 msgctxt "@info/plain"
 msgid "Move occurrence(s)"
-msgstr "Pārvietošanas gadījums(-i)"
+msgstr "Pārvietot gadījumu(-us)"
 
 #: month/monthscene.cpp:202
 #, kde-format
@@ -2336,13 +2205,13 @@ msgstr "%2. %1"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Display calendar in a normal size"
-msgstr "Parādīt kalendāru normālā izmērā"
+msgstr "Parādīt kalendāru parastā izmērā"
 
 #: month/monthview.cpp:208 month/monthview.cpp:482
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Display calendar in a full window"
-msgstr "Parādīt kalendāru pilnekrāna režīmā"
+msgstr "Parādīt kalendāru visā logā"
 
 #: month/monthview.cpp:210
 #, kde-format
@@ -2351,9 +2220,8 @@ msgid ""
 "Click this button and the month view will be enlarged to fill the maximum "
 "available window space / or shrunk back to its normal size."
 msgstr ""
-"Klikšķinot uz šīs pogas, lai mēneša skatu palielinātu un tas aizpildītu "
-"maksimālo pieejamo loga vietu / vai samazinātos atpakaļ līdz normālajam "
-"izmēram."
+"Noklikšķiniet uz šīs pogas, lai mēneša skatu palielinātu līdz maksimālajam "
+"pieejamajam loga laukumam vai samazinātu atpakaļ līdz parastajam izmēram."
 
 #: month/monthview.cpp:217
 #, kde-format
@@ -2366,7 +2234,7 @@ msgstr "Iet atpakaļ vienu mēnesi"
 msgctxt "@info:whatsthis"
 msgid ""
 "Click this button and the view will be scrolled back in time by 1 month."
-msgstr "Spiediet šo pogu, lai sarakstā paietu atpakaļ par vienu mēnesi."
+msgstr "Spiediet šo pogu, lai skatu ritinātu atpakaļ laikā par vienu mēnesi."
 
 #: month/monthview.cpp:224
 #, kde-format
@@ -2378,7 +2246,7 @@ msgstr "Iet atpakaļ vienu nedēļu"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Click this button and the view will be scrolled back in time by 1 week."
-msgstr "Spiediet šo pogu, lai sarakstā paietu atpakaļ par vienu nedēļu."
+msgstr "Spiediet šo pogu, lai skatu ritinātu atpakaļ laikā par vienu nedēļu."
 
 #: month/monthview.cpp:231
 #, kde-format
@@ -2391,7 +2259,8 @@ msgstr "Iet uz priekšu vienu nedēļu"
 msgctxt "@info:whatsthis"
 msgid ""
 "Click this button and the view will be scrolled forward in time by 1 week."
-msgstr "Spiediet šo pogu, lai sarakstā paietu uz priekšu par vienu nedēļu."
+msgstr ""
+"Spiediet šo pogu, lai skatu ritinātu uz priekšu laikā par vienu nedēļu."
 
 #: month/monthview.cpp:238
 #, kde-format
@@ -2404,7 +2273,8 @@ msgstr "Iet uz priekšu vienu mēnesi"
 msgctxt "@info:whatsthis"
 msgid ""
 "Click this button and the view will be scrolled forward in time by 1 month."
-msgstr "Spiediet šo pogu, lai sarakstā paietu uz priekšu par vienu mēnesi."
+msgstr ""
+"Spiediet šo pogu, lai skatu ritinātu uz priekšu laikā par vienu mēnesi."
 
 #: multiagenda/multiagendaview.cpp:98
 #, kde-format
@@ -2427,7 +2297,7 @@ msgstr "Kalendārs"
 #, kde-format
 msgctxt "@action:inmenu Unspecified priority"
 msgid "unspecified"
-msgstr "nav precizēts"
+msgstr "nav norādīta"
 
 #: todo/tododelegates.cpp:149 todo/todoview.cpp:478
 #, kde-format
@@ -2487,13 +2357,13 @@ msgstr "9 (zemākā)"
 #, kde-format
 msgctxt "@info"
 msgid "Cannot move to-do to itself or a child of itself."
-msgstr "Nevar sevī ievietot uzdevumu vai tā pakārtotu vienumu."
+msgstr "Nevar pārvietot uzdevumu pašā sevī vai tā pakārtotajā uzdevumā."
 
 #: todo/todoview.cpp:250
 #, kde-format
 msgctxt "@title:window"
 msgid "Drop To-do"
-msgstr "Nometiet uzdevumu"
+msgstr "Nomest uzdevumu"
 
 #: todo/todoview.cpp:321
 #, kde-format
@@ -2510,10 +2380,10 @@ msgid ""
 "or recurrence. Edit the newly created if you want to add more properties.</"
 "note></para>"
 msgstr ""
-"Ierakstiet jaunā uzdevuma kopsavilkumu.<para><note>Jaunais uzdevums būs bez "
-"termiņa, kas nozīmē, ka programma nenorādīs tā sākuma un beigu laiku, kā arī "
-"par to neatgādinās. Tāpat arī šāds uzdevums nevar atkārtoties. Rediģējiet "
-"izveidoto uzdevumu, ja vēlaties pievienot vairāk īpašību.</note></para>"
+"Ievadiet jaunā uzdevuma kopsavilkumu.<para><note>Jaunajam uzdevumam nebūs "
+"termiņa — tam nebūs ne sākuma, ne beigu laika, ne atgādinājuma, ne "
+"atkārtošanās. Ja vēlaties pievienot vairāk īpašību, rediģējiet izveidoto "
+"uzdevumu.</note></para>"
 
 #: todo/todoview.cpp:334
 #, kde-format
@@ -2543,9 +2413,8 @@ msgid ""
 "Checking this button will cause the to-dos to be displayed either as a flat "
 "list or a hierarchical tree where the parental relationships are removed."
 msgstr ""
-"Atzīmējiet šo opciju, lai uzdevumus parādītu vienkāršā sarakstā vai "
-"hierarhiskā koka skatā, kurā ir neparādās vecākobjektu un bērnobjektu "
-"attiecības."
+"Atzīmējiet šo opciju, lai uzdevumus rādītu vai nu vienkāršā sarakstā, kurā "
+"vecāk- un bērnobjektu attiecības ir noņemtas, vai hierarhiskā kokā."
 
 #: todo/todoview.cpp:383
 #, kde-format
@@ -2575,7 +2444,7 @@ msgstr "Dr&ukāt…"
 #, kde-format
 msgctxt "@action:inmenu print preview the to-do"
 msgid "Print Previe&w…"
-msgstr "Drukas &priekšskatījms…"
+msgstr "Drukas &priekšskatījums…"
 
 #: todo/todoview.cpp:416
 #, kde-format
@@ -2605,7 +2474,7 @@ msgstr "Padarīt visus apakšuzdevumus &neatkarīgus"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Create Event from To-do"
-msgstr "Izveidot notikumu un uzdevuma"
+msgstr "Izveidot notikumu no uzdevuma"
 
 #: todo/todoview.cpp:445
 #, kde-format
@@ -2641,7 +2510,7 @@ msgstr "Dzēs&t pabeigtos"
 #, kde-format
 msgctxt "@action:inmenu unspecified priority"
 msgid "unspecified"
-msgstr "nav precizēts"
+msgstr "nav norādīta"
 
 #: todo/todoview.cpp:479
 #, kde-format
@@ -2680,20 +2549,16 @@ msgid "8"
 msgstr "8"
 
 #: todo/todoview.cpp:844
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu enable or disable reminder"
-#| msgid "&Toggle Reminder"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Toggle Reminder Off"
-msgstr "&Pārslēgt atgādinājumu"
+msgstr "&Izslēgt atgādinājumu"
 
 #: todo/todoview.cpp:845
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu enable or disable reminder"
-#| msgid "&Toggle Reminder"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Toggle Reminder On"
-msgstr "&Pārslēgt atgādinājumu"
+msgstr "&Ieslēgt atgādinājumu"
 
 #: todo/todoview.cpp:1183
 #, kde-format
@@ -2722,13 +2587,13 @@ msgstr "Pārslēgties uz vienkārša saraksta skatu"
 #: todo/todoviewquickaddline.cpp:17
 #, kde-format
 msgid "Enter a summary to create a new to-do"
-msgstr "Ierakstiet jaunā uzdevuma kopsavilkumu"
+msgstr "Ierakstiet kopsavilkumu, lai izveidotu jaunu uzdevumu"
 
 #: todo/todoviewquicksearch.cpp:34
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Filter on matching summaries"
-msgstr "Filtrs kopsavilkumiem, kas nesakrīt"
+msgstr "Filtrēt pēc atbilstošiem kopsavilkumiem"
 
 #: todo/todoviewquicksearch.cpp:35
 #, kde-format
@@ -2756,8 +2621,8 @@ msgid ""
 "Use this combobox to filter the to-dos that are shown by a list of selected "
 "tags."
 msgstr ""
-"Izmantojiet šo kombinēto lodziņu, lai filtrētu uzdevumus pēc atlasītas "
-"birkas."
+"Izmantojiet šo kombinēto lodziņu, lai filtrētu uzdevumus pēc atlasītajām "
+"birkām."
 
 #: todo/todoviewquicksearch.cpp:47
 #, kde-format
@@ -2791,7 +2656,7 @@ msgstr "Atlasīt prioritāti"
 #, kde-format
 msgctxt "@action:inmenu priority is unspecified"
 msgid "unspecified"
-msgstr "nav precizēta"
+msgstr "nav norādīta"
 
 #: todo/todoviewquicksearch.cpp:94
 #, kde-format
@@ -2821,7 +2686,7 @@ msgstr "%1"
 #, kde-format
 msgctxt "priority is unspecified"
 msgid "unspecified"
-msgstr "nav precizēta"
+msgstr "nav norādīta"
 
 #: todo/todoviewsortfilterproxymodel.cpp:158
 #: todo/todoviewsortfilterproxymodel.cpp:160
@@ -2852,7 +2717,7 @@ msgstr "%1 (zemākā)"
 #: todo/todoviewview.cpp:49
 #, kde-format
 msgid "View Columns"
-msgstr "Skatīt kolonnas"
+msgstr "Skata kolonnas"
 
 #: viewerapp/main.cpp:19
 #, kde-format
@@ -2886,7 +2751,7 @@ msgstr "Kevin Krammer"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Optional list of view names to instantiate"
-msgstr "Izvēles saraksts ar parādāmajiem skata vārdiem"
+msgstr "Neobligāts instancējamo skatu nosaukumu saraksts"
 
 #. i18n: ectx: property (windowTitle), widget (QMainWindow, MainWindow)
 #: viewerapp/mainwindow.ui:14
@@ -2917,7 +2782,7 @@ msgstr "Dienaskārtība"
 #: viewerapp/mainwindow.ui:91
 #, kde-format
 msgid "MultiAgenda"
-msgstr "Vairāku dienaskārtību"
+msgstr "Vairākas dienaskārtības"
 
 #. i18n: ectx: property (text), widget (QStatusBar, statusbar)
 #: viewerapp/mainwindow.ui:96
@@ -2929,7 +2794,7 @@ msgstr "Mēnesis"
 #: viewerapp/mainwindow.ui:101
 #, kde-format
 msgid "Timeline"
-msgstr "Laika josla"
+msgstr "Laika līnija"
 
 #. i18n: ectx: label, entry (EnableAgendaItemIcons), group (Agenda View)
 #: viewerapp/settings.kcfg:25
@@ -2944,14 +2809,14 @@ msgid ""
 "Check this box to display icons (alarm, recursion, etc.) in agenda view "
 "items."
 msgstr ""
-"Atzīmējiet šo lauciņu, lai parādītu ikonas (zvans, atkārtošanās u.c.) "
+"Atzīmējiet šo lauciņu, lai parādītu ikonas (signāls, atkārtošanās u.c.) "
 "dienaskārtības skata vienumos."
 
 #. i18n: ectx: tooltip, entry (EnableAgendaItemIcons), group (Agenda View)
 #: viewerapp/settings.kcfg:27
 #, kde-format
 msgid "Display icons in agenda view items"
-msgstr "Parādīt ikonas pie dienaskārtības skata vienumiem"
+msgstr "Rādīt ikonas dienaskārtības skata vienumos"
 
 #. i18n: ectx: whatsthis, entry (ShowTodosAgendaView), group (Agenda View)
 #: viewerapp/settings.kcfg:32
@@ -2963,20 +2828,20 @@ msgstr "Atzīmējiet šo lauciņu, lai dienaskārtības skatā parādītu uzdevu
 #: viewerapp/settings.kcfg:33
 #, kde-format
 msgid "Display to-dos in the agenda view"
-msgstr "Dienaskārtības skatā parāda uzdevumus"
+msgstr "Rādīt uzdevumus dienaskārtības skatā"
 
 #. i18n: ectx: label, entry (MarcusBainsShowSeconds), group (Agenda View)
 #: viewerapp/settings.kcfg:43
 #, kde-format
 msgid "Show seconds on the current-time (Marcus Bains) line"
-msgstr "Pašreizējā laika (Markusa Beina) rindiņā rādīt sekundes"
+msgstr "Pašreizējā laika (Markusa Beinsa) līnijā rādīt sekundes"
 
 #. i18n: ectx: whatsthis, entry (MarcusBainsShowSeconds), group (Agenda View)
 #: viewerapp/settings.kcfg:44
 #, kde-format
 msgid "Check this box if you want to show seconds on the current-time line."
 msgstr ""
-"Atzīmējiet šo lauciņu, ja vēlaties pašreizējā laika rindiņā rādīt sekundes."
+"Atzīmējiet šo lauciņu, ja vēlaties pašreizējā laika līnijā rādīt sekundes."
 
 #. i18n: ectx: tooltip, entry (MarcusBainsShowSeconds), group (Agenda View)
 #: viewerapp/settings.kcfg:45
@@ -3003,7 +2868,7 @@ msgstr "Krāsu lietojums"
 #: viewerapp/settings.kcfg:58 viewerapp/settings.kcfg:136
 #, kde-format
 msgid "Category inside, calendar outside"
-msgstr "Kategorijas iekšpusē, kalendārs ārpusē"
+msgstr "Kategorija iekšpusē, kalendārs ārpusē"
 
 #. i18n: ectx: whatsthis, entry, group (Agenda View)
 #: viewerapp/settings.kcfg:59
@@ -3026,8 +2891,8 @@ msgid ""
 "Draw agenda items in their category color inside and calendar color for "
 "their border"
 msgstr ""
-"Zīmēt dienaskārtības vienumu kategorijas krāsā, bet kalendāra krāsu izmantot "
-"vienuma apmalei"
+"Zīmēt dienaskārtības vienumu iekšpusi kategorijas krāsā, bet apmali — "
+"kalendāra krāsā"
 
 #. i18n: ectx: label, entry, group (Agenda View)
 #. i18n: ectx: label, entry, group (Month View)
@@ -3045,10 +2910,10 @@ msgid ""
 "border drawn in the color of its category. Please use the Colors and Fonts "
 "configuration page for setting these colors."
 msgstr ""
-"Atlasiet „Kalendārs iekšpusē, kategorija ārpusē“ opciju, ja vēlaties "
-"kalendāra vienumus zīmēt atbilstošajā kalendāra krāsā, bet vienumu apmales "
-"to kategorijas krāsā Izmantojiet krāsu un fontu konfigurācijas lapu, lai "
-"iestatītu šīs krāsas."
+"Atlasiet opciju „Kalendārs iekšpusē, kategorija ārpusē“, ja vēlaties "
+"kalendāra vienumus zīmēt ar tiem saistītā kalendāra krāsā, bet vienuma "
+"apmali — tā kategorijas krāsā. Izmantojiet krāsu un fontu konfigurācijas "
+"lapu, lai iestatītu šīs krāsas."
 
 #. i18n: ectx: tooltip, entry, group (Agenda View)
 #: viewerapp/settings.kcfg:65
@@ -3057,8 +2922,8 @@ msgid ""
 "Draw agenda items in their calendar color inside and category color for "
 "their border"
 msgstr ""
-"Zīmēt dienaskārtības vienumu iekšpuses kalendāra krāsā, bet kalendāra krāsu "
-"izmantot vienuma apmalei"
+"Zīmēt dienaskārtības vienumu iekšpusi kalendāra krāsā, bet apmali — "
+"kategorijas krāsā"
 
 #. i18n: ectx: label, entry, group (Agenda View)
 #. i18n: ectx: label, entry, group (Month View)
@@ -3075,9 +2940,9 @@ msgid ""
 "(both inside and border) in the color of their associated category. Please "
 "use the Colors and Fonts configuration page for setting these colors."
 msgstr ""
-"Atlasiet „Tikai kategorija“ opciju, ja vēlaties zīmēt kalendāra vienumus "
-"(gan gan iekšpusi, gan apmali) ar to saistītās kategorijas krāsā. "
-"Izmantojiet krāsu un fontu konfigurācijas lapu, lai iestatītu šīs krāsas."
+"Atlasiet opciju „Tikai kategorija“, ja vēlaties kalendāra vienumus (gan "
+"iekšpusi, gan apmali) zīmēt ar tiem saistītās kategorijas krāsā. Izmantojiet "
+"krāsu un fontu konfigurācijas lapu, lai iestatītu šīs krāsas."
 
 #. i18n: ectx: tooltip, entry, group (Agenda View)
 #: viewerapp/settings.kcfg:70
@@ -3135,14 +3000,14 @@ msgstr "Rādīt ikonas mēneša skata vienumos"
 msgid ""
 "Check this box to display icons (alarm, recursion, etc.) in month view items."
 msgstr ""
-"Atzīmējiet šo lauciņu, lai parādītu ikonas (zvans, atkārtošanās u.c.) mēneša "
-"skata vienumos."
+"Atzīmējiet šo lauciņu, lai parādītu ikonas (signāls, atkārtošanās u.c.) "
+"mēneša skata vienumos."
 
 #. i18n: ectx: tooltip, entry (EnableMonthItemIcons), group (Month View)
 #: viewerapp/settings.kcfg:112
 #, kde-format
 msgid "Display icons in month view items"
-msgstr "Rādīt ikonas mēneša skatu vienumos"
+msgstr "Rādīt ikonas mēneša skata vienumos"
 
 #. i18n: ectx: whatsthis, entry (ShowTodosMonthView), group (Month View)
 #: viewerapp/settings.kcfg:117
@@ -3160,19 +3025,20 @@ msgstr "Mēneša skatā parādīt uzdevumus"
 #: viewerapp/settings.kcfg:123
 #, kde-format
 msgid "Check this box to display journals in the month view."
-msgstr "Atzīmējiet šo lauciņu, lai mēneša skatā parādītu žurnālus."
+msgstr ""
+"Atzīmējiet šo lauciņu, lai mēneša skatā rādītu dienasgrāmatas ierakstus."
 
 #. i18n: ectx: tooltip, entry (ShowJournalsMonthView), group (Month View)
 #: viewerapp/settings.kcfg:124
 #, kde-format
 msgid "Display journals in the month view"
-msgstr "Mēneša skatā rādīt žurnālus"
+msgstr "Rādīt dienasgrāmatas ierakstus mēneša skatā"
 
 #. i18n: ectx: label, entry, group (Month View)
 #: viewerapp/settings.kcfg:128
 #, kde-format
 msgid "Month view uses full window"
-msgstr "Mēneša skats izmanto pilnu logu"
+msgstr "Mēneša skats izmanto visu logu"
 
 #. i18n: ectx: whatsthis, entry, group (Month View)
 #: viewerapp/settings.kcfg:129
@@ -3183,10 +3049,10 @@ msgid ""
 "but other widgets, such as the date navigator, the item details and the "
 "calendars list, will not be displayed."
 msgstr ""
-"Atzīmējiet šo lauciņu, lai izmantotu pilnu „KOrganizer“ logu, rādot mēneša "
-"skatu. Ja šis lauciņš ir atzīmēts, jūs iegūsiet vietu mēneša skatam, tomēr "
-"citas logdaļas, piemēram, datumu navigators, vienuma informācija un "
-"kalendāra saraksts būs paslēptas."
+"Atzīmējiet šo lauciņu, lai, rādot mēneša skatu, izmantotu visu „KOrganizer“ "
+"logu. Ja šis lauciņš ir atzīmēts, mēneša skatam iegūsiet vairāk vietas, taču "
+"citi logrīki, piemēram, datumu navigators, vienuma informācija un kalendāru "
+"saraksts, netiks rādīti."
 
 #. i18n: ectx: whatsthis, entry, group (Month View)
 #: viewerapp/settings.kcfg:137
@@ -3209,8 +3075,7 @@ msgid ""
 "Draw month items in their category color inside and calendar color for their "
 "border"
 msgstr ""
-"Zīmēt mēneša vienumu kategorijas krāsā, bet kalendāra krāsu izmantot vienuma "
-"apmalei"
+"Zīmēt mēneša vienumu iekšpusi kategorijas krāsā, bet apmali — kalendāra krāsā"
 
 #. i18n: ectx: whatsthis, entry, group (Month View)
 #: viewerapp/settings.kcfg:142
@@ -3233,8 +3098,7 @@ msgid ""
 "Draw month items in their calendar color inside and category color for their "
 "border"
 msgstr ""
-"Zīmēt mēneša vienumu iekšpuses kalendāra krāsā, bet kategorijas krāsu "
-"izmantot vienuma apmalei"
+"Zīmēt mēneša vienumu iekšpusi kalendāra krāsā, bet apmali — kategorijas krāsā"
 
 #. i18n: ectx: whatsthis, entry, group (Month View)
 #: viewerapp/settings.kcfg:147
@@ -3244,8 +3108,8 @@ msgid ""
 "(both inside and border) in the color of their associated category.  Please "
 "use the Colors and Fonts configuration page for setting these colors."
 msgstr ""
-"Atlasiet „Tikai kategorija“ opciju, ja vēlaties zīmēt kalendāra vienumus "
-"(gan gan iekšpusi, gan apmali) ar to saistītās kategorijas krāsā. "
+"Atlasiet opciju „Tikai kategorija“, ja vēlaties kalendāra vienumus (gan "
+"iekšpusi, gan apmali) zīmēt ar tiem saistītās kategorijas krāsā.  "
 "Izmantojiet krāsu un fontu konfigurācijas lapu, lai iestatītu šīs krāsas."
 
 #. i18n: ectx: tooltip, entry, group (Month View)
@@ -3263,16 +3127,16 @@ msgid ""
 "list view, but other widgets, such as the date navigator, the to-do details "
 "and the calendars list, will not be displayed."
 msgstr ""
-"Atzīmējiet šo lauciņu, lai, rādot uzdevumu saraksta skatu, izmantotu pilnu "
-"„KOrganizer“ logu. Ja ir atzīmēts šis lauciņš, jūs iegūsiet vietu uzdevumu "
-"saraksta skatam, tomēr citas logdaļas, piemēram, datumu navigators, uzdevuma "
-"informācija un kalendāra saraksts, būs paslēptas."
+"Atzīmējiet šo lauciņu, lai, rādot uzdevumu saraksta skatu, izmantotu visu "
+"„KOrganizer“ logu. Ja šis lauciņš ir atzīmēts, uzdevumu saraksta skatam "
+"iegūsiet vairāk vietas, taču citi logrīki, piemēram, datumu navigators, "
+"uzdevuma informācija un kalendāru saraksts, netiks rādīti."
 
 #. i18n: ectx: label, entry, group (Colors)
 #: viewerapp/settings.kcfg:180
 #, kde-format
 msgid "Holiday color"
-msgstr "Brīvdienu krāsa"
+msgstr "Svētku dienu krāsa"
 
 #. i18n: ectx: whatsthis, entry, group (Colors)
 #: viewerapp/settings.kcfg:181
@@ -3281,8 +3145,8 @@ msgid ""
 "Select the holiday color here. The holiday color will be used for the "
 "holiday name in the month view and the holiday number in the date navigator."
 msgstr ""
-"Te varat norādīt brīvdienu krāsu. Brīvdienu krāsu izmantos brīvdienu "
-"nosaukumam mēneša skatā un brīvdienas skaitlim datumu navigatorā."
+"Šeit atlasiet svētku dienu krāsu. To izmantos svētku dienas nosaukumam "
+"mēneša skatā un svētku dienas datumam datumu navigatorā."
 
 #. i18n: ectx: label, entry (AgendaBgColor), group (Colors)
 #: viewerapp/settings.kcfg:185
@@ -3308,7 +3172,7 @@ msgstr "Dienaskārtības skata pašreizējā laika līnijas krāsa"
 msgid "Use this color for the Agenda View current-time (Marcus Bains) line"
 msgstr ""
 "Lietot šo krāsu dienaskārtības skata pašreizējā laika (Markusa Beinsa) "
-"rindiņai"
+"līnijai"
 
 #. i18n: ectx: whatsthis, entry, group (Colors)
 #: viewerapp/settings.kcfg:198
@@ -3350,9 +3214,9 @@ msgid ""
 "that shows the hours in the agenda view. This button will open the \"Select "
 "Font\" dialog, allowing you to choose the hour font for the time bar."
 msgstr ""
-"Spiediet šo pogu, lai konfigurētu laika joslas priekšu. Laika josla ir "
-"logdaļa, kas dienaskārtības skatā rāda stundas. Šī poga atvērs fonta "
-"atlasīšanas lodziņu un ļaus izvēlēties laika joslas fonta stundu."
+"Spiediet šo pogu, lai konfigurētu laika skalas fontu. Laika skala ir "
+"logrīks, kas dienaskārtības skatā rāda stundas. Šī poga atvērs dialoglodziņu "
+"„Atlasīt fontu“, kurā varēsiet izvēlēties laika skalas stundu fontu."
 
 #. i18n: ectx: label, entry, group (Fonts)
 #: viewerapp/settings.kcfg:225
@@ -3393,7 +3257,7 @@ msgstr ""
 #: viewerapp/settings.kcfg:233
 #, kde-format
 msgid "Current-time line"
-msgstr "Pašreizējā laika rindiņa"
+msgstr "Pašreizējā laika līnija"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
 #: viewerapp/settings.kcfg:234
@@ -3403,9 +3267,9 @@ msgid ""
 "open the \"Select Font\" dialog, allowing you to choose the font for the "
 "current-time line in the agenda view."
 msgstr ""
-"Spiediet šo pogu, lai konfigurētu pašreizējā laika rindiņas fontu. Šī poga "
-"atvērs fontu atlases lodziņu, kurā varēsiet izvēlēties pašreizējā laika "
-"rindiņas vienumu fontu."
+"Spiediet šo pogu, lai konfigurētu pašreizējā laika līnijas fontu. Šī poga "
+"atvērs dialoglodziņu „Atlasīt fontu“, kurā varēsiet izvēlēties pašreizējā "
+"laika līnijas fontu dienaskārtības skatā."
 
 #. i18n: ectx: label, entry, group (Group Scheduling)
 #: viewerapp/settings.kcfg:240
@@ -3422,10 +3286,11 @@ msgid ""
 "should check this box if you want to use the groupware functionality (e.g. "
 "Configuring Kontact as a KDE Kolab client)."
 msgstr ""
-"Atzīmējiet lauciņu, lai izveidojot, rediģējot vai dzēšot notikumus "
-"automātiski sūtītu e-pasta vēstules notikuma dalībniekiem. Jums vajadzētu šo "
-"ieslēgt, ja izmantojiet grupprogrammatūras funkcionalitāti (piemēram, "
-"„Kontact“ strādā kā KDE „Kolab“ klients)."
+"Atzīmējiet šo lauciņu, lai, veidojot, atjauninot vai dzēšot notikumus (vai "
+"uzdevumus), kuros iesaistīti citi dalībnieki, automātiski tiktu ģenerētas e-"
+"pasta vēstules. Šis lauciņš jāatzīmē, ja vēlaties izmantot "
+"grupprogrammatūras funkcionalitāti (piemēram, konfigurējot „Kontact“ kā KDE "
+"„Kolab“ klientu)."
 
 #: whatsnext/whatsnextview.cpp:64
 #, kde-format
