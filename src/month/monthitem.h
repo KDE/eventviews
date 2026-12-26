@@ -281,7 +281,7 @@ private:
     bool mSelected = false;
     bool mMoving = false; // during move
     bool mResizing = false; // during resize
-    QDate mOverrideStartDate = QDate();
+    QDate mOverrideStartDate;
     int mOverrideDaySpan = 0;
 
     int mPosition = 0;
