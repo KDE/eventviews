@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: eventviews\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:04+0000\n"
-"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.12.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -360,7 +360,7 @@ msgstr "Vienmēr apstiprināt vienumu dzēšanu"
 msgid "Check this box to display a confirmation dialog when deleting items."
 msgstr ""
 "Atzīmējiet, ja vienumu dzēšanas laikā vēlaties redzēt apstiprināšanas "
-"lodziņu."
+"dialoglodziņu."
 
 #. i18n: ectx: label, entry (Destination), group (Save Settings)
 #: eventviews.kcfg:15
@@ -1910,7 +1910,7 @@ msgstr "Iestatīt šodienas datuma fona krāsu mēneša skatā"
 #: eventviews.kcfg:492
 #, kde-format
 msgid "In Month View, select the background color for today's date."
-msgstr "Atlasiet krāsu, kādā iekrāsot šodienu mēneša skatā."
+msgstr "Izvēlieties krāsu, kādā iekrāsot šodienu mēneša skatā."
 
 #. i18n: ectx: label, entry, group (Colors)
 #: eventviews.kcfg:496
@@ -2729,7 +2729,7 @@ msgstr "Skatīšanas programma"
 #, kde-format
 msgctxt "@info"
 msgid "A test app for embedding calendarviews"
-msgstr "Testa programma kalendāra skatu iegulšanai"
+msgstr "Testa lietotne kalendāra skatu iegulšanai"
 
 #: viewerapp/main.cpp:23
 #, kde-format
@@ -3233,7 +3233,7 @@ msgid ""
 "the month view."
 msgstr ""
 "Spiediet šo pogu, lai konfigurētu mēneša skata fontu. Šī poga atvērs fontu "
-"atlases lodziņu, kurā varēsiet izvēlēties mēneša skata vienumu fontu."
+"atlases dialoglodziņu, kurā varēsiet izvēlēties mēneša skata vienumu fontu."
 
 #. i18n: ectx: label, entry, group (Fonts)
 #: viewerapp/settings.kcfg:229
@@ -3250,8 +3250,8 @@ msgid ""
 "in the agenda view."
 msgstr ""
 "Spiediet šo pogu, lai konfigurētu dienaskārtības skata fontu. Šī poga atvērs "
-"fontu atlases lodziņu, kurā varēsiet izvēlēties dienaskārtības skata vienumu "
-"fontu."
+"fontu atlases dialoglodziņu, kurā varēsiet izvēlēties dienaskārtības skata "
+"vienumu fontu."
 
 #. i18n: ectx: label, entry, group (Fonts)
 #: viewerapp/settings.kcfg:233
