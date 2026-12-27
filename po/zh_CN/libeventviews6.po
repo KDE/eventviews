@@ -861,6 +861,8 @@ msgid ""
 "drawn in the color of its calendar.  Please use the Colors and Fonts "
 "configuration page for setting these colors."
 msgstr ""
+"如果您想要使用相关的标签颜色绘制日历项目，请选择“内置标签，外面日历”选项， 以"
+"日历颜色绘制的项目边框。 请使用颜色和字体配置页面来设置这些颜色。"
 
 #. i18n: ectx: label, entry, group (Agenda View)
 #. i18n: ectx: label, entry, group (Month View)
@@ -887,6 +889,8 @@ msgid ""
 "drawn in the color of its tag.  Please use the Colors and Fonts "
 "configuration page for setting these colors."
 msgstr ""
+"如果您想要使用相关的日历颜色绘制日历项目，请选择“内在日历，外面标签”选项， 用"
+"标签颜色绘制的项目边框。 请使用颜色和字体配置页面来设置这些颜色。"
 
 #. i18n: ectx: label, entry, group (Agenda View)
 #. i18n: ectx: label, entry, group (Month View)
