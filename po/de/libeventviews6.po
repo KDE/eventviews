@@ -18,15 +18,15 @@ msgstr ""
 "Project-Id-Version: libeventviews6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:04+0000\n"
-"PO-Revision-Date: 2026-10-05 21:58+0200\n"
-"Last-Translator: Alois Spitzbart <spitz234@hotmail.com>\n"
+"PO-Revision-Date: 2026-12-26 12:25+0100\n"
+"Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -380,10 +380,9 @@ msgstr "Zum Standard-Kalender hinzufügen"
 
 #. i18n: ectx: tooltip, entry (Destination), group (Save Settings)
 #: eventviews.kcfg:19
-#, fuzzy, kde-format
-#| msgid "Be added to the standard calendar"
+#, kde-format
 msgid "Always save to the default calendar"
-msgstr "Zum Standard-Kalender hinzufügen"
+msgstr "Immer im Standard-Kalender speichern"
 
 #. i18n: ectx: whatsthis, entry (Destination), group (Save Settings)
 #: eventviews.kcfg:20
@@ -869,10 +868,9 @@ msgstr "Aktuelle Zeit (Marcus-Bains-Linie) anzeigen"
 
 #. i18n: ectx: label, entry (MarcusBainsShowSeconds), group (Agenda View)
 #: eventviews.kcfg:156
-#, fuzzy, kde-format
-#| msgid "Show seconds on the current-time (Marcus Bains) line"
+#, kde-format
 msgid "Show seconds and timezone on the current-time (Marcus Bains) line"
-msgstr "Sekunden auf der Marcus-Bains-Linie anzeigen"
+msgstr "Sekunden und Zeitzone auf der Marcus-Bains-Linie anzeigen"
 
 #. i18n: ectx: whatsthis, entry (MarcusBainsShowSeconds), group (Agenda View)
 #: eventviews.kcfg:157
@@ -1603,10 +1601,9 @@ msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridCustomLines), group (Colors)
 #: eventviews.kcfg:373
-#, fuzzy, kde-format
-#| msgid "Use custom &icons:"
+#, kde-format
 msgid "Use custom grid lines"
-msgstr "E&igene Symbole verwenden:"
+msgstr "Benutzerdefinierte Rasterlinien verwenden"
 
 #. i18n: ectx: tooltip, entry (AgendaGridCustomLines), group (Colors)
 #: eventviews.kcfg:374
@@ -1625,10 +1622,9 @@ msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridHourLineColor), group (Colors)
 #: eventviews.kcfg:379
-#, fuzzy, kde-format
-#| msgid "Holiday color"
+#, kde-format
 msgid "Hour line color"
-msgstr "Farbe für Ferien/Feiertage"
+msgstr "Farbe der Stundenlinien"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHourLineColor), group (Colors)
 #: eventviews.kcfg:380
@@ -1638,18 +1634,15 @@ msgstr ""
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHourLineColor), group (Colors)
 #: eventviews.kcfg:381
-#, fuzzy, kde-format
-#| msgid "Select the working hours color for the Agenda View here."
+#, kde-format
 msgid "Select the color of the hour lines in the Agenda View."
-msgstr ""
-"Wählen Sie hier die Farbe für die Arbeitszeiten in der Terminplanansicht aus."
+msgstr "Die Farbe der Stundenlinien in der Terminplanansicht auswählen."
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:385
-#, fuzzy, kde-format
-#| msgid "Print Style"
+#, kde-format
 msgid "Hour line style"
-msgstr "Stil drucken"
+msgstr "Stil der Stundenlinien"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:386
@@ -1667,50 +1660,44 @@ msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:390
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "incidence category: official or unofficial observance of religious/"
-#| "national/cultural/other significance, often accompanied by celebrations "
-#| "or festivities"
-#| msgid "Holiday"
+#, kde-format
 msgctxt "@option draw a solid line at the hour"
 msgid "Solid"
-msgstr "Feiertag"
+msgstr "Durchgehend"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:393
 #, kde-format
 msgctxt "@option draw a dashed line at the hour"
 msgid "Dashed"
-msgstr ""
+msgstr "Gestrichelt"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:396
 #, kde-format
 msgctxt "@option draw a dotted line at the hour"
 msgid "Dotted"
-msgstr ""
+msgstr "Gepunktet"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:399
 #, kde-format
 msgctxt "@option draw a dash-dotted line at the hour"
 msgid "Dash-dotted"
-msgstr ""
+msgstr "Gestrichelt-gepunktet"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: eventviews.kcfg:402
 #, kde-format
 msgctxt "@option do not draw a line at the hour"
 msgid "Hidden"
-msgstr ""
+msgstr "Ausgeblendet"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: eventviews.kcfg:408
-#, fuzzy, kde-format
-#| msgid "Holiday color"
+#, kde-format
 msgid "Half-hour line color"
-msgstr "Farbe für Ferien/Feiertage"
+msgstr "Farbe der Halbstundenlinien"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: eventviews.kcfg:409
@@ -1720,17 +1707,15 @@ msgstr ""
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: eventviews.kcfg:410
-#, fuzzy, kde-format
-#| msgid "Select the working hours color for the Agenda View here."
+#, kde-format
 msgid "Select the color of the half-hour lines in the Agenda View."
-msgstr ""
-"Wählen Sie hier die Farbe für die Arbeitszeiten in der Terminplanansicht aus."
+msgstr "Die Farbe der Halbstundenlinien in der Terminplanansicht auswählen."
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:414
 #, kde-format
 msgid "Half-hour line style"
-msgstr ""
+msgstr "Stil der Halbstundenlinien"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:415
@@ -1748,43 +1733,38 @@ msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:419
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "incidence category: official or unofficial observance of religious/"
-#| "national/cultural/other significance, often accompanied by celebrations "
-#| "or festivities"
-#| msgid "Holiday"
+#, kde-format
 msgctxt "@option draw a solid line at the half-hour"
 msgid "Solid"
-msgstr "Feiertag"
+msgstr "Durchgehend"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:422
 #, kde-format
 msgctxt "@option draw a dashed line at the half-hour"
 msgid "Dashed"
-msgstr ""
+msgstr "Gestrichelt"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:425
 #, kde-format
 msgctxt "@option draw a dotted line at the half-hour"
 msgid "Dotted"
-msgstr ""
+msgstr "Gepunktet"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:428
 #, kde-format
 msgctxt "@option draw a dash-dotted line at the half-hour"
 msgid "Dash-dotted"
-msgstr ""
+msgstr "Gestrichelt-gepunktet"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: eventviews.kcfg:431
 #, kde-format
 msgctxt "@option do not draw a line at the half-hour"
 msgid "Hidden"
-msgstr ""
+msgstr "Ausgeblendet"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineColor), group (Colors)
 #: eventviews.kcfg:437
@@ -1831,50 +1811,44 @@ msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:448
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "incidence category: official or unofficial observance of religious/"
-#| "national/cultural/other significance, often accompanied by celebrations "
-#| "or festivities"
-#| msgid "Holiday"
+#, kde-format
 msgctxt "@option draw a solid vertical day line"
 msgid "Solid"
-msgstr "Feiertag"
+msgstr "Durchgehend"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:451
 #, kde-format
 msgctxt "@option draw a dashed vertical day line"
 msgid "Dashed"
-msgstr ""
+msgstr "Gestrichelt"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:454
 #, kde-format
 msgctxt "@option draw a dotted vertical day line"
 msgid "Dotted"
-msgstr ""
+msgstr "Gepunktet"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:457
 #, kde-format
 msgctxt "@option draw a dash-dotted vertical day line"
 msgid "Dash-dotted"
-msgstr ""
+msgstr "Gestrichelt-gepunktet"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: eventviews.kcfg:460
 #, kde-format
 msgctxt "@option do not draw a solid vertical day line"
 msgid "Hidden"
-msgstr ""
+msgstr "Ausgeblendet"
 
 #. i18n: ectx: label, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: eventviews.kcfg:466
-#, fuzzy, kde-format
-#| msgid "Working hours color"
+#, kde-format
 msgid "Working hours line color"
-msgstr "Farbe für Arbeitsstunden"
+msgstr "Linienfarbe für Arbeitsstunden"
 
 #. i18n: ectx: tooltip, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: eventviews.kcfg:467
@@ -1941,10 +1915,9 @@ msgstr "Farbe für überfällige Aufgaben"
 
 #. i18n: ectx: tooltip, entry (TodoOverdueColor), group (Colors)
 #: eventviews.kcfg:485
-#, fuzzy, kde-format
-#| msgid "Select the to-do overdue color here."
+#, kde-format
 msgid "Set the color for overdue to-dos"
-msgstr "Wählen Sie hier die Farbe für überfällige Aufgaben aus."
+msgstr "Die Farbe für überfällige Aufgaben festlegen"
 
 #. i18n: ectx: whatsthis, entry (TodoOverdueColor), group (Colors)
 #: eventviews.kcfg:486 viewerapp/settings.kcfg:208
@@ -1972,17 +1945,15 @@ msgstr "Wählen Sie die Hintergrundfarbe für „Heute“ in der Monatsansicht a
 
 #. i18n: ectx: label, entry, group (Colors)
 #: eventviews.kcfg:496
-#, fuzzy, kde-format
-#| msgid "Month view background color"
+#, kde-format
 msgid "Month View holiday color"
-msgstr "Hintergrundfarbe für Monatsansicht"
+msgstr "Farbe für Feiertage in der Monatsansicht"
 
 #. i18n: ectx: tooltip, entry, group (Colors)
 #: eventviews.kcfg:497
-#, fuzzy, kde-format
-#| msgid "Set the background color for today's date in month view"
+#, kde-format
 msgid "Set the color for holidays in Month View"
-msgstr "Legen Sie die Hintergrundfarbe für „Heute“ in der Monatsansicht fest."
+msgstr "Die Farbe für Feiertage in der Monatsansicht festlegen"
 
 #. i18n: ectx: whatsthis, entry, group (Colors)
 #: eventviews.kcfg:498
@@ -2033,10 +2004,9 @@ msgstr "Monatsansicht"
 
 #. i18n: ectx: tooltip, entry, group (Fonts)
 #: eventviews.kcfg:516
-#, fuzzy, kde-format
-#| msgid "Show icons in month view items"
+#, kde-format
 msgid "Set the font for Month View items"
-msgstr "Ereignis-Symbole in Monatsansicht-Einträgen anzeigen"
+msgstr "Schriftart für Monatsansicht-Elemente festlegen"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
 #: eventviews.kcfg:517
@@ -2058,10 +2028,9 @@ msgstr "Terminplanansicht"
 
 #. i18n: ectx: tooltip, entry, group (Fonts)
 #: eventviews.kcfg:521
-#, fuzzy, kde-format
-#| msgid "Show icons in agenda view items"
+#, kde-format
 msgid "Set the font for Agenda View items"
-msgstr "Ereignis-Symbole in Terminplanansicht anzeigen"
+msgstr "Schriftart für Terminplanansicht-Elemente festlegen"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
 #: eventviews.kcfg:522
@@ -2084,27 +2053,24 @@ msgstr "Aktuelle Zeit (Marcus-Bains-Linie)"
 
 #. i18n: ectx: tooltip, entry, group (Fonts)
 #: eventviews.kcfg:526
-#, fuzzy, kde-format
-#| msgid "Show seconds on the current-time (Marcus Bains) line"
+#, kde-format
 msgid "Set the font for the current-time (Marcus Bains) line in Agenda View"
-msgstr "Sekunden auf der Marcus-Bains-Linie anzeigen"
+msgstr ""
+"Schriftart für die aktuelle Zeit (Marcus-Bains-Linie) in der "
+"Terminplanansicht festlegen"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
 #: eventviews.kcfg:527
-#, fuzzy, kde-format
-#| msgid ""
-#| "Press this button to configure the current-time line font. This button "
-#| "will open the \"Select Font\" dialog, allowing you to choose the font for "
-#| "the current-time line in the agenda view."
+#, kde-format
 msgid ""
 "Press this button to configure the current-time (Marcus Bains) line font. "
 "This button will open the \"Select Font\" dialog, allowing you to choose the "
 "font for the current-time line in the Agenda View."
 msgstr ""
 "Drücken Sie diesen Knopf, um die Schriftart für die Anzeige der aktuellen "
-"Zeit einzustellen. Dieser Knopf öffnet einen Dialog zur Schriftauswahl, in "
-"dem Sie die gewünschte Schriftart für die Zeitanzeige in der "
-"Terminplanansicht auswählen können."
+"Zeit (Marcus-Bains-Linie) festzulegen. Es öffnet sich ein Dialog, in dem Sie "
+"die gewünschte Schriftart für die Zeitanzeige in der Terminplanansicht "
+"auswählen können."
 
 #. i18n: ectx: label, entry (DefaultTodoAttachMethod), group (Hidden Options)
 #: eventviews.kcfg:546
