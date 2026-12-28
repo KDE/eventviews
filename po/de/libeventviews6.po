@@ -18,15 +18,15 @@ msgstr ""
 "Project-Id-Version: libeventviews6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-04 01:03+0000\n"
-"PO-Revision-Date: 2026-10-05 21:58+0200\n"
-"Last-Translator: Alois Spitzbart <spitz234@hotmail.com>\n"
+"PO-Revision-Date: 2026-12-26 12:25+0100\n"
+"Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -380,10 +380,9 @@ msgstr "Zum Standard-Kalender hinzufügen"
 
 #. i18n: ectx: tooltip, entry (Destination), group (Save Settings)
 #: eventviews.kcfg:19
-#, fuzzy, kde-format
-#| msgid "Be added to the standard calendar"
+#, kde-format
 msgid "Always save to the default calendar"
-msgstr "Zum Standard-Kalender hinzufügen"
+msgstr "Immer im Standard-Kalender speichern"
 
 #. i18n: ectx: whatsthis, entry (Destination), group (Save Settings)
 #: eventviews.kcfg:20
@@ -869,10 +868,9 @@ msgstr "Aktuelle Zeit (Marcus-Bains-Linie) anzeigen"
 
 #. i18n: ectx: label, entry (MarcusBainsShowSeconds), group (Agenda View)
 #: eventviews.kcfg:156
-#, fuzzy, kde-format
-#| msgid "Show seconds on the current-time (Marcus Bains) line"
+#, kde-format
 msgid "Show seconds and timezone on the current-time (Marcus Bains) line"
-msgstr "Sekunden auf der Marcus-Bains-Linie anzeigen"
+msgstr "Sekunden und Zeitzone auf der Marcus-Bains-Linie anzeigen"
 
 #. i18n: ectx: whatsthis, entry (MarcusBainsShowSeconds), group (Agenda View)
 #: eventviews.kcfg:157
@@ -1650,10 +1648,9 @@ msgstr "Farbe für überfällige Aufgaben"
 
 #. i18n: ectx: tooltip, entry (TodoOverdueColor), group (Colors)
 #: eventviews.kcfg:386
-#, fuzzy, kde-format
-#| msgid "Select the to-do overdue color here."
+#, kde-format
 msgid "Set the color for overdue to-dos"
-msgstr "Wählen Sie hier die Farbe für überfällige Aufgaben aus."
+msgstr "Die Farbe für überfällige Aufgaben festlegen"
 
 #. i18n: ectx: whatsthis, entry (TodoOverdueColor), group (Colors)
 #: eventviews.kcfg:387 viewerapp/settings.kcfg:208
@@ -1681,17 +1678,15 @@ msgstr "Wählen Sie die Hintergrundfarbe für „Heute“ in der Monatsansicht a
 
 #. i18n: ectx: label, entry, group (Colors)
 #: eventviews.kcfg:397
-#, fuzzy, kde-format
-#| msgid "Month view background color"
+#, kde-format
 msgid "Month View holiday color"
-msgstr "Hintergrundfarbe für Monatsansicht"
+msgstr "Farbe für Feiertage in der Monatsansicht"
 
 #. i18n: ectx: tooltip, entry, group (Colors)
 #: eventviews.kcfg:398
-#, fuzzy, kde-format
-#| msgid "Set the background color for today's date in month view"
+#, kde-format
 msgid "Set the color for holidays in Month View"
-msgstr "Legen Sie die Hintergrundfarbe für „Heute“ in der Monatsansicht fest."
+msgstr "Die Farbe für Feiertage in der Monatsansicht festlegen"
 
 #. i18n: ectx: whatsthis, entry, group (Colors)
 #: eventviews.kcfg:399
@@ -1742,10 +1737,9 @@ msgstr "Monatsansicht"
 
 #. i18n: ectx: tooltip, entry, group (Fonts)
 #: eventviews.kcfg:417
-#, fuzzy, kde-format
-#| msgid "Show icons in month view items"
+#, kde-format
 msgid "Set the font for Month View items"
-msgstr "Ereignis-Symbole in Monatsansicht-Einträgen anzeigen"
+msgstr "Schriftart für Monatsansicht-Elemente festlegen"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
 #: eventviews.kcfg:418
@@ -1767,10 +1761,9 @@ msgstr "Terminplanansicht"
 
 #. i18n: ectx: tooltip, entry, group (Fonts)
 #: eventviews.kcfg:422
-#, fuzzy, kde-format
-#| msgid "Show icons in agenda view items"
+#, kde-format
 msgid "Set the font for Agenda View items"
-msgstr "Ereignis-Symbole in Terminplanansicht anzeigen"
+msgstr "Schriftart für Terminplanansicht-Elemente festlegen"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
 #: eventviews.kcfg:423
@@ -1793,27 +1786,24 @@ msgstr "Aktuelle Zeit (Marcus-Bains-Linie)"
 
 #. i18n: ectx: tooltip, entry, group (Fonts)
 #: eventviews.kcfg:427
-#, fuzzy, kde-format
-#| msgid "Show seconds on the current-time (Marcus Bains) line"
+#, kde-format
 msgid "Set the font for the current-time (Marcus Bains) line in Agenda View"
-msgstr "Sekunden auf der Marcus-Bains-Linie anzeigen"
+msgstr ""
+"Schriftart für die aktuelle Zeit (Marcus-Bains-Linie) in der "
+"Terminplanansicht festlegen"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
 #: eventviews.kcfg:428
-#, fuzzy, kde-format
-#| msgid ""
-#| "Press this button to configure the current-time line font. This button "
-#| "will open the \"Select Font\" dialog, allowing you to choose the font for "
-#| "the current-time line in the agenda view."
+#, kde-format
 msgid ""
 "Press this button to configure the current-time (Marcus Bains) line font. "
 "This button will open the \"Select Font\" dialog, allowing you to choose the "
 "font for the current-time line in the Agenda View."
 msgstr ""
 "Drücken Sie diesen Knopf, um die Schriftart für die Anzeige der aktuellen "
-"Zeit einzustellen. Dieser Knopf öffnet einen Dialog zur Schriftauswahl, in "
-"dem Sie die gewünschte Schriftart für die Zeitanzeige in der "
-"Terminplanansicht auswählen können."
+"Zeit (Marcus-Bains-Linie) festzulegen. Es öffnet sich ein Dialog, in dem Sie "
+"die gewünschte Schriftart für die Zeitanzeige in der Terminplanansicht "
+"auswählen können."
 
 #. i18n: ectx: label, entry (DefaultTodoAttachMethod), group (Hidden Options)
 #: eventviews.kcfg:447
