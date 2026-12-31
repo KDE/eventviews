@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: eventviews\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:04+0000\n"
-"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -72,13 +72,13 @@ msgstr[2] "%2 (%1 gadu)"
 #: agenda/agendaitem.cpp:625
 #, kde-format
 msgid "Attendee \"%1\" added to the calendar item \"%2\""
-msgstr "Apmeklētājs „%1“ pievienots kalendāra vienumam „%2“"
+msgstr "Dalībnieks „%1“ pievienots kalendāra vienumam „%2“"
 
 #: agenda/agendaitem.cpp:626
 #, kde-format
 msgctxt "@title:window"
 msgid "Attendee added"
-msgstr "Pievienots apmeklētājs"
+msgstr "Pievienots dalībnieks"
 
 #: agenda/agendaitem.cpp:850 agenda/agendaitem.cpp:950
 #, kde-format
