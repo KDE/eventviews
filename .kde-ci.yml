@@ -18,4 +18,5 @@ Options:
   cppcheck-arguments: '--enable=warning,performance,portability,style --suppress-xml=cppcheck-suppressions.xml'
   require-cppcheck-clean: false
   enable-lsan: true
+  enable-ubsan: true
   run-installed-library-check-on: ['@all']
