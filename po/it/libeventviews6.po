@@ -1920,8 +1920,8 @@ msgstr "Colore della linea dell'ora attuale (Marcus Bains) nella vista agenda"
 #, kde-format
 msgid "Set the color for the Agenda View current-time (Marcus Bains) line"
 msgstr ""
-"Imposta questo questo colore per la linea (Marcus Bains) dell'ora attuale "
-"della vista agenda"
+"Imposta questo colore per la linea (Marcus Bains) dell'ora attuale della "
+"vista agenda"
 
 #. i18n: ectx: whatsthis, entry, group (Colors)
 #: eventviews.kcfg:474 viewerapp/settings.kcfg:191
